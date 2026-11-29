@@ -111,6 +111,21 @@
             </div>
           </section>
 
+          <section class="mp-box" aria-labelledby="Riding">
+            <h2 id="Riding" class="mp-box-head">Riding &amp; mounts</h2>
+            <div class="mp-box-body">
+              <p>Learn to ride from your race's trainer. The first mount is free; swift mounts cost {{ riding.epicMount }} each.</p>
+              <ul class="mp-compact">
+                <li v-for="t in riding.tiers" :key="t.name"><b>{{ t.name }}</b> <span class="mp-meta mp-nowrap">level {{ t.level }} · {{ t.speed }} · {{ t.cost }}</span></li>
+              </ul>
+              <p class="mp-label">Mount vendors</p>
+              <ul class="mp-compact">
+                <li v-for="r in riding.races" :key="r.race">{{ r.race }}: {{ r.family.toLowerCase() }} <span class="mp-meta"><WikiLink v-if="r.linked" :to="r.zone" /><template v-else>{{ r.zone }}</template></span></li>
+              </ul>
+              <p class="mp-more"><WikiLink to="Riding">Riding costs, trainers and vendors…</WikiLink></p>
+            </div>
+          </section>
+
           <section class="mp-box" aria-labelledby="Zones">
             <h2 id="Zones" class="mp-box-head">Zones</h2>
             <div class="mp-box-body">
@@ -149,6 +164,7 @@ export default {
     writtenProfs: { type: Array, required: true },
     campCount: { type: Number, required: true },
     zoneCounts: { type: Object, required: true },
+    riding: { type: Object, required: true },
   },
 };
 </script>

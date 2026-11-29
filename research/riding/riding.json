@@ -1,0 +1,240 @@
+{
+  "_note": "Hand-written from fan guides (see sources), read 2026-11-29. Blizzard has published no official price list; check the trainer in game.",
+  "tiers": [
+    {
+      "name": "Apprentice Riding",
+      "level": 40,
+      "speed_pct": 60,
+      "training_gold": 100,
+      "honored_gold": 90,
+      "mount_gold": 20,
+      "mount_note": "First mount free (Learning to Ride quest); more colours 20g each"
+    },
+    {
+      "name": "Journeyman Riding",
+      "level": 60,
+      "speed_pct": 100,
+      "training_gold": 1000,
+      "honored_gold": 900,
+      "mount_gold": 200,
+      "mount_note": "Swift (epic) mounts 200g each; needs Apprentice Riding"
+    }
+  ],
+  "races": [
+    {
+      "race": "Human",
+      "faction": "Alliance",
+      "family": "Horse",
+      "skill": "Horse Riding",
+      "trainer": "Randal Hunter",
+      "vendor": "Katie Hunter",
+      "place": "Eastvale Logging Camp",
+      "zone": "Elwynn Forest",
+      "coords": "84.1, 65.4",
+      "mounts": [
+        "Brown Horse",
+        "Chestnut Mare",
+        "Pinto Horse"
+      ],
+      "extra_vendors": [
+        {
+          "name": "Unger Statforth",
+          "place": "Menethil Harbor",
+          "zone": "Wetlands",
+          "coords": "8.6, 54.3",
+          "sells": "Black Stallion"
+        }
+      ]
+    },
+    {
+      "race": "Dwarf",
+      "faction": "Alliance",
+      "family": "Ram",
+      "skill": "Ram Riding",
+      "trainer": "Ultham Ironhorn",
+      "vendor": "Veron Amberstill",
+      "place": "Amberstill Ranch",
+      "zone": "Dun Morogh",
+      "coords": "63.5, 50.6",
+      "mounts": [
+        "Gray Ram",
+        "Brown Ram",
+        "White Ram"
+      ]
+    },
+    {
+      "race": "Gnome",
+      "faction": "Alliance",
+      "family": "Mechanostrider",
+      "skill": "Mechanostrider Piloting",
+      "trainer": "Binjy Featherwhistle",
+      "vendor": "Milli Featherwhistle",
+      "place": "Steelgrill's Depot",
+      "zone": "Dun Morogh",
+      "coords": "49.1, 48.0",
+      "mounts": [
+        "Red Mechanostrider",
+        "Blue Mechanostrider",
+        "Green Mechanostrider",
+        "Unpainted Mechanostrider"
+      ]
+    },
+    {
+      "race": "Night Elf",
+      "faction": "Alliance",
+      "family": "Nightsaber",
+      "skill": "Tiger Riding",
+      "trainer": "Jartsam",
+      "vendor": "Lelanai",
+      "place": "Cenarion Enclave",
+      "zone": "Darnassus",
+      "coords": "37.6, 15.3",
+      "mounts": [
+        "Striped Frostsaber",
+        "Striped Nightsaber",
+        "Spotted Frostsaber",
+        "Striped Dawnsaber"
+      ]
+    },
+    {
+      "race": "Skyborne",
+      "faction": "Both",
+      "family": "Galestrider",
+      "skill": "Galestrider Riding",
+      "trainer": "Genn Fairweather",
+      "vendor": "Genn Fairweather",
+      "place": "Fairweather Stables, west of Valanaar",
+      "zone": "Zephras Isle",
+      "coords": "53.8, 81.3",
+      "mounts": [
+        "Umber Galestrider",
+        "Stormy Galestrider",
+        "Empyrean Galestrider"
+      ],
+      "new_in_forever": true
+    },
+    {
+      "race": "Orc",
+      "faction": "Horde",
+      "family": "Wolf",
+      "skill": "Wolf Riding",
+      "trainer": "Kildar",
+      "vendor": "Ogunaro Wolfrunner",
+      "place": "Valley of Honor",
+      "zone": "Orgrimmar",
+      "coords": "69.4, 12.2",
+      "mounts": [
+        "Brown Wolf",
+        "Dire Wolf",
+        "Timber Wolf",
+        "Black Wolf"
+      ]
+    },
+    {
+      "race": "Troll",
+      "faction": "Horde",
+      "family": "Raptor",
+      "skill": "Raptor Riding",
+      "trainer": "Xar'Ti",
+      "vendor": "Zjolnir",
+      "place": "Sen'jin Village",
+      "zone": "Durotar",
+      "coords": "55.2, 75.7",
+      "mounts": [
+        "Emerald Raptor",
+        "Turquoise Raptor",
+        "Violet Raptor"
+      ]
+    },
+    {
+      "race": "Tauren",
+      "faction": "Horde",
+      "family": "Kodo",
+      "skill": "Kodo Riding",
+      "trainer": "Kar Stormsinger",
+      "vendor": "Harb Clawhoof",
+      "place": "Bloodhoof Village",
+      "zone": "Mulgore",
+      "coords": "47.5, 58.6",
+      "mounts": [
+        "Gray Kodo",
+        "Brown Kodo",
+        "White Kodo"
+      ]
+    },
+    {
+      "race": "Undead",
+      "faction": "Horde",
+      "family": "Skeletal horse",
+      "skill": "Undead Horsemanship",
+      "trainer": "Velma Warnam",
+      "vendor": "Zachariah Post",
+      "place": "Brill",
+      "zone": "Tirisfal Glades",
+      "coords": "59.9, 52.6",
+      "mounts": [
+        "Red Skeletal Horse",
+        "Brown Skeletal Horse",
+        "Blue Skeletal Horse",
+        "Black Skeletal Horse"
+      ]
+    }
+  ],
+  "class_mounts": [
+    {
+      "class": "Paladin",
+      "level": 40,
+      "mount": "Warhorse",
+      "icon": "ability_mount_charger",
+      "how": "Class quest; teaches the riding skill"
+    },
+    {
+      "class": "Paladin",
+      "level": 60,
+      "mount": "Charger",
+      "icon": "ability_mount_charger",
+      "how": "Class quest chain (costly reagents); teaches Journeyman Riding since the 25 Nov hotfix"
+    },
+    {
+      "class": "Warlock",
+      "level": 40,
+      "mount": "Felsteed",
+      "icon": "ability_mount_dreadsteed",
+      "how": "Class quest from Strahad Farsan in Ratchet; teaches the riding skill"
+    },
+    {
+      "class": "Warlock",
+      "level": 60,
+      "mount": "Dreadsteed",
+      "icon": "ability_mount_dreadsteed",
+      "how": "Class quest chain (costly reagents); teaches Journeyman Riding since the 25 Nov hotfix"
+    }
+  ],
+  "rules": [
+    "Riding starts at level 40, from your race's riding trainer.",
+    "Honored reputation with your race's home city takes 10% off training and racial mounts (Skyborne since 19 Nov).",
+    "Your first mount is free: the trainer gives the Learning to Ride quest, which ends at the mount vendor next door.",
+    "Another race's mounts need Exalted reputation with that race, plus about 100g to learn its riding skill.",
+    "Racial vendor mounts are Bind on Pickup since the 10 Nov hotfix, so they cannot be bought for another character.",
+    "Store mounts still need the riding skill. There are no flying mounts."
+  ],
+  "conflicts": [
+    "Method says the 100g Apprentice training includes the first mount; Warcraft Tavern and wowforever.be list the mount at 20g with the first one free. Either way the first mount costs nothing extra.",
+    "Only wowforever.be gives the 100g fee for another race's riding skill.",
+    "Method (October) says the level 60 class quests do not teach Journeyman Riding; wowforever.be says they do since the 25 Nov hotfix."
+  ],
+  "sources": [
+    {
+      "name": "Warcraft Tavern: Riding Skill & Trainer Locations",
+      "url": "https://www.warcrafttavern.com/forever/guides/riding/"
+    },
+    {
+      "name": "wowforever.be: Riding guide",
+      "url": "https://wowforever.be/guides/riding/"
+    },
+    {
+      "name": "Method: How to get a mount in WoW Forever",
+      "url": "https://www.method.gg/wow-forever/how-to-get-a-mount-in-wow-forever-cost-requirement-and-mount-options"
+    }
+  ]
+}

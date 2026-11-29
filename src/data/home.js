@@ -91,7 +91,7 @@ function pages() {
 
   // Every article except the main page and 404 (required here, not at the top: render.js requires this file)
   const { collectPages } = require('../build/render');
-  const pageCount = collectPages({ sources: ['zones', 'professions', 'classes', 'dungeons', 'quests', 'special'] }).length;
+  const pageCount = collectPages({ sources: ['zones', 'professions', 'classes', 'dungeons', 'quests', 'riding', 'special'] }).length;
 
   const newDungeons = dungeons.filter((d) => d.new_in_forever);
   const stats = [
@@ -129,6 +129,14 @@ function pages() {
     { label: 'Gathering maps', done: areaMaps.filter((z) => z.area_id != null && nodeZones.has(z.area_id)).length, total: areaMaps.length },
   ];
 
+  // Riding: the two tiers, and each race's mount family with the zone of its vendor
+  const ridingSrc = json('riding/riding.json');
+  const riding = {
+    tiers: ridingSrc.tiers.map((t) => ({ name: t.name, level: t.level, speed: `${t.speed_pct}%`, cost: `${t.training_gold.toLocaleString('en-GB')}g` })),
+    epicMount: `${ridingSrc.tiers[1].mount_gold}g`,
+    races: ridingSrc.races.map((x) => ({ race: x.race, family: x.family, zone: x.zone, linked: maps.some((z) => z.name === x.zone) })),
+  };
+
   return [
     {
       file: 'index.html', url: '/', title: 'Main page', docTitle: 'WoW Forever Wiki',
@@ -144,6 +152,7 @@ function pages() {
         writtenProfs: writtenProfs.map((p) => p.name),
         campCount,
         zoneCounts,
+        riding,
       },
     },
     {
