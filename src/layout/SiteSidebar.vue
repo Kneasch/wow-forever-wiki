@@ -45,6 +45,7 @@ export default {
       ] },
       { title: 'Guides', links: [
         { label: 'Classes', href: '/w/Classes' },
+        { label: 'Talent calculator', href: '/w/Talent_calculator' },
         { label: 'Professions', href: '/w/Professions' },
         { label: 'Riding & mounts', href: '/w/Riding' },
         { label: 'Reputation', why: NOT_YET },

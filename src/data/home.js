@@ -6,7 +6,8 @@ const fs = require('fs');
 const path = require('path');
 const { ROOT, json, dungeonFiles } = require('./research');
 const { MAPS } = require('../lib/maps');
-const { plural } = require('../lib/wiki');
+const { plural, pageHref } = require('../lib/wiki');
+const talents = require('./talents');
 const patchNotes = require('./patch-notes');
 
 const NUMBERS = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve'];
@@ -92,7 +93,7 @@ function pages() {
 
   // Every article except the main page and 404 (required here, not at the top: render.js requires this file)
   const { collectPages } = require('../build/render');
-  const pageCount = collectPages({ sources: ['zones', 'professions', 'classes', 'dungeons', 'quests', 'riding', 'patch-notes', 'special'] }).length;
+  const pageCount = collectPages({ sources: ['zones', 'professions', 'classes', 'talents', 'dungeons', 'quests', 'riding', 'patch-notes', 'special'] }).length;
 
   const newDungeons = dungeons.filter((d) => d.new_in_forever);
   const stats = [
@@ -138,6 +139,9 @@ function pages() {
     races: ridingSrc.races.map((x) => ({ race: x.race, family: x.family, zone: x.zone, linked: maps.some((z) => z.name === x.zone) })),
   };
 
+  // Talent calculator: a link per class, straight to that class's trees
+  const talentClasses = classIndex.map((c) => ({ name: c.name, icon: iconSrc(c.icon), href: `${pageHref(talents.TITLE)}?class=${c.name.toLowerCase()}` }));
+
   return [
     {
       file: 'index.html', url: '/', title: 'Main page', docTitle: 'WoW Forever Wiki',
@@ -154,6 +158,8 @@ function pages() {
         campCount,
         zoneCounts,
         riding,
+        talentClasses,
+        talentTitle: talents.TITLE,
         patchNotes: patchNotes.latest(5),
       },
     },

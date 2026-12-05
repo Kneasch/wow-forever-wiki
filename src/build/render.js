@@ -7,8 +7,10 @@
 // A page source (src/data/<name>.js) exports pages(): a list of
 //   { title, component, props }           an article at /w/<slug of title>
 //   { file, url, component, props, docTitle }   anything else (the main page, 404.html)
+// and optionally `scripts`: extra page scripts (root URLs under /assets/) for a page that needs them, such as the
+// Talent calculator.
 // Props are plain data built from the research JSON; the component (src/pages/*.vue) turns them into HTML.
-// No JavaScript is sent to readers: the output is static HTML.
+// The output is static HTML; the only JavaScript readers get is the theme and search scripts, plus a page's own `scripts`.
 require('./vue-loader');
 const path = require('path');
 const { createSSRApp } = require('vue');
@@ -17,7 +19,7 @@ const { slug } = require('../lib/wiki');
 
 // Order matters only for dungeons, where a later file's page of the same title replaces an earlier one
 // (an item shared by the Scarlet Monastery wings has the same page from every wing).
-const SOURCES = ['home', 'zones', 'professions', 'classes', 'dungeons', 'quests', 'riding', 'patch-notes', 'special'];
+const SOURCES = ['home', 'zones', 'professions', 'classes', 'talents', 'dungeons', 'quests', 'riding', 'patch-notes', 'special'];
 
 // Components every template can use without importing them
 const GLOBALS = {
@@ -58,7 +60,7 @@ function shell(page, body) {
 <link rel="stylesheet" href="/assets/wiki.css">
 <script src="/assets/theme.js"></script>
 <script src="/assets/search.js" defer></script>
-<title>${esc(page.docTitle)}</title>
+${(page.scripts || []).map((src) => `<script src="${esc(src)}" defer></script>\n`).join('')}<title>${esc(page.docTitle)}</title>
 </head>
 <body>
 ${body}
