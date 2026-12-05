@@ -4,14 +4,15 @@
     "1-5000",
     "140000-145000",
     "175000-185000",
-    "600000-720000"
+    "600000-720000",
+    "145000-175000"
   ],
   "scanned": "2026-11-27",
   "counts": {
-    "Herb": 57,
-    "Mining Node": 26,
+    "Herb": 58,
+    "Mining Node": 32,
     "Fishing Pool": 24,
-    "Chest": 22,
+    "Chest": 26,
     "other": 0
   },
   "objects": [
@@ -328,6 +329,30 @@
       "spawn_count": 63
     },
     {
+      "object_id": 13891,
+      "name": "Serpentbloom",
+      "type": "Herb",
+      "requires": "Herbalism 1",
+      "zone_id": 17,
+      "spawn_count": 12
+    },
+    {
+      "object_id": 19903,
+      "name": "Indurium Mineral Vein",
+      "type": "Mining Node",
+      "requires": "Mining 150",
+      "zone_id": 1337,
+      "spawn_count": null
+    },
+    {
+      "object_id": 20691,
+      "name": "Cozzle's Footlocker",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": 33,
+      "spawn_count": 3
+    },
+    {
       "object_id": 141853,
       "name": "Violet Tragan",
       "type": "Herb",
@@ -382,6 +407,70 @@
       "requires": "Herbalism 250",
       "zone_id": 4,
       "spawn_count": 42
+    },
+    {
+      "object_id": 150079,
+      "name": "Mithril Deposit",
+      "type": "Mining Node",
+      "requires": "Mining 175",
+      "zone_id": 4,
+      "spawn_count": 21
+    },
+    {
+      "object_id": 150080,
+      "name": "Gold Vein",
+      "type": "Mining Node",
+      "requires": "Mining 155",
+      "zone_id": 4,
+      "spawn_count": 12
+    },
+    {
+      "object_id": 150081,
+      "name": "Truesilver Deposit",
+      "type": "Mining Node",
+      "requires": "Mining 230",
+      "zone_id": 4,
+      "spawn_count": 18
+    },
+    {
+      "object_id": 150082,
+      "name": "Small Thorium Vein",
+      "type": "Mining Node",
+      "requires": "Mining 245",
+      "zone_id": 4,
+      "spawn_count": 18
+    },
+    {
+      "object_id": 153465,
+      "name": "Large Mithril Bound Chest",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": null,
+      "spawn_count": null
+    },
+    {
+      "object_id": 153468,
+      "name": "Large Mithril Bound Chest",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": 28,
+      "spawn_count": 2
+    },
+    {
+      "object_id": 153469,
+      "name": "Large Mithril Bound Chest",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": 2557,
+      "spawn_count": null
+    },
+    {
+      "object_id": 165658,
+      "name": "Dark Iron Deposit",
+      "type": "Mining Node",
+      "requires": "Mining 230",
+      "zone_id": 46,
+      "spawn_count": 119
     },
     {
       "object_id": 175207,
