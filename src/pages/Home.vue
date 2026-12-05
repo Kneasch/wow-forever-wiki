@@ -104,7 +104,7 @@
                 <li v-for="z in newZones" :key="z"><WikiLink :to="z" /></li>
               </ul>
               <p class="mp-label">Profession camps</p>
-              <p>{{ campCount }} camp features, from a Lodestone to a Fishing Hut, built with blueprints and profession skill. See <WikiLink to="Professions" />.</p>
+              <p>{{ campCount }} camp features, from a Lodestone to a Fishing Hut, built with blueprints and profession skill. See <WikiLink to="Camping" />.</p>
             </div>
           </section>
 

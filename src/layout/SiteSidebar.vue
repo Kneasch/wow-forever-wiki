@@ -47,6 +47,7 @@ export default {
         { label: 'Classes', href: '/w/Classes' },
         { label: 'Professions', href: '/w/Professions' },
         { label: 'Riding & mounts', href: '/w/Riding' },
+        { label: 'Camping', href: '/w/Camping' },
         { label: 'Reputation', why: NOT_YET },
       ] },
       { title: 'Community', links: [
