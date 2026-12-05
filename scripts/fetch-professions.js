@@ -7,7 +7,8 @@
 // (node contents, recipe skill levels, trainers, notes, sources) are left alone.
 //   nodes[]      object tooltip  -> name, required_skill, zone_id, zone, zone_level, spawn_count, coords
 //   materials[]  item tooltip    -> name, quality, icon, item_level, sell_price, max_stack, dropped_by
-//   recipes[]    spell tooltip   -> name, icon, reagents[], creates, tool_note
+//   recipes[]    spell tooltip   -> name, icon, reagents[], creates, tool_note (only recipes not from the client
+//                                   tables: scripts/fetch-recipes.py writes those, with basis "client")
 //   camp[]       item tooltip    -> blueprint name, required_skill, drop source, effect, build reagents
 // Item icons are added to research/icons.json and downloaded to site/assets/icons/, like fetch-icons.js;
 // so are the profession icons named in research/professions/index.json.
@@ -100,6 +101,7 @@ async function refreshMaterial(m, icons) {
 }
 
 async function refreshRecipe(r) {
+  if (r.basis === 'client') return; // filled from the client tables by fetch-recipes.py
   const d = await get(API('spell', r.spell_id));
   if (!d || d.error) return console.warn(`  spell ${r.spell_id}: not found`);
   // Reagents sit in the "indent" block after "Reagents:"; the created item is the first quality-coloured

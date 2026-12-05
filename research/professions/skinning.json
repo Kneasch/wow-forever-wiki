@@ -1,0 +1,927 @@
+{
+  "profession": "Skinning",
+  "kind": "gathering",
+  "game_version": "WoW Forever",
+  "icon": "inv_misc_pelt_wolf_01",
+  "summary": "Skinning is a gathering profession. Skinners take leather, hides and scales from the corpses of beasts and some dragonkin. Leatherworking uses nearly all of it. Skinning has no nodes in the world: what a corpse needs and gives depends on the creature.",
+  "ranks": [
+    {
+      "rank": "Apprentice",
+      "spell_id": 8613,
+      "max_skill": 75,
+      "requires_skill": null,
+      "requires_level": null,
+      "basis": "Max skill from the Forever spell tooltip."
+    },
+    {
+      "rank": "Journeyman",
+      "spell_id": 8617,
+      "max_skill": 150,
+      "requires_skill": 50,
+      "requires_level": 10,
+      "basis": "Max skill from the Forever spell tooltip. Skill and level requirements are the Classic values, not yet confirmed for Forever."
+    },
+    {
+      "rank": "Expert",
+      "spell_id": 8618,
+      "max_skill": 225,
+      "requires_skill": 125,
+      "requires_level": 20,
+      "basis": "Max skill from the Forever spell tooltip. Skill and level requirements are the Classic values, not yet confirmed for Forever."
+    },
+    {
+      "rank": "Artisan",
+      "spell_id": 10768,
+      "max_skill": 300,
+      "requires_skill": 200,
+      "requires_level": 35,
+      "basis": "Max skill from the Forever spell tooltip. Skill and level requirements are the Classic values, not yet confirmed for Forever."
+    }
+  ],
+  "tools": [
+    {
+      "name": "Skinning Knife",
+      "item_id": 7005,
+      "note": "Must be in your bags to skin. Sold by trade supplies vendors."
+    }
+  ],
+  "abilities": [],
+  "nodes": [],
+  "nodes_contents_basis": "",
+  "materials": [
+    {
+      "item_id": 7005,
+      "kind": "tool",
+      "name": "Skinning Knife",
+      "quality": "common",
+      "icon": "inv_weapon_shortblade_01",
+      "item_level": 4,
+      "sell_price": "2c",
+      "max_stack": null,
+      "dropped_by": null
+    },
+    {
+      "item_id": 783,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Light Hide",
+      "quality": "common",
+      "icon": "inv_misc_pelt_wolf_ruin_02",
+      "item_level": 10,
+      "sell_price": "50c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 2318,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Light Leather",
+      "quality": "common",
+      "icon": "inv_misc_leatherscrap_03",
+      "item_level": 10,
+      "sell_price": "15c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 2319,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Medium Leather",
+      "quality": "common",
+      "icon": "inv_misc_leatherscrap_05",
+      "item_level": 20,
+      "sell_price": "50c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 2934,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Ruined Leather Scraps",
+      "quality": "common",
+      "icon": "inv_misc_pelt_bear_ruin_05",
+      "item_level": 5,
+      "sell_price": "7c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 4232,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Medium Hide",
+      "quality": "common",
+      "icon": "inv_misc_pelt_boar_ruin_02",
+      "item_level": 20,
+      "sell_price": "1s 25c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 4234,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Heavy Leather",
+      "quality": "common",
+      "icon": "inv_misc_leatherscrap_07",
+      "item_level": 30,
+      "sell_price": "1s 50c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 4235,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Heavy Hide",
+      "quality": "common",
+      "icon": "inv_misc_pelt_wolf_ruin_03",
+      "item_level": 30,
+      "sell_price": "2s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 4304,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Thick Leather",
+      "quality": "common",
+      "icon": "inv_misc_leatherscrap_08",
+      "item_level": 40,
+      "sell_price": "3s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 4461,
+      "kind": "leather",
+      "skinned": false,
+      "name": "Raptor Hide",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_01",
+      "item_level": 30,
+      "sell_price": "2s 8c",
+      "max_stack": 10,
+      "dropped_by": null
+    },
+    {
+      "item_id": 5082,
+      "kind": "leather",
+      "skinned": false,
+      "name": "Thin Kodo Leather",
+      "quality": "common",
+      "icon": "inv_misc_leatherscrap_06",
+      "item_level": 10,
+      "sell_price": "25c",
+      "max_stack": 10,
+      "dropped_by": null
+    },
+    {
+      "item_id": 5116,
+      "kind": "leather",
+      "skinned": false,
+      "name": "Long Tail Feather",
+      "quality": "common",
+      "icon": "inv_feather_03",
+      "item_level": 1,
+      "sell_price": "3s 3c",
+      "max_stack": 10,
+      "dropped_by": null
+    },
+    {
+      "item_id": 5784,
+      "kind": "leather",
+      "skinned": false,
+      "name": "Slimy Murloc Scale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_02",
+      "item_level": 15,
+      "sell_price": "75c",
+      "max_stack": 10,
+      "dropped_by": null
+    },
+    {
+      "item_id": 5785,
+      "kind": "leather",
+      "skinned": false,
+      "name": "Thick Murloc Scale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_03",
+      "item_level": 35,
+      "sell_price": "5s",
+      "max_stack": 10,
+      "dropped_by": null
+    },
+    {
+      "item_id": 6470,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Deviate Scale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_02",
+      "item_level": 1,
+      "sell_price": "20c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 6471,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Perfect Deviate Scale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_01",
+      "item_level": 1,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 7286,
+      "kind": "leather",
+      "skinned": false,
+      "name": "Black Whelp Scale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_08",
+      "item_level": 1,
+      "sell_price": "25c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 7287,
+      "kind": "leather",
+      "skinned": false,
+      "name": "Red Whelp Scale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_16",
+      "item_level": 1,
+      "sell_price": "1s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 7392,
+      "kind": "leather",
+      "skinned": false,
+      "name": "Green Whelp Scale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_12",
+      "item_level": 1,
+      "sell_price": "2s",
+      "max_stack": 20,
+      "dropped_by": {
+        "npc": "Adolescent Whelp",
+        "drop_chance_pct": 0.04
+      }
+    },
+    {
+      "item_id": 7428,
+      "kind": "leather",
+      "skinned": false,
+      "name": "Shadowcat Hide",
+      "quality": "common",
+      "icon": "inv_misc_pelt_01",
+      "item_level": 30,
+      "sell_price": "2s 50c",
+      "max_stack": 10,
+      "dropped_by": null
+    },
+    {
+      "item_id": 8154,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Scorpid Scale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_02",
+      "item_level": 45,
+      "sell_price": "2s 50c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 8165,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Worn Dragonscale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_17",
+      "item_level": 45,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 8167,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Turtle Scale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_11",
+      "item_level": 35,
+      "sell_price": "1s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 8168,
+      "kind": "leather",
+      "skinned": false,
+      "name": "Jet Black Feather",
+      "quality": "common",
+      "icon": "inv_feather_02",
+      "item_level": 45,
+      "sell_price": "1s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 8169,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Thick Hide",
+      "quality": "common",
+      "icon": "inv_misc_pelt_bear_ruin_01",
+      "item_level": 40,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 8170,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Rugged Leather",
+      "quality": "common",
+      "icon": "inv_misc_leatherscrap_02",
+      "item_level": 50,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 8171,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Rugged Hide",
+      "quality": "common",
+      "icon": "inv_misc_pelt_bear_ruin_02",
+      "item_level": 50,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 8368,
+      "kind": "leather",
+      "skinned": false,
+      "name": "Thick Wolfhide",
+      "quality": "common",
+      "icon": "inv_misc_pelt_02",
+      "item_level": 40,
+      "sell_price": "10s",
+      "max_stack": 10,
+      "dropped_by": null
+    },
+    {
+      "item_id": 12607,
+      "kind": "leather",
+      "skinned": false,
+      "name": "Brilliant Chromatic Scale",
+      "quality": "rare",
+      "icon": "inv_misc_monsterscales_17",
+      "item_level": 1,
+      "sell_price": "80s 48c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15408,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Heavy Scorpid Scale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_03",
+      "item_level": 55,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15410,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Scale of Onyxia",
+      "quality": "rare",
+      "icon": "inv_misc_monsterscales_07",
+      "item_level": 60,
+      "sell_price": "50s",
+      "max_stack": 20,
+      "dropped_by": {
+        "npc": "Onyxia",
+        "drop_chance_pct": 3.7
+      }
+    },
+    {
+      "item_id": 15412,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Green Dragonscale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_11",
+      "item_level": 50,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15414,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Red Dragonscale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_15",
+      "item_level": 60,
+      "sell_price": "15s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15415,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Blue Dragonscale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_09",
+      "item_level": 50,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15416,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Black Dragonscale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_07",
+      "item_level": 55,
+      "sell_price": "10s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15417,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Devilsaur Leather",
+      "quality": "common",
+      "icon": "inv_misc_pelt_03",
+      "item_level": 50,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15419,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Warbear Leather",
+      "quality": "common",
+      "icon": "inv_misc_pelt_bear_ruin_05",
+      "item_level": 50,
+      "sell_price": "6s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15420,
+      "kind": "leather",
+      "skinned": false,
+      "name": "Ironfeather",
+      "quality": "common",
+      "icon": "inv_feather_05",
+      "item_level": 50,
+      "sell_price": "1s",
+      "max_stack": 50,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15422,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Frostsaber Leather",
+      "quality": "common",
+      "icon": "inv_misc_pelt_06",
+      "item_level": 50,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15423,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Chimera Leather",
+      "quality": "common",
+      "icon": "inv_misc_leatherscrap_01",
+      "item_level": 50,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": {
+        "npc": "Brumeran",
+        "drop_chance_pct": 1.27
+      }
+    },
+    {
+      "item_id": 17012,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Core Leather",
+      "quality": "common",
+      "icon": "inv_ammo_firetar",
+      "item_level": 60,
+      "sell_price": "10s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 19767,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Primal Bat Leather",
+      "quality": "common",
+      "icon": "inv_misc_pelt_01",
+      "item_level": 60,
+      "sell_price": "20s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 19768,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Primal Tiger Leather",
+      "quality": "common",
+      "icon": "inv_misc_pelt_04",
+      "item_level": 60,
+      "sell_price": "20s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 20381,
+      "kind": "leather",
+      "skinned": false,
+      "name": "Dreamscale",
+      "quality": "uncommon",
+      "icon": "inv_misc_monsterscales_11",
+      "item_level": 63,
+      "sell_price": "50s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 20498,
+      "kind": "leather",
+      "skinned": false,
+      "name": "Silithid Chitin",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_13",
+      "item_level": 55,
+      "sell_price": "10s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 20500,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Light Silithid Carapace",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_14",
+      "item_level": 55,
+      "sell_price": "20s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 20501,
+      "kind": "leather",
+      "skinned": true,
+      "name": "Heavy Silithid Carapace",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_05",
+      "item_level": 55,
+      "sell_price": "20s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 248824,
+      "kind": "leather",
+      "skinned": true,
+      "new_in_forever": true,
+      "name": "Fel Hide",
+      "quality": "common",
+      "icon": "inv_misc_leatherscrap_13",
+      "item_level": 60,
+      "sell_price": "7s 50c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 248825,
+      "kind": "leather",
+      "skinned": true,
+      "new_in_forever": true,
+      "name": "Fel Leather",
+      "quality": "common",
+      "icon": "inv_misc_leatherscrap_10",
+      "item_level": 60,
+      "sell_price": "7s 50c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 249427,
+      "kind": "leather",
+      "skinned": true,
+      "new_in_forever": true,
+      "scarce": true,
+      "name": "Pristine Leather",
+      "quality": "uncommon",
+      "icon": "item_pristinehide",
+      "item_level": 25,
+      "sell_price": "1s 25c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 249428,
+      "kind": "leather",
+      "skinned": true,
+      "new_in_forever": true,
+      "scarce": true,
+      "name": "Pristine Hide",
+      "quality": "uncommon",
+      "icon": "inv_leatherworking_90_leatherhide",
+      "item_level": 45,
+      "sell_price": "2s 50c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 249429,
+      "kind": "leather",
+      "skinned": true,
+      "new_in_forever": true,
+      "scarce": true,
+      "name": "Pristine Scale",
+      "quality": "uncommon",
+      "icon": "inv_misc_monsterscales_09",
+      "item_level": 60,
+      "sell_price": "3s 75c",
+      "max_stack": 20,
+      "dropped_by": null
+    }
+  ],
+  "recipes": [],
+  "recipes_unresearched": [],
+  "camp": [
+    {
+      "placed_item_id": 279979,
+      "blueprint_item_id": 279979,
+      "kind": "item",
+      "required_skill": 20,
+      "blueprint": "Camp Chair",
+      "name": "Camp Chair",
+      "blueprint_source": null,
+      "effect": "Assembles a camp chair that allows you and others sitting nearby to gain 2% increased critical strike chance with all spells and attacks, mutually exclusive with Moonkin Aura.",
+      "build_reagents": []
+    },
+    {
+      "placed_item_id": 279969,
+      "blueprint_item_id": 273098,
+      "kind": "blueprint",
+      "required_skill": 140,
+      "blueprint": "Blueprint: Field Guide",
+      "name": "Field Guide",
+      "blueprint_source": {
+        "npc": "Lady Anacondra",
+        "drop_chance_pct": 6.08
+      },
+      "effect": "Places a Field Guide that allows players to read it and gain Track Beasts, and provides all the benefits of a Camp Chair. Requires a Campfire nearby.",
+      "build_reagents": [
+        {
+          "name": "Medium Leather",
+          "item_id": 2319,
+          "count": 3
+        },
+        {
+          "name": "Slimy Murloc Scale",
+          "item_id": 5784,
+          "count": 2
+        },
+        {
+          "name": "Fine Thread",
+          "item_id": 2321,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "placed_item_id": 279938,
+      "blueprint_item_id": 273109,
+      "kind": "blueprint",
+      "required_skill": 300,
+      "blueprint": "Blueprint: Trapper's Workbench",
+      "name": "Trapper's Workbench",
+      "blueprint_source": null,
+      "effect": "Places a Trapper's Workbench containing 1 trap, and provides all the benefits of a Camp Chair. Requires a Campfire nearby.",
+      "build_reagents": [
+        {
+          "name": "Simple Wood",
+          "item_id": 4470,
+          "count": 2
+        },
+        {
+          "name": "Heavy Leather",
+          "item_id": 4234,
+          "count": 4
+        },
+        {
+          "name": "Iron Bar",
+          "item_id": 3575,
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "other_items": [],
+  "skill_up_rule": "In Classic a corpse is orange (always gives a skill point) until 25 points above its requirement, yellow until 50 above, green until 100 above, then grey. Not confirmed for Forever.",
+  "sources": [
+    {
+      "name": "WoW Forever client tables on wago.tools",
+      "url": "https://wago.tools/db2/SkillLineAbility",
+      "used_for": "recipe lists, skill-up thresholds, reagents, created items, recipe items, required tools and objects"
+    },
+    {
+      "name": "Wowhead Forever tooltip API",
+      "url": "https://nether.wowhead.com/forever/tooltip/",
+      "used_for": "item and spell icons, item details, drop sources of recipe items, camp feature blueprints"
+    }
+  ],
+  "conflicts": [],
+  "gaps": [
+    "Which creatures give Fel Hide and Fel Leather (new level 60 materials) is not known.",
+    "How the scarce Pristine Leather, Pristine Hide and Pristine Scale drop is not known. Fan guides say scarce materials come from normal gathering as a bonus.",
+    "The Trapper's Workbench blueprint has no drop source on Wowhead yet, and what its traps catch is not known.",
+    "The creature level formula and the leather each level gives are the Classic values.",
+    "Trainers and training costs are not researched."
+  ],
+  "fetched": "2026-12-05",
+  "recipes_build": "1.60.1.71309",
+  "creature_skill": {
+    "intro": "Any skinnable corpse can be skinned once it has been looted. The skill needed depends only on the creature's level: 1 up to level 10, then 10 more per level up to level 20 (skill 100), then five times the level. Skinning a creature gives skill points by the same orange, yellow, green and grey bands as gathering nodes.",
+    "levels": [
+      {
+        "level": "1–10",
+        "skill": 1
+      },
+      {
+        "level": "11",
+        "skill": 10
+      },
+      {
+        "level": "12",
+        "skill": 20
+      },
+      {
+        "level": "13",
+        "skill": 30
+      },
+      {
+        "level": "14",
+        "skill": 40
+      },
+      {
+        "level": "15",
+        "skill": 50
+      },
+      {
+        "level": "16",
+        "skill": 60
+      },
+      {
+        "level": "17",
+        "skill": 70
+      },
+      {
+        "level": "18",
+        "skill": 80
+      },
+      {
+        "level": "19",
+        "skill": 90
+      },
+      {
+        "level": "20",
+        "skill": 100
+      },
+      {
+        "level": "25",
+        "skill": 125
+      },
+      {
+        "level": "30",
+        "skill": 150
+      },
+      {
+        "level": "35",
+        "skill": 175
+      },
+      {
+        "level": "40",
+        "skill": 200
+      },
+      {
+        "level": "45",
+        "skill": 225
+      },
+      {
+        "level": "50",
+        "skill": 250
+      },
+      {
+        "level": "55",
+        "skill": 275
+      },
+      {
+        "level": "60",
+        "skill": 300
+      },
+      {
+        "level": "61",
+        "skill": 305
+      },
+      {
+        "level": "62",
+        "skill": 310
+      },
+      {
+        "level": "63",
+        "skill": 315
+      }
+    ],
+    "basis": "This is the Classic formula. WoW Forever's tooltips do not give it, and it has not been confirmed for Forever.",
+    "leather_intro": "What a corpse gives depends on the creature's level. Hides are rarer than leather. Beasts and dragonkin of particular kinds give scales and special leathers instead (for example Turtle Scale from turtles, Devilsaur Leather from devilsaurs). Classic values, not confirmed for Forever:",
+    "leather": [
+      {
+        "levels": "1–20",
+        "item_ids": [
+          2934,
+          2318,
+          783
+        ]
+      },
+      {
+        "levels": "20–30",
+        "item_ids": [
+          2318,
+          2319,
+          4232
+        ]
+      },
+      {
+        "levels": "30–40",
+        "item_ids": [
+          2319,
+          4234,
+          4235
+        ]
+      },
+      {
+        "levels": "40–50",
+        "item_ids": [
+          4234,
+          4304,
+          8169
+        ]
+      },
+      {
+        "levels": "50–63",
+        "item_ids": [
+          4304,
+          8170,
+          8171
+        ]
+      }
+    ]
+  },
+  "materials_note": "Materials marked \"Drops (not skinned)\" are in the same item class as leather but come from creature drops or quests in Classic. They are listed here because Leatherworking uses them."
+}

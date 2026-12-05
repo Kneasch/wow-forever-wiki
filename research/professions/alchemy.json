@@ -1,0 +1,8593 @@
+{
+  "profession": "Alchemy",
+  "kind": "production",
+  "game_version": "WoW Forever",
+  "icon": "trade_alchemy",
+  "summary": "Alchemy is a production profession. Alchemists brew potions, elixirs and flasks from herbs, and transmute metals and elements. WoW Forever adds new level 60 flasks and the Transmute: Legionite recipe.",
+  "ranks": [
+    {
+      "rank": "Apprentice",
+      "spell_id": 2259,
+      "max_skill": 75,
+      "requires_skill": null,
+      "requires_level": null,
+      "basis": "Max skill from the Forever spell tooltip."
+    },
+    {
+      "rank": "Journeyman",
+      "spell_id": 3101,
+      "max_skill": 150,
+      "requires_skill": 50,
+      "requires_level": 10,
+      "basis": "Max skill from the Forever spell tooltip. Skill and level requirements are the Classic values, not yet confirmed for Forever."
+    },
+    {
+      "rank": "Expert",
+      "spell_id": 3464,
+      "max_skill": 225,
+      "requires_skill": 125,
+      "requires_level": 20,
+      "basis": "Max skill from the Forever spell tooltip. Skill and level requirements are the Classic values, not yet confirmed for Forever."
+    },
+    {
+      "rank": "Artisan",
+      "spell_id": 11611,
+      "max_skill": 300,
+      "requires_skill": 200,
+      "requires_level": 35,
+      "basis": "Max skill from the Forever spell tooltip. Skill and level requirements are the Classic values, not yet confirmed for Forever."
+    }
+  ],
+  "tools": [],
+  "abilities": [],
+  "nodes": [],
+  "nodes_contents_basis": "",
+  "materials": [
+    {
+      "item_id": 1288,
+      "kind": "other",
+      "name": "Large Venom Sac",
+      "quality": "common",
+      "icon": "inv_misc_organ_01",
+      "item_level": 1,
+      "sell_price": "1s 85c",
+      "max_stack": 5,
+      "dropped_by": null
+    },
+    {
+      "item_id": 3371,
+      "kind": "other",
+      "name": "Empty Vial",
+      "quality": "common",
+      "icon": "inv_potion_84",
+      "item_level": 1,
+      "sell_price": "1c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 3372,
+      "kind": "other",
+      "name": "Leaded Vial",
+      "quality": "common",
+      "icon": "inv_potion_85",
+      "item_level": 25,
+      "sell_price": "10c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 6370,
+      "kind": "other",
+      "name": "Blackmouth Oil",
+      "quality": "common",
+      "icon": "inv_drink_12",
+      "item_level": 15,
+      "sell_price": "10c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 7972,
+      "kind": "elemental",
+      "name": "Ichor of Undeath",
+      "quality": "common",
+      "icon": "inv_misc_slime_01",
+      "item_level": 45,
+      "sell_price": "4s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 8925,
+      "kind": "other",
+      "name": "Crystal Vial",
+      "quality": "common",
+      "icon": "inv_potion_86",
+      "item_level": 35,
+      "sell_price": "1s 25c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 9262,
+      "kind": "other",
+      "name": "Black Vitriol",
+      "quality": "common",
+      "icon": "inv_misc_gem_sapphire_03",
+      "item_level": 40,
+      "sell_price": "10s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 12363,
+      "kind": "other",
+      "name": "Arcane Crystal",
+      "quality": "uncommon",
+      "icon": "inv_misc_gem_topaz_01",
+      "item_level": 60,
+      "sell_price": "20s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 13423,
+      "kind": "other",
+      "name": "Stonescale Oil",
+      "quality": "common",
+      "icon": "inv_potion_68",
+      "item_level": 50,
+      "sell_price": "1s 25c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 18256,
+      "kind": "other",
+      "name": "Imbued Vial",
+      "quality": "common",
+      "icon": "inv_potion_87",
+      "item_level": 55,
+      "sell_price": "15s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 19943,
+      "kind": "other",
+      "name": "Massive Mojo",
+      "quality": "common",
+      "icon": "spell_nature_strength",
+      "item_level": 60,
+      "sell_price": "20s",
+      "max_stack": 20,
+      "dropped_by": null
+    }
+  ],
+  "recipes": [
+    {
+      "spell_id": 7183,
+      "name": "Elixir of Minor Defense",
+      "required_skill": 1,
+      "skill_basis": "learned with the profession",
+      "skill_levels": [
+        1,
+        55,
+        75,
+        95
+      ],
+      "learned": "profession",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Silverleaf",
+          "item_id": 765,
+          "count": 1
+        },
+        {
+          "name": "Peacebloom",
+          "item_id": 2447,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Minor Defense",
+        "item_id": 5997,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_63"
+    },
+    {
+      "spell_id": 1245250,
+      "name": "Elixir of Minor Force",
+      "required_skill": 1,
+      "skill_basis": "learned with the profession",
+      "skill_levels": [
+        1,
+        10,
+        12,
+        15
+      ],
+      "learned": "profession",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Silverleaf",
+          "item_id": 765,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Minor Force",
+        "item_id": 247755,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_77"
+    },
+    {
+      "spell_id": 1245246,
+      "name": "Minor Arcane Elixir",
+      "required_skill": 1,
+      "skill_basis": "learned with the profession",
+      "skill_levels": [
+        1,
+        10,
+        12,
+        15
+      ],
+      "learned": "profession",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Peacebloom",
+          "item_id": 2447,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Minor Arcane Elixir",
+        "item_id": 247754,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_106"
+    },
+    {
+      "spell_id": 1250793,
+      "name": "Elixir of Minor Spirit",
+      "required_skill": 15,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        15,
+        20,
+        22,
+        25
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250380,
+          "name": "Recipe: Elixir of Minor Spirit",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Earthroot",
+          "item_id": 2449,
+          "count": 2
+        },
+        {
+          "name": "Peacebloom",
+          "item_id": 2447,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Minor Spirit",
+        "item_id": 250344,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_113"
+    },
+    {
+      "spell_id": 1250788,
+      "name": "Minor Mageblood Elixir",
+      "required_skill": 25,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        25,
+        30,
+        32,
+        35
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250375,
+          "name": "Recipe: Minor Mageblood Elixir",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Mageroyal",
+          "item_id": 785,
+          "count": 2
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Minor Mageblood Elixir",
+        "item_id": 250339,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "trade_alchemy_dpotion_a12"
+    },
+    {
+      "spell_id": 1251741,
+      "name": "Minor Mender's Potion",
+      "required_skill": 30,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        30,
+        35,
+        37,
+        40
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250988,
+          "name": "Recipe: Minor Mender's Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Mageroyal",
+          "item_id": 785,
+          "count": 2
+        },
+        {
+          "name": "Bruiseweed",
+          "item_id": 2453,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Minor Mender's Potion",
+        "item_id": 250944,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "trade_alchemy_dpotion_d13"
+    },
+    {
+      "spell_id": 1251729,
+      "name": "Minor Spellblasting Potion",
+      "required_skill": 35,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        35,
+        40,
+        42,
+        45
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250976,
+          "name": "Recipe: Minor Spellblasting Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Silverleaf",
+          "item_id": 765,
+          "count": 1
+        },
+        {
+          "name": "Peacebloom",
+          "item_id": 2447,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Minor Spellblasting Potion",
+        "item_id": 250932,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "trade_alchemy_dpotion_d14"
+    },
+    {
+      "spell_id": 1251735,
+      "name": "Minor Frenzy Potion",
+      "required_skill": 40,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        40,
+        45,
+        47,
+        50
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250982,
+          "name": "Recipe: Minor Frenzy Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Earthroot",
+          "item_id": 2449,
+          "count": 1
+        },
+        {
+          "name": "Silverleaf",
+          "item_id": 765,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Minor Frenzy Potion",
+        "item_id": 250938,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "trade_alchemy_dpotion_d12"
+    },
+    {
+      "spell_id": 2332,
+      "name": "Minor Rejuvenation Potion",
+      "required_skill": 40,
+      "skill_basis": "client",
+      "skill_levels": [
+        40,
+        70,
+        90,
+        110
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Mageroyal",
+          "item_id": 785,
+          "count": 2
+        },
+        {
+          "name": "Peacebloom",
+          "item_id": 2447,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Minor Rejuvenation Potion",
+        "item_id": 2456,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_02"
+    },
+    {
+      "spell_id": 1250779,
+      "name": "Minor Cleric's Elixir",
+      "required_skill": 45,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        45,
+        50,
+        52,
+        55
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250366,
+          "name": "Recipe: Minor Cleric's Elixir",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Mageroyal",
+          "item_id": 785,
+          "count": 2
+        },
+        {
+          "name": "Bruiseweed",
+          "item_id": 2453,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Minor Cleric's Elixir",
+        "item_id": 250330,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "trade_alchemy_dpotion_a17"
+    },
+    {
+      "spell_id": 1249630,
+      "name": "Cerulean Dye",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        50,
+        70,
+        90
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Frilled Lichen",
+          "item_id": 249399,
+          "count": 2
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Cerulean Dye",
+        "item_id": 249409,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_inscription_inkcerulean01"
+    },
+    {
+      "spell_id": 3230,
+      "name": "Elixir of Minor Agility",
+      "required_skill": 50,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        50,
+        80,
+        100,
+        120
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 2553,
+          "name": "Recipe: Elixir of Minor Agility",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Swiftthistle",
+          "item_id": 2452,
+          "count": 1
+        },
+        {
+          "name": "Silverleaf",
+          "item_id": 765,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Minor Agility",
+        "item_id": 2457,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_91"
+    },
+    {
+      "spell_id": 2334,
+      "name": "Elixir of Minor Fortitude",
+      "required_skill": 50,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        50,
+        80,
+        100,
+        120
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 2554,
+          "name": "Deprecated Recipe: Elixir of Fortitude",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Earthroot",
+          "item_id": 2449,
+          "count": 2
+        },
+        {
+          "name": "Peacebloom",
+          "item_id": 2447,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Minor Fortitude",
+        "item_id": 2458,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_42"
+    },
+    {
+      "spell_id": 4508,
+      "name": "Minor Discolored Healing Potion",
+      "required_skill": 50,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        50,
+        55,
+        75,
+        95
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 4597,
+          "name": "Recipe: Minor Discolored Healing Potion",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        },
+        {
+          "name": "Peacebloom",
+          "item_id": 2447,
+          "count": 1
+        },
+        {
+          "name": "Murloc Eye",
+          "item_id": 730,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Minor Discolored Healing Potion",
+        "item_id": 4596,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_35"
+    },
+    {
+      "spell_id": 1249633,
+      "name": "Sulfuric Acid",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        50,
+        70,
+        90
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Pyrite",
+          "item_id": 249391,
+          "count": 2
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Sulfuric Acid",
+        "item_id": 249410,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "trade_alchemy"
+    },
+    {
+      "spell_id": 2329,
+      "name": "Elixir of Minor Strength",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        55,
+        75,
+        95
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Earthroot",
+          "item_id": 2449,
+          "count": 1
+        },
+        {
+          "name": "Silverleaf",
+          "item_id": 765,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Minor Strength",
+        "item_id": 2454,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_56"
+    },
+    {
+      "spell_id": 3170,
+      "name": "Minor Troll's Blood Elixir",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        60,
+        80,
+        100
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Peacebloom",
+          "item_id": 2447,
+          "count": 1
+        },
+        {
+          "name": "Earthroot",
+          "item_id": 2449,
+          "count": 2
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Minor Troll's Blood Elixir",
+        "item_id": 3382,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_78"
+    },
+    {
+      "spell_id": 6617,
+      "name": "Rage Potion",
+      "required_skill": 60,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        60,
+        90,
+        110,
+        130
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 5640,
+          "name": "Recipe: Rage Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Sharp Claw",
+          "item_id": 5635,
+          "count": 1
+        },
+        {
+          "name": "Briarthorn",
+          "item_id": 2450,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Rage Potion",
+        "item_id": 5631,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_24"
+    },
+    {
+      "spell_id": 2335,
+      "name": "Swiftness Potion",
+      "required_skill": 60,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        60,
+        90,
+        110,
+        130
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 2555,
+          "name": "Recipe: Swiftness Potion",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Eric \"The Swift\"",
+            "drop_chance_pct": 18.88
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Swiftthistle",
+          "item_id": 2452,
+          "count": 1
+        },
+        {
+          "name": "Briarthorn",
+          "item_id": 2450,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Swiftness Potion",
+        "item_id": 2459,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_95"
+    },
+    {
+      "spell_id": 1250794,
+      "name": "Elixir of Lesser Spirit",
+      "required_skill": 65,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        65,
+        70,
+        72,
+        75
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250381,
+          "name": "Recipe: Elixir of Lesser Spirit",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Wild Steelbloom",
+          "item_id": 3355,
+          "count": 2
+        },
+        {
+          "name": "Mageroyal",
+          "item_id": 785,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Lesser Spirit",
+        "item_id": 250345,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_114"
+    },
+    {
+      "spell_id": 2331,
+      "name": "Minor Mana Potion",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        65,
+        85,
+        105
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Mageroyal",
+          "item_id": 785,
+          "count": 1
+        },
+        {
+          "name": "Peacebloom",
+          "item_id": 2447,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Minor Mana Potion",
+        "item_id": 2455,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_70"
+    },
+    {
+      "spell_id": 1250789,
+      "name": "Lesser Mageblood Elixir",
+      "required_skill": 75,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        75,
+        80,
+        82,
+        85
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250376,
+          "name": "Recipe: Lesser Mageblood Elixir",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Kingsblood",
+          "item_id": 3356,
+          "count": 3
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Lesser Mageblood Elixir",
+        "item_id": 250340,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_126"
+    },
+    {
+      "spell_id": 7836,
+      "name": "Blackmouth Oil",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        80,
+        90,
+        100
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Oily Blackmouth",
+          "item_id": 6358,
+          "count": 2
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Blackmouth Oil",
+        "item_id": 6370,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_drink_12"
+    },
+    {
+      "spell_id": 1251742,
+      "name": "Lesser Mender's Potion",
+      "required_skill": 80,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        80,
+        85,
+        87,
+        90
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250989,
+          "name": "Recipe: Lesser Mender's Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Kingsblood",
+          "item_id": 3356,
+          "count": 2
+        },
+        {
+          "name": "Liferoot",
+          "item_id": 3357,
+          "count": 2
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Lesser Mender's Potion",
+        "item_id": 250945,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_potionsete"
+    },
+    {
+      "spell_id": 1244645,
+      "name": "Lesser Discolored Healing Potion",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        85,
+        105,
+        125
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        },
+        {
+          "name": "Briarthorn",
+          "item_id": 2450,
+          "count": 1
+        },
+        {
+          "name": "Murloc Eye",
+          "item_id": 730,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Lesser Discolored Healing Potion",
+        "item_id": 247239,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_36"
+    },
+    {
+      "spell_id": 1251730,
+      "name": "Lesser Spellblasting Potion",
+      "required_skill": 85,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        85,
+        90,
+        92,
+        95
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250977,
+          "name": "Recipe: Lesser Spellblasting Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Mageroyal",
+          "item_id": 785,
+          "count": 1
+        },
+        {
+          "name": "Silverleaf",
+          "item_id": 765,
+          "count": 2
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Lesser Spellblasting Potion",
+        "item_id": 250933,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_potionsetc"
+    },
+    {
+      "spell_id": 8240,
+      "name": "Elixir of Giant Growth",
+      "required_skill": 90,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        90,
+        120,
+        140,
+        160
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6663,
+          "name": "Recipe: Elixir of Giant Growth",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Deviate Fish",
+          "item_id": 6522,
+          "count": 1
+        },
+        {
+          "name": "Earthroot",
+          "item_id": 2449,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Giant Growth",
+        "item_id": 6662,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_10"
+    },
+    {
+      "spell_id": 1251736,
+      "name": "Lesser Frenzy Potion",
+      "required_skill": 90,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        90,
+        95,
+        97,
+        100
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250983,
+          "name": "Recipe: Lesser Frenzy Potion",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Raging Rot Hide",
+            "drop_chance_pct": 1.1
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Briarthorn",
+          "item_id": 2450,
+          "count": 1
+        },
+        {
+          "name": "Earthroot",
+          "item_id": 2449,
+          "count": 2
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Lesser Frenzy Potion",
+        "item_id": 250939,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_potionsetf"
+    },
+    {
+      "spell_id": 1250801,
+      "name": "Elixir of Lesser Intellect",
+      "required_skill": 95,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        95,
+        100,
+        102,
+        105
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250388,
+          "name": "Recipe: Elixir of Lesser Intellect",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Kingsblood",
+          "item_id": 3356,
+          "count": 3
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Lesser Intellect",
+        "item_id": 250353,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_43"
+    },
+    {
+      "spell_id": 1250780,
+      "name": "Lesser Cleric's Elixir",
+      "required_skill": 95,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        95,
+        100,
+        102,
+        105
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250367,
+          "name": "Recipe: Lesser Cleric's Elixir",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Kingsblood",
+          "item_id": 3356,
+          "count": 2
+        },
+        {
+          "name": "Liferoot",
+          "item_id": 3357,
+          "count": 2
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Lesser Cleric's Elixir",
+        "item_id": 250331,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_128"
+    },
+    {
+      "spell_id": 7255,
+      "name": "Holy Protection Potion",
+      "required_skill": 100,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        100,
+        130,
+        150,
+        170
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6053,
+          "name": "Recipe: Holy Protection Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Bruiseweed",
+          "item_id": 2453,
+          "count": 1
+        },
+        {
+          "name": "Swiftthistle",
+          "item_id": 2452,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Holy Protection Potion",
+        "item_id": 6051,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_09"
+    },
+    {
+      "spell_id": 3172,
+      "name": "Minor Magic Resistance Potion",
+      "required_skill": 110,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        110,
+        135,
+        155,
+        175
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 3393,
+          "name": "Recipe: Minor Magic Resistance Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Mageroyal",
+          "item_id": 785,
+          "count": 3
+        },
+        {
+          "name": "Wild Steelbloom",
+          "item_id": 3355,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Minor Magic Resistance Potion",
+        "item_id": 3384,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_08"
+    },
+    {
+      "spell_id": 1250795,
+      "name": "Elixir of Spirit",
+      "required_skill": 115,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        115,
+        120,
+        122,
+        125
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250382,
+          "name": "Recipe: Elixir of Spirit",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Bloodfury Harpy",
+            "drop_chance_pct": 0.98
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Khadgar's Whisker",
+          "item_id": 3358,
+          "count": 3
+        },
+        {
+          "name": "Kingsblood",
+          "item_id": 3356,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Spirit",
+        "item_id": 250346,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_115"
+    },
+    {
+      "spell_id": 7179,
+      "name": "Draught of Water Breathing",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        120,
+        140,
+        160
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Stranglekelp",
+          "item_id": 3820,
+          "count": 1
+        },
+        {
+          "name": "Blackmouth Oil",
+          "item_id": 6370,
+          "count": 2
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Draught of Water Breathing",
+        "item_id": 5996,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_17"
+    },
+    {
+      "spell_id": 3171,
+      "name": "Elixir of Wisdom",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        120,
+        140,
+        160
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Mageroyal",
+          "item_id": 785,
+          "count": 1
+        },
+        {
+          "name": "Briarthorn",
+          "item_id": 2450,
+          "count": 2
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Wisdom",
+        "item_id": 3383,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_06"
+    },
+    {
+      "spell_id": 1250791,
+      "name": "Lesser Arcane Elixir",
+      "required_skill": 120,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        120,
+        125,
+        127,
+        130
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250378,
+          "name": "Recipe: Lesser Arcane Elixir",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Kingsblood",
+          "item_id": 3356,
+          "count": 4
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Lesser Arcane Elixir",
+        "item_id": 250342,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_107"
+    },
+    {
+      "spell_id": 3174,
+      "name": "Potion of Poison Cleansing",
+      "required_skill": 120,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        120,
+        145,
+        165,
+        185
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 3394,
+          "name": "Recipe: Potion of Poison Cleansing",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Large Venom Sac",
+          "item_id": 1288,
+          "count": 1
+        },
+        {
+          "name": "Bruiseweed",
+          "item_id": 2453,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Potion of Poison Cleansing",
+        "item_id": 3386,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_12"
+    },
+    {
+      "spell_id": 1249631,
+      "name": "Magenta Dye",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        130,
+        142,
+        155
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Rosecap",
+          "item_id": 249424,
+          "count": 2
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Magenta Dye",
+        "item_id": 249430,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_inscription_inkpurple02"
+    },
+    {
+      "spell_id": 1251743,
+      "name": "Mender's Potion",
+      "required_skill": 130,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        130,
+        135,
+        137,
+        140
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250990,
+          "name": "Recipe: Mender's Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Wintersbite",
+          "item_id": 3819,
+          "count": 2
+        },
+        {
+          "name": "Firebloom",
+          "item_id": 4625,
+          "count": 2
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Mender's Potion",
+        "item_id": 250946,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potiond_6"
+    },
+    {
+      "spell_id": 7841,
+      "name": "Swim Speed Potion",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        130,
+        150,
+        170
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Swiftthistle",
+          "item_id": 2452,
+          "count": 1
+        },
+        {
+          "name": "Blackmouth Oil",
+          "item_id": 6370,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Swim Speed Potion",
+        "item_id": 6372,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_13"
+    },
+    {
+      "spell_id": 1244646,
+      "name": "Discolored Healing Potion",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        135,
+        155,
+        175
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        },
+        {
+          "name": "Bruiseweed",
+          "item_id": 2453,
+          "count": 1
+        },
+        {
+          "name": "Murloc Eye",
+          "item_id": 730,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Discolored Healing Potion",
+        "item_id": 247240,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_37"
+    },
+    {
+      "spell_id": 1250802,
+      "name": "Elixir of Intellect",
+      "required_skill": 135,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        135,
+        140,
+        142,
+        145
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250389,
+          "name": "Recipe: Elixir of Intellect",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Galak Mauler",
+            "drop_chance_pct": 0.87
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Khadgar's Whisker",
+          "item_id": 3358,
+          "count": 3
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Intellect",
+        "item_id": 250354,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_44"
+    },
+    {
+      "spell_id": 7256,
+      "name": "Shadow Protection Potion",
+      "required_skill": 135,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        135,
+        160,
+        180,
+        200
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6054,
+          "name": "Recipe: Shadow Protection Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Grave Moss",
+          "item_id": 3369,
+          "count": 1
+        },
+        {
+          "name": "Kingsblood",
+          "item_id": 3356,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Shadow Protection Potion",
+        "item_id": 6048,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_44"
+    },
+    {
+      "spell_id": 1251731,
+      "name": "Spellblasting Potion",
+      "required_skill": 135,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        135,
+        140,
+        142,
+        145
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250978,
+          "name": "Recipe: Spellblasting Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Wild Steelbloom",
+          "item_id": 3355,
+          "count": 1
+        },
+        {
+          "name": "Grave Moss",
+          "item_id": 3369,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Spellblasting Potion",
+        "item_id": 250934,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potiond_2"
+    },
+    {
+      "spell_id": 2333,
+      "name": "Elixir of Lesser Agility",
+      "required_skill": 140,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        140,
+        165,
+        185,
+        205
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 3396,
+          "name": "Recipe: Elixir of Lesser Agility",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Wild Steelbloom",
+          "item_id": 3355,
+          "count": 1
+        },
+        {
+          "name": "Swiftthistle",
+          "item_id": 2452,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Lesser Agility",
+        "item_id": 3390,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_92"
+    },
+    {
+      "spell_id": 1251737,
+      "name": "Frenzy Potion",
+      "required_skill": 140,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        140,
+        145,
+        147,
+        150
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250984,
+          "name": "Recipe: Frenzy Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Fadeleaf",
+          "item_id": 3818,
+          "count": 2
+        },
+        {
+          "name": "Briarthorn",
+          "item_id": 2450,
+          "count": 2
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Frenzy Potion",
+        "item_id": 250940,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potiond_3"
+    },
+    {
+      "spell_id": 1250781,
+      "name": "Cleric's Elixir",
+      "required_skill": 145,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        145,
+        150,
+        152,
+        155
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250368,
+          "name": "Recipe: Cleric's Elixir",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Xavian Hellcaller",
+            "drop_chance_pct": 1.08
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Wintersbite",
+          "item_id": 3819,
+          "count": 2
+        },
+        {
+          "name": "Firebloom",
+          "item_id": 4625,
+          "count": 2
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Cleric's Elixir",
+        "item_id": 250332,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_139"
+    },
+    {
+      "spell_id": 3173,
+      "name": "Lesser Mana Potion",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        145,
+        165,
+        185
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Mageroyal",
+          "item_id": 785,
+          "count": 1
+        },
+        {
+          "name": "Stranglekelp",
+          "item_id": 3820,
+          "count": 1
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Lesser Mana Potion",
+        "item_id": 3385,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_71"
+    },
+    {
+      "spell_id": 1250783,
+      "name": "Elixir of Fortitude",
+      "required_skill": 150,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        150,
+        155,
+        157,
+        160
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250370,
+          "name": "Recipe: Elixir of Fortitude",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Kolkar Centaur",
+            "drop_chance_pct": 1.09
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Goldthorn",
+          "item_id": 3821,
+          "count": 4
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Fortitude",
+        "item_id": 250334,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_44"
+    },
+    {
+      "spell_id": 3188,
+      "name": "Elixir of Ogre Strength",
+      "required_skill": 150,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        150,
+        175,
+        195,
+        215
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6211,
+          "name": "Recipe: Elixir of Ogre's Strength",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Earthroot",
+          "item_id": 2449,
+          "count": 1
+        },
+        {
+          "name": "Kingsblood",
+          "item_id": 3356,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Ogre Strength",
+        "item_id": 3391,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_57"
+    },
+    {
+      "spell_id": 1250798,
+      "name": "Elixir of Strength",
+      "required_skill": 150,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        150,
+        155,
+        157,
+        160
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250385,
+          "name": "Recipe: Elixir of Strength",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Shadethicket Oracle",
+            "drop_chance_pct": 0.96
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Wild Steelbloom",
+          "item_id": 3355,
+          "count": 3
+        },
+        {
+          "name": "Goldthorn",
+          "item_id": 3821,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Strength",
+        "item_id": 250349,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_58"
+    },
+    {
+      "spell_id": 7837,
+      "name": "Fire Oil",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        150,
+        160,
+        170
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Firefin Snapper",
+          "item_id": 6359,
+          "count": 2
+        },
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Fire Oil",
+        "item_id": 6371,
+        "count": 2,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_38"
+    },
+    {
+      "spell_id": 6624,
+      "name": "Free Action Potion",
+      "required_skill": 150,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        150,
+        175,
+        195,
+        215
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 5642,
+          "name": "Recipe: Free Action Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Blackmouth Oil",
+          "item_id": 6370,
+          "count": 2
+        },
+        {
+          "name": "Stranglekelp",
+          "item_id": 3820,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Free Action Potion",
+        "item_id": 5634,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_04"
+    },
+    {
+      "spell_id": 3176,
+      "name": "Lesser Troll's Blood Elixir",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        150,
+        170,
+        190
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Bruiseweed",
+          "item_id": 2453,
+          "count": 2
+        },
+        {
+          "name": "Briarthorn",
+          "item_id": 2450,
+          "count": 2
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Lesser Troll's Blood Elixir",
+        "item_id": 3388,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_79"
+    },
+    {
+      "spell_id": 3177,
+      "name": "Elixir of Lesser Defense",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        155,
+        175,
+        195
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Wild Steelbloom",
+          "item_id": 3355,
+          "count": 1
+        },
+        {
+          "name": "Stranglekelp",
+          "item_id": 3820,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Lesser Defense",
+        "item_id": 3389,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_64"
+    },
+    {
+      "spell_id": 7845,
+      "name": "Elixir of Fire Power",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        165,
+        185,
+        205
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Fire Oil",
+          "item_id": 6371,
+          "count": 2
+        },
+        {
+          "name": "Kingsblood",
+          "item_id": 3356,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Fire Power",
+        "item_id": 6373,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_55"
+    },
+    {
+      "spell_id": 1250796,
+      "name": "Elixir of Greater Spirit",
+      "required_skill": 165,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        165,
+        170,
+        172,
+        175
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250383,
+          "name": "Recipe: Elixir of Greater Spirit",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Arthas' Tears",
+          "item_id": 8836,
+          "count": 3
+        },
+        {
+          "name": "Purple Lotus",
+          "item_id": 8831,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Greater Spirit",
+        "item_id": 250347,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_116"
+    },
+    {
+      "spell_id": 7257,
+      "name": "Fire Protection Potion",
+      "required_skill": 165,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        165,
+        210,
+        230,
+        250
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6055,
+          "name": "Recipe: Fire Protection Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Small Flame Sac",
+          "item_id": 4402,
+          "count": 1
+        },
+        {
+          "name": "Fire Oil",
+          "item_id": 6371,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Fire Protection Potion",
+        "item_id": 6049,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_16"
+    },
+    {
+      "spell_id": 3449,
+      "name": "Shadow Oil",
+      "required_skill": 165,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        165,
+        190,
+        210,
+        230
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6068,
+          "name": "Recipe: Shadow Oil",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Fadeleaf",
+          "item_id": 3818,
+          "count": 4
+        },
+        {
+          "name": "Grave Moss",
+          "item_id": 3369,
+          "count": 4
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Shadow Oil",
+        "item_id": 3824,
+        "count": 2,
+        "quality": "common"
+      },
+      "focus": "Fermenter",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_23"
+    },
+    {
+      "spell_id": 3450,
+      "name": "Elixir of Lesser Fortitude",
+      "required_skill": 175,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        175,
+        195,
+        215,
+        235
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 3830,
+          "name": "Recipe: Elixir of Lesser Fortitude",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Wild Steelbloom",
+          "item_id": 3355,
+          "count": 1
+        },
+        {
+          "name": "Goldthorn",
+          "item_id": 3821,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Lesser Fortitude",
+        "item_id": 3825,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_43"
+    },
+    {
+      "spell_id": 6618,
+      "name": "Great Rage Potion",
+      "required_skill": 175,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        175,
+        195,
+        215,
+        235
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 5643,
+          "name": "Recipe: Great Rage Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Large Fang",
+          "item_id": 5637,
+          "count": 1
+        },
+        {
+          "name": "Kingsblood",
+          "item_id": 3356,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Great Rage Potion",
+        "item_id": 5633,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_21"
+    },
+    {
+      "spell_id": 1244647,
+      "name": "Greater Discolored Healing Potion",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        175,
+        195,
+        215
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        },
+        {
+          "name": "Kingsblood",
+          "item_id": 3356,
+          "count": 1
+        },
+        {
+          "name": "Murloc Eye",
+          "item_id": 730,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Greater Discolored Healing Potion",
+        "item_id": 247241,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_38"
+    },
+    {
+      "spell_id": 1250790,
+      "name": "Greater Mageblood Elixir",
+      "required_skill": 175,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        175,
+        180,
+        182,
+        185
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250377,
+          "name": "Recipe: Greater Mageblood Elixir",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Blindweed",
+          "item_id": 8839,
+          "count": 3
+        },
+        {
+          "name": "Arthas' Tears",
+          "item_id": 8836,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Greater Mageblood Elixir",
+        "item_id": 250341,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_168"
+    },
+    {
+      "spell_id": 1251744,
+      "name": "Greater Mender's Potion",
+      "required_skill": 180,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        180,
+        185,
+        187,
+        190
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250991,
+          "name": "Recipe: Greater Mender's Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Arthas' Tears",
+          "item_id": 8836,
+          "count": 2
+        },
+        {
+          "name": "Purple Lotus",
+          "item_id": 8831,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Greater Mender's Potion",
+        "item_id": 250947,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potionf_3"
+    },
+    {
+      "spell_id": 3452,
+      "name": "Mana Potion",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        180,
+        200,
+        220
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Stranglekelp",
+          "item_id": 3820,
+          "count": 1
+        },
+        {
+          "name": "Kingsblood",
+          "item_id": 3356,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Mana Potion",
+        "item_id": 3827,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_72"
+    },
+    {
+      "spell_id": 3451,
+      "name": "Troll's Blood Elixir",
+      "required_skill": 180,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        180,
+        200,
+        220,
+        240
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 3831,
+          "name": "Recipe: Troll's Blood Elixir",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Liferoot",
+          "item_id": 3357,
+          "count": 1
+        },
+        {
+          "name": "Bruiseweed",
+          "item_id": 2453,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Troll's Blood Elixir",
+        "item_id": 3826,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_80"
+    },
+    {
+      "spell_id": 1251732,
+      "name": "Greater Spellblasting Potion",
+      "required_skill": 185,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        185,
+        190,
+        192,
+        195
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250979,
+          "name": "Recipe: Greater Spellblasting Potion",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Kingsblood",
+          "item_id": 3356,
+          "count": 2
+        },
+        {
+          "name": "Fadeleaf",
+          "item_id": 3818,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Greater Spellblasting Potion",
+        "item_id": 250935,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potionf_4"
+    },
+    {
+      "spell_id": 3448,
+      "name": "Lesser Invisibility Potion",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        185,
+        205,
+        225
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Fadeleaf",
+          "item_id": 3818,
+          "count": 1
+        },
+        {
+          "name": "Wild Steelbloom",
+          "item_id": 3355,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Lesser Invisibility Potion",
+        "item_id": 3823,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_18"
+    },
+    {
+      "spell_id": 11447,
+      "name": "Draught of Water Walking",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        190,
+        210,
+        230
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Blackmouth Oil",
+          "item_id": 6370,
+          "count": 1
+        },
+        {
+          "name": "Liferoot",
+          "item_id": 3357,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Draught of Water Walking",
+        "item_id": 8827,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_15"
+    },
+    {
+      "spell_id": 21923,
+      "name": "Elixir of Frost Power",
+      "required_skill": 190,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        190,
+        210,
+        230,
+        250
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 17709,
+          "name": "Recipe: Elixir of Frost Power",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Wintersbite",
+          "item_id": 3819,
+          "count": 2
+        },
+        {
+          "name": "Khadgar's Whisker",
+          "item_id": 3358,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Frost Power",
+        "item_id": 17708,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_76"
+    },
+    {
+      "spell_id": 7258,
+      "name": "Frost Protection Potion",
+      "required_skill": 190,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        190,
+        205,
+        225,
+        245
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6056,
+          "name": "Recipe: Frost Protection Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Wintersbite",
+          "item_id": 3819,
+          "count": 1
+        },
+        {
+          "name": "Goldthorn",
+          "item_id": 3821,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Frost Protection Potion",
+        "item_id": 6050,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_13"
+    },
+    {
+      "spell_id": 1251738,
+      "name": "Greater Frenzy Potion",
+      "required_skill": 190,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        190,
+        195,
+        197,
+        200
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250985,
+          "name": "Recipe: Greater Frenzy Potion",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Firebloom",
+          "item_id": 4625,
+          "count": 3
+        },
+        {
+          "name": "Fadeleaf",
+          "item_id": 3818,
+          "count": 2
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Greater Frenzy Potion",
+        "item_id": 250941,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potionf_1"
+    },
+    {
+      "spell_id": 7259,
+      "name": "Nature Protection Potion",
+      "required_skill": 190,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        190,
+        210,
+        230,
+        250
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6057,
+          "name": "Recipe: Nature Protection Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Liferoot",
+          "item_id": 3357,
+          "count": 1
+        },
+        {
+          "name": "Stranglekelp",
+          "item_id": 3820,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Nature Protection Potion",
+        "item_id": 6052,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_06"
+    },
+    {
+      "spell_id": 3453,
+      "name": "Draught of Detect Lesser Invisibility",
+      "required_skill": 195,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        195,
+        215,
+        235,
+        255
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 3832,
+          "name": "Recipe: Elixir of Detect Lesser Invisibility",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Khadgar's Whisker",
+          "item_id": 3358,
+          "count": 1
+        },
+        {
+          "name": "Fadeleaf",
+          "item_id": 3818,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Draught of Detect Lesser Invisibility",
+        "item_id": 3828,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_01"
+    },
+    {
+      "spell_id": 1250782,
+      "name": "Greater Cleric's Elixir",
+      "required_skill": 195,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        195,
+        200,
+        202,
+        205
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250369,
+          "name": "Recipe: Greater Cleric's Elixir",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Arthas' Tears",
+          "item_id": 8836,
+          "count": 3
+        },
+        {
+          "name": "Purple Lotus",
+          "item_id": 8831,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Greater Cleric's Elixir",
+        "item_id": 250333,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_150"
+    },
+    {
+      "spell_id": 1250776,
+      "name": "Potion of Predatory Senses",
+      "required_skill": 195,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        195,
+        200,
+        202,
+        205
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250363,
+          "name": "Recipe: Potion of Predatory Senses",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Nether Sorceress",
+            "drop_chance_pct": 1.25
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Fadeleaf",
+          "item_id": 3818,
+          "count": 2
+        },
+        {
+          "name": "Goldthorn",
+          "item_id": 3821,
+          "count": 2
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Potion of Predatory Senses",
+        "item_id": 250327,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "trade_alchemy_dpotion_d12"
+    },
+    {
+      "spell_id": 1250784,
+      "name": "Elixir of Greater Fortitude",
+      "required_skill": 200,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        200,
+        205,
+        207,
+        210
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250371,
+          "name": "Recipe: Elixir of Greater Fortitude",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Sungrass",
+          "item_id": 8838,
+          "count": 4
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Greater Fortitude",
+        "item_id": 250335,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_45"
+    },
+    {
+      "spell_id": 3454,
+      "name": "Frost Oil",
+      "required_skill": 200,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        200,
+        220,
+        240,
+        260
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 14634,
+          "name": "Recipe: Frost Oil",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Cenarion Hold Infantry",
+            "drop_chance_pct": null
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Khadgar's Whisker",
+          "item_id": 3358,
+          "count": 4
+        },
+        {
+          "name": "Wintersbite",
+          "item_id": 3819,
+          "count": 2
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Frost Oil",
+        "item_id": 3829,
+        "count": 2,
+        "quality": "common"
+      },
+      "focus": "Fermenter",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_20"
+    },
+    {
+      "spell_id": 11449,
+      "name": "Elixir of Agility",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        205,
+        225,
+        245
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Stranglekelp",
+          "item_id": 3820,
+          "count": 1
+        },
+        {
+          "name": "Goldthorn",
+          "item_id": 3821,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Agility",
+        "item_id": 8949,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_93"
+    },
+    {
+      "spell_id": 11456,
+      "name": "Goblin Rocket Fuel",
+      "required_skill": 210,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        210,
+        225,
+        245,
+        265
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 10644,
+          "name": "Recipe: Goblin Rocket Fuel",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Firebloom",
+          "item_id": 4625,
+          "count": 1
+        },
+        {
+          "name": "Volatile Rum",
+          "item_id": 9260,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Goblin Rocket Fuel",
+        "item_id": 9061,
+        "count": 2,
+        "quality": "common"
+      },
+      "focus": "Fermenter",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_cask_02"
+    },
+    {
+      "spell_id": 11453,
+      "name": "Magic Resistance Potion",
+      "required_skill": 210,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        210,
+        225,
+        245,
+        265
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 9293,
+          "name": "Recipe: Magic Resistance Potion",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Khadgar's Whisker",
+          "item_id": 3358,
+          "count": 1
+        },
+        {
+          "name": "Purple Lotus",
+          "item_id": 8831,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Magic Resistance Potion",
+        "item_id": 9036,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_120"
+    },
+    {
+      "spell_id": 11450,
+      "name": "Elixir of Defense",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        215,
+        235,
+        255
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Wild Steelbloom",
+          "item_id": 3355,
+          "count": 1
+        },
+        {
+          "name": "Goldthorn",
+          "item_id": 3821,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Defense",
+        "item_id": 8951,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_65"
+    },
+    {
+      "spell_id": 4942,
+      "name": "Lesser Stoneshield Potion",
+      "required_skill": 215,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        215,
+        230,
+        250,
+        270
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 4624,
+          "name": "Recipe: Lesser Stoneshield Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Mithril Ore",
+          "item_id": 3858,
+          "count": 1
+        },
+        {
+          "name": "Goldthorn",
+          "item_id": 3821,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Lesser Stoneshield Potion",
+        "item_id": 4623,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_67"
+    },
+    {
+      "spell_id": 12609,
+      "name": "Catseye Draught",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        220,
+        240,
+        260
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Goldthorn",
+          "item_id": 3821,
+          "count": 1
+        },
+        {
+          "name": "Fadeleaf",
+          "item_id": 3818,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Catseye Draught",
+        "item_id": 10592,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_36"
+    },
+    {
+      "spell_id": 11448,
+      "name": "Greater Mana Potion",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        220,
+        240,
+        260
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Khadgar's Whisker",
+          "item_id": 3358,
+          "count": 1
+        },
+        {
+          "name": "Goldthorn",
+          "item_id": 3821,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Greater Mana Potion",
+        "item_id": 6149,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_73"
+    },
+    {
+      "spell_id": 11451,
+      "name": "Oil of Immolation",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        220,
+        240,
+        260
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Firebloom",
+          "item_id": 4625,
+          "count": 1
+        },
+        {
+          "name": "Goldthorn",
+          "item_id": 3821,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Oil of Immolation",
+        "item_id": 8956,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_11"
+    },
+    {
+      "spell_id": 11459,
+      "name": "Philosopher's Stone",
+      "required_skill": 225,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        225,
+        240,
+        260,
+        280
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 9303,
+          "name": "Recipe: Philosopher's Stone",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Iron Bar",
+          "item_id": 3575,
+          "count": 4
+        },
+        {
+          "name": "Black Vitriol",
+          "item_id": 9262,
+          "count": 1
+        },
+        {
+          "name": "Purple Lotus",
+          "item_id": 8831,
+          "count": 4
+        },
+        {
+          "name": "Firebloom",
+          "item_id": 4625,
+          "count": 4
+        }
+      ],
+      "creates": {
+        "name": "Philosopher's Stone",
+        "item_id": 9149,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_orb_01"
+    },
+    {
+      "spell_id": 11452,
+      "name": "Restorative Potion",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        225,
+        245,
+        265
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Elemental Earth",
+          "item_id": 7067,
+          "count": 1
+        },
+        {
+          "name": "Goldthorn",
+          "item_id": 3821,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Restorative Potion",
+        "item_id": 9030,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_01"
+    },
+    {
+      "spell_id": 11479,
+      "name": "Transmute: Iron to Gold",
+      "required_skill": 225,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        225,
+        240,
+        260,
+        280
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 9304,
+          "name": "Recipe: Transmute Iron to Gold",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Corporal Keeshan",
+            "drop_chance_pct": null
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Iron Bar",
+          "item_id": 3575,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Gold Bar",
+        "item_id": 3577,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_ingot_03"
+    },
+    {
+      "spell_id": 11480,
+      "name": "Transmute: Mithril to Truesilver",
+      "required_skill": 225,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        225,
+        240,
+        260,
+        280
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 9305,
+          "name": "Recipe: Transmute Mithril to Truesilver",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Mithril Bar",
+          "item_id": 3860,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Truesilver Bar",
+        "item_id": 6037,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_ingot_08"
+    },
+    {
+      "spell_id": 11458,
+      "name": "Wildvine Potion",
+      "required_skill": 225,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        225,
+        225,
+        237,
+        250
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 9294,
+          "name": "Recipe: Wildvine Potion",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Wildvine",
+          "item_id": 8153,
+          "count": 1
+        },
+        {
+          "name": "Purple Lotus",
+          "item_id": 8831,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Wildvine Potion",
+        "item_id": 9144,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_34"
+    },
+    {
+      "spell_id": 22808,
+      "name": "Draught of Greater Water Breathing",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        230,
+        250,
+        270
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Ichor of Undeath",
+          "item_id": 7972,
+          "count": 1
+        },
+        {
+          "name": "Purple Lotus",
+          "item_id": 8831,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Draught of Greater Water Breathing",
+        "item_id": 18294,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_05"
+    },
+    {
+      "spell_id": 1244648,
+      "name": "Superior Discolored Healing Potion",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        230,
+        250,
+        270
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        },
+        {
+          "name": "Sungrass",
+          "item_id": 8838,
+          "count": 1
+        },
+        {
+          "name": "Murloc Eye",
+          "item_id": 730,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Superior Discolored Healing Potion",
+        "item_id": 247242,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_39"
+    },
+    {
+      "spell_id": 1251745,
+      "name": "Superior Mender's Potion",
+      "required_skill": 230,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        230,
+        235,
+        237,
+        240
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250992,
+          "name": "Recipe: Superior Mender's Potion",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Vilebranch Witch Doctor",
+            "drop_chance_pct": 0.96
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Sungrass",
+          "item_id": 8838,
+          "count": 2
+        },
+        {
+          "name": "Arthas' Tears",
+          "item_id": 8836,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Superior Mender's Potion",
+        "item_id": 250948,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_potiona3"
+    },
+    {
+      "spell_id": 1249632,
+      "name": "Viridian Dye",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        230,
+        250,
+        270
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Stranglevine",
+          "item_id": 249274,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Viridian Dye",
+        "item_id": 249431,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": "Fermenter",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_inscription_inkgreen01"
+    },
+    {
+      "spell_id": 11464,
+      "name": "Invisibility Potion",
+      "required_skill": 235,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        235,
+        250,
+        270,
+        290
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 9295,
+          "name": "Recipe: Invisibility Potion",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Ghost Mushroom",
+          "item_id": 8845,
+          "count": 1
+        },
+        {
+          "name": "Sungrass",
+          "item_id": 8838,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Invisibility Potion",
+        "item_id": 9172,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_25"
+    },
+    {
+      "spell_id": 1251733,
+      "name": "Superior Spellblasting Potion",
+      "required_skill": 235,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        235,
+        240,
+        242,
+        245
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250980,
+          "name": "Recipe: Superior Spellblasting Potion",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Spitelash Screamer",
+            "drop_chance_pct": 0.9
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Wintersbite",
+          "item_id": 3819,
+          "count": 2
+        },
+        {
+          "name": "Khadgar's Whisker",
+          "item_id": 3358,
+          "count": 2
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Superior Spellblasting Potion",
+        "item_id": 250936,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_potiona2"
+    },
+    {
+      "spell_id": 11468,
+      "name": "Draught of Dream Vision",
+      "required_skill": 240,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        240,
+        255,
+        275,
+        295
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 9297,
+          "name": "Recipe: Draught of Dream Vision",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Purple Lotus",
+          "item_id": 8831,
+          "count": 3
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Draught of Dream Vision",
+        "item_id": 9197,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_14"
+    },
+    {
+      "spell_id": 11466,
+      "name": "Gift of Arthas",
+      "required_skill": 240,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        240,
+        255,
+        275,
+        295
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 9296,
+          "name": "Recipe: Gift of Arthas",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Arthas' Tears",
+          "item_id": 8836,
+          "count": 1
+        },
+        {
+          "name": "Blindweed",
+          "item_id": 8839,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Gift of Arthas",
+        "item_id": 9088,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_28"
+    },
+    {
+      "spell_id": 1251739,
+      "name": "Superior Frenzy Potion",
+      "required_skill": 240,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        240,
+        245,
+        247,
+        250
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250986,
+          "name": "Recipe: Superior Frenzy Potion",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Northspring Roguefeather",
+            "drop_chance_pct": 1.38
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Blindweed",
+          "item_id": 8839,
+          "count": 3
+        },
+        {
+          "name": "Firebloom",
+          "item_id": 4625,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Superior Frenzy Potion",
+        "item_id": 250942,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_potiona6"
+    },
+    {
+      "spell_id": 1251751,
+      "name": "Dragonfire Potion",
+      "required_skill": 245,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        245,
+        250,
+        252,
+        255
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250997,
+          "name": "Recipe: Dragonfire Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Mountain Silversage",
+          "item_id": 13465,
+          "count": 2
+        },
+        {
+          "name": "Firebloom",
+          "item_id": 4625,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Dragonfire Potion",
+        "item_id": 250953,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_33"
+    },
+    {
+      "spell_id": 11460,
+      "name": "Draught of Detect Undead",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        245,
+        265,
+        285
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Arthas' Tears",
+          "item_id": 8836,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Draught of Detect Undead",
+        "item_id": 9154,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_53"
+    },
+    {
+      "spell_id": 15833,
+      "name": "Dreamless Sleep Potion",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        245,
+        265,
+        285
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Purple Lotus",
+          "item_id": 8831,
+          "count": 3
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Dreamless Sleep Potion",
+        "item_id": 12190,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_83"
+    },
+    {
+      "spell_id": 11472,
+      "name": "Elixir of Greater Strength",
+      "required_skill": 245,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        245,
+        260,
+        280,
+        300
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 9298,
+          "name": "Recipe: Elixir of Giants",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Sungrass",
+          "item_id": 8838,
+          "count": 1
+        },
+        {
+          "name": "Gromsblood",
+          "item_id": 8846,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Greater Strength",
+        "item_id": 9206,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_59"
+    },
+    {
+      "spell_id": 11473,
+      "name": "Ghost Dye",
+      "required_skill": 245,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        245,
+        260,
+        280,
+        300
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 9302,
+          "name": "Recipe: Ghost Dye",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Ghost Mushroom",
+          "item_id": 8845,
+          "count": 2
+        },
+        {
+          "name": "Purple Dye",
+          "item_id": 4342,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Ghost Dye",
+        "item_id": 9210,
+        "count": 2,
+        "quality": "common"
+      },
+      "focus": "Fermenter",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_poison_mindnumbing"
+    },
+    {
+      "spell_id": 11461,
+      "name": "Arcane Elixir",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        250,
+        270,
+        290
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Blindweed",
+          "item_id": 8839,
+          "count": 1
+        },
+        {
+          "name": "Goldthorn",
+          "item_id": 3821,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Arcane Elixir",
+        "item_id": 9155,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_30"
+    },
+    {
+      "spell_id": 1244421,
+      "name": "Distilled Firewater",
+      "required_skill": 250,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        250,
+        260,
+        265,
+        270
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 236754,
+          "name": "Recipe: Distilled Firewater",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Wintersbite",
+          "item_id": 3819,
+          "count": 4
+        },
+        {
+          "name": "Gromsblood",
+          "item_id": 8846,
+          "count": 2
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Distilled Firewater",
+        "item_id": 246948,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_92"
+    },
+    {
+      "spell_id": 11465,
+      "name": "Elixir of Greater Intellect",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        250,
+        270,
+        290
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Blindweed",
+          "item_id": 8839,
+          "count": 1
+        },
+        {
+          "name": "Khadgar's Whisker",
+          "item_id": 3358,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Greater Intellect",
+        "item_id": 9179,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_10"
+    },
+    {
+      "spell_id": 26277,
+      "name": "Elixir of Holy Power",
+      "required_skill": 250,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        250,
+        265,
+        285,
+        305
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 21547,
+          "name": "Recipe: Elixir of Holy Power",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Fire Oil",
+          "item_id": 6371,
+          "count": 3
+        },
+        {
+          "name": "Firebloom",
+          "item_id": 4625,
+          "count": 3
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Holy Power",
+        "item_id": 21546,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_62"
+    },
+    {
+      "spell_id": 11476,
+      "name": "Elixir of Shadow Power",
+      "required_skill": 250,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        250,
+        265,
+        285,
+        305
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 9301,
+          "name": "Recipe: Elixir of Shadow Power",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Batrider Pele'keiki",
+            "drop_chance_pct": null
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Ghost Mushroom",
+          "item_id": 8845,
+          "count": 3
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Shadow Power",
+        "item_id": 9264,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_48"
+    },
+    {
+      "spell_id": 1250778,
+      "name": "Elixir of the Phalanx",
+      "required_skill": 250,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        250,
+        255,
+        257,
+        260
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250365,
+          "name": "Recipe: Elixir of the Phalanx",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Golden Sansam",
+          "item_id": 13464,
+          "count": 2
+        },
+        {
+          "name": "Sungrass",
+          "item_id": 8838,
+          "count": 4
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of the Phalanx",
+        "item_id": 250329,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "trade_alchemy_dpotion_a25"
+    },
+    {
+      "spell_id": 3175,
+      "name": "Limited Invulnerability Potion",
+      "required_skill": 250,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        250,
+        275,
+        295,
+        315
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 3395,
+          "name": "Recipe: Limited Invulnerability Potion",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Blindweed",
+          "item_id": 8839,
+          "count": 2
+        },
+        {
+          "name": "Ghost Mushroom",
+          "item_id": 8845,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Limited Invulnerability Potion",
+        "item_id": 3387,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_62"
+    },
+    {
+      "spell_id": 11477,
+      "name": "Potion of Demon Slaying",
+      "required_skill": 250,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        250,
+        265,
+        285,
+        305
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 9300,
+          "name": "Recipe: Potion of Demon Slaying",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Cenarion Hold Infantry",
+            "drop_chance_pct": null
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Gromsblood",
+          "item_id": 8846,
+          "count": 1
+        },
+        {
+          "name": "Ghost Mushroom",
+          "item_id": 8845,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Potion of Demon Slaying",
+        "item_id": 9224,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_27"
+    },
+    {
+      "spell_id": 17551,
+      "name": "Stonescale Oil",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        250,
+        255,
+        260
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Stonescale Eel",
+          "item_id": 13422,
+          "count": 1
+        },
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Stonescale Oil",
+        "item_id": 13423,
+        "count": 2,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_68"
+    },
+    {
+      "spell_id": 11467,
+      "name": "Elixir of Greater Agility",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        255,
+        275,
+        295
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Sungrass",
+          "item_id": 8838,
+          "count": 1
+        },
+        {
+          "name": "Goldthorn",
+          "item_id": 3821,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Greater Agility",
+        "item_id": 9187,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_94"
+    },
+    {
+      "spell_id": 17552,
+      "name": "Mighty Rage Potion",
+      "required_skill": 255,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        255,
+        270,
+        290,
+        310
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13476,
+          "name": "Recipe: Mighty Rage Potion",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Blackrock Slayer",
+            "drop_chance_pct": 3.23
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Gromsblood",
+          "item_id": 8846,
+          "count": 3
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Mighty Rage Potion",
+        "item_id": 13442,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_41"
+    },
+    {
+      "spell_id": 17553,
+      "name": "Superior Mana Potion",
+      "required_skill": 260,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        260,
+        275,
+        295,
+        315
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13477,
+          "name": "Recipe: Superior Mana Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Sungrass",
+          "item_id": 8838,
+          "count": 2
+        },
+        {
+          "name": "Blindweed",
+          "item_id": 8839,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Superior Mana Potion",
+        "item_id": 13443,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_74"
+    },
+    {
+      "spell_id": 1251749,
+      "name": "Caustic Smog Potion",
+      "required_skill": 265,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        265,
+        270,
+        272,
+        275
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250995,
+          "name": "Recipe: Caustic Smog Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Ghost Mushroom",
+          "item_id": 8845,
+          "count": 2
+        },
+        {
+          "name": "Grave Moss",
+          "item_id": 3369,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Caustic Smog Potion",
+        "item_id": 250951,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "trade_alchemy_dpotion_c26"
+    },
+    {
+      "spell_id": 11478,
+      "name": "Draught of Detect Demon",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        265,
+        285,
+        305
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Gromsblood",
+          "item_id": 8846,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Draught of Detect Demon",
+        "item_id": 9233,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_53"
+    },
+    {
+      "spell_id": 17554,
+      "name": "Elixir of Greater Defense",
+      "required_skill": 265,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        265,
+        280,
+        300,
+        320
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13478,
+          "name": "Recipe: Elixir of Superior Defense",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Stonescale Oil",
+          "item_id": 13423,
+          "count": 2
+        },
+        {
+          "name": "Sungrass",
+          "item_id": 8838,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Greater Defense",
+        "item_id": 13445,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_66"
+    },
+    {
+      "spell_id": 17555,
+      "name": "Elixir of the Sages",
+      "required_skill": 270,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        270,
+        285,
+        305,
+        325
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13479,
+          "name": "Recipe: Elixir of the Sages",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Commander Eligor Dawnbringer",
+            "drop_chance_pct": null
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 1
+        },
+        {
+          "name": "Plaguebloom",
+          "item_id": 13466,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of the Sages",
+        "item_id": 13447,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_29"
+    },
+    {
+      "spell_id": 17632,
+      "name": "Alchemist's Stone",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        315,
+        322,
+        330
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13517,
+          "name": "Recipe: Alchemist's Stone",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": {
+            "faction": "Barkskin Burrow",
+            "standing": "Exalted"
+          }
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Essence of Fire",
+          "item_id": 7078,
+          "count": 8
+        },
+        {
+          "name": "Essence of Earth",
+          "item_id": 7076,
+          "count": 8
+        },
+        {
+          "name": "Essence of Air",
+          "item_id": 7082,
+          "count": 8
+        },
+        {
+          "name": "Essence of Water",
+          "item_id": 7080,
+          "count": 8
+        },
+        {
+          "name": "Living Essence",
+          "item_id": 12803,
+          "count": 8
+        },
+        {
+          "name": "Black Vitriol",
+          "item_id": 9262,
+          "count": 2
+        },
+        {
+          "name": "Black Lotus",
+          "item_id": 13468,
+          "count": 4
+        }
+      ],
+      "creates": {
+        "name": "Alchemist's Stone",
+        "item_id": 13503,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": "Alchemy Lab",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_orb_02"
+    },
+    {
+      "spell_id": 17557,
+      "name": "Elixir of Brute Force",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        290,
+        310,
+        330
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13481,
+          "name": "Recipe: Elixir of Brute Force",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Gromsblood",
+          "item_id": 8846,
+          "count": 2
+        },
+        {
+          "name": "Plaguebloom",
+          "item_id": 13466,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Brute Force",
+        "item_id": 13453,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_40"
+    },
+    {
+      "spell_id": 1250777,
+      "name": "Elixir of Cunning",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        280,
+        282,
+        285
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250364,
+          "name": "Recipe: Elixir of Cunning",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 3
+        },
+        {
+          "name": "Gromsblood",
+          "item_id": 8846,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Cunning",
+        "item_id": 250328,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_166"
+    },
+    {
+      "spell_id": 1250799,
+      "name": "Elixir of Ferocity",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        280,
+        282,
+        285
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250386,
+          "name": "Recipe: Elixir of Ferocity",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Gromsblood",
+          "item_id": 8846,
+          "count": 3
+        },
+        {
+          "name": "Ghost Mushroom",
+          "item_id": 8845,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Ferocity",
+        "item_id": 250350,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_161"
+    },
+    {
+      "spell_id": 1250787,
+      "name": "Elixir of Sages",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        280,
+        282,
+        285
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250374,
+          "name": "Recipe: Elixir of Sages",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 4
+        },
+        {
+          "name": "Golden Sansam",
+          "item_id": 13464,
+          "count": 2
+        },
+        {
+          "name": "Imbued Vial",
+          "item_id": 18256,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Sages",
+        "item_id": 250338,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_165"
+    },
+    {
+      "spell_id": 1250797,
+      "name": "Elixir of the Whale",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        280,
+        282,
+        285
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250384,
+          "name": "Recipe: Elixir of the Whale",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 3
+        },
+        {
+          "name": "Gromsblood",
+          "item_id": 8846,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of the Whale",
+        "item_id": 250348,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_163"
+    },
+    {
+      "spell_id": 24366,
+      "name": "Greater Dreamless Sleep Potion",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        290,
+        310,
+        330
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 20012,
+          "name": "Recipe: Greater Dreamless Sleep",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 2
+        },
+        {
+          "name": "Golden Sansam",
+          "item_id": 13464,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Greater Dreamless Sleep Potion",
+        "item_id": 20002,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_83"
+    },
+    {
+      "spell_id": 24365,
+      "name": "Mageblood Elixir",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        290,
+        310,
+        330
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 20011,
+          "name": "Recipe: Mageblood Elixir",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 1
+        },
+        {
+          "name": "Plaguebloom",
+          "item_id": 13466,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Mageblood Elixir",
+        "item_id": 20007,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_137"
+    },
+    {
+      "spell_id": 1251748,
+      "name": "Potion of Venomous Blood",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        280,
+        282,
+        285
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250994,
+          "name": "Recipe: Potion of Venomous Blood",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Gromsblood",
+          "item_id": 8846,
+          "count": 3
+        },
+        {
+          "name": "Plaguebloom",
+          "item_id": 13466,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Potion of Venomous Blood",
+        "item_id": 250950,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_19"
+    },
+    {
+      "spell_id": 17559,
+      "name": "Transmute: Air to Fire",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        275,
+        282,
+        290
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13482,
+          "name": "Recipe: Transmute Air to Fire",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Essence of Air",
+          "item_id": 7082,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Essence of Fire",
+        "item_id": 7078,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "spell_fire_volcano"
+    },
+    {
+      "spell_id": 17187,
+      "name": "Transmute: Arcanite",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        275,
+        282,
+        290
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 12958,
+          "name": "Recipe: Transmute Arcanite",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Thorium Bar",
+          "item_id": 12359,
+          "count": 1
+        },
+        {
+          "name": "Arcane Crystal",
+          "item_id": 12363,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Arcanite Bar",
+        "item_id": 12360,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_stonetablet_05"
+    },
+    {
+      "spell_id": 17566,
+      "name": "Transmute: Earth to Life",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        275,
+        282,
+        290
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13489,
+          "name": "Recipe: Transmute Earth to Life",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Essence of Earth",
+          "item_id": 7076,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Living Essence",
+        "item_id": 12803,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "spell_nature_abolishmagic"
+    },
+    {
+      "spell_id": 17561,
+      "name": "Transmute: Earth to Water",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        275,
+        282,
+        290
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13484,
+          "name": "Recipe: Transmute Earth to Water",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Essence of Earth",
+          "item_id": 7076,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Essence of Water",
+        "item_id": 7080,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "spell_nature_acid_01"
+    },
+    {
+      "spell_id": 17560,
+      "name": "Transmute: Fire to Earth",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        275,
+        282,
+        290
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13483,
+          "name": "Recipe: Transmute Fire to Earth",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Essence of Fire",
+          "item_id": 7078,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Essence of Earth",
+        "item_id": 7076,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "spell_nature_strengthofearthtotem02"
+    },
+    {
+      "spell_id": 1317279,
+      "name": "Transmute: Legionite",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        275,
+        282,
+        290
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 284871,
+          "name": "Recipe: Transmute Legionite",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Heavy Thorium Bar",
+          "item_id": 251291,
+          "count": 1
+        },
+        {
+          "name": "Fel Crystal",
+          "item_id": 248819,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Legionite Bar",
+        "item_id": 251290,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_blacksmithing_70_demonsteelbar"
+    },
+    {
+      "spell_id": 17565,
+      "name": "Transmute: Life to Earth",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        275,
+        282,
+        290
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13488,
+          "name": "Recipe: Transmute Life to Earth",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Living Essence",
+          "item_id": 12803,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Essence of Earth",
+        "item_id": 7076,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "spell_nature_strengthofearthtotem02"
+    },
+    {
+      "spell_id": 17563,
+      "name": "Transmute: Undeath to Water",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        275,
+        282,
+        290
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13486,
+          "name": "Recipe: Transmute Undeath to Water",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Essence of Undeath",
+          "item_id": 12808,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Essence of Water",
+        "item_id": 7080,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "spell_nature_acid_01"
+    },
+    {
+      "spell_id": 17562,
+      "name": "Transmute: Water to Air",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        275,
+        282,
+        290
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13485,
+          "name": "Recipe: Transmute Water to Air",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Essence of Water",
+          "item_id": 7080,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Essence of Air",
+        "item_id": 7082,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "spell_nature_earthbind"
+    },
+    {
+      "spell_id": 17564,
+      "name": "Transmute: Water to Undeath",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        275,
+        282,
+        290
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13487,
+          "name": "Recipe: Transmute Water to Undeath",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Essence of Water",
+          "item_id": 7080,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Essence of Undeath",
+        "item_id": 12808,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "spell_shadow_shadetruesight"
+    },
+    {
+      "spell_id": 17571,
+      "name": "Elixir of the Mongoose",
+      "required_skill": 280,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        280,
+        295,
+        315,
+        335
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13491,
+          "name": "Recipe: Elixir of the Mongoose",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Commander Eligor Dawnbringer",
+            "drop_chance_pct": null
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Mountain Silversage",
+          "item_id": 13465,
+          "count": 2
+        },
+        {
+          "name": "Plaguebloom",
+          "item_id": 13466,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of the Mongoose",
+        "item_id": 13452,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_32"
+    },
+    {
+      "spell_id": 1250786,
+      "name": "Elixir of the Owl",
+      "required_skill": 280,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        280,
+        285,
+        287,
+        290
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250373,
+          "name": "Recipe: Elixir of the Owl",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 4
+        },
+        {
+          "name": "Mountain Silversage",
+          "item_id": 13465,
+          "count": 2
+        },
+        {
+          "name": "Imbued Vial",
+          "item_id": 18256,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of the Owl",
+        "item_id": 250337,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_164"
+    },
+    {
+      "spell_id": 17570,
+      "name": "Greater Stoneshield Potion",
+      "required_skill": 280,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        280,
+        295,
+        315,
+        335
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13490,
+          "name": "Recipe: Greater Stoneshield Potion",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Stonescale Oil",
+          "item_id": 13423,
+          "count": 3
+        },
+        {
+          "name": "Thorium Ore",
+          "item_id": 10620,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Greater Stoneshield Potion",
+        "item_id": 13455,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_69"
+    },
+    {
+      "spell_id": 1251747,
+      "name": "Major Mender's Potion",
+      "required_skill": 280,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        280,
+        285,
+        287,
+        290
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250993,
+          "name": "Recipe: Major Mender's Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 3
+        },
+        {
+          "name": "Sungrass",
+          "item_id": 8838,
+          "count": 1
+        },
+        {
+          "name": "Imbued Vial",
+          "item_id": 18256,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Major Mender's Potion",
+        "item_id": 250949,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potione_2"
+    },
+    {
+      "spell_id": 1251753,
+      "name": "Potion of Beast Slaying",
+      "required_skill": 280,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        280,
+        285,
+        287,
+        290
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250999,
+          "name": "Recipe: Potion of Beast Slaying",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Gromsblood",
+          "item_id": 8846,
+          "count": 2
+        },
+        {
+          "name": "Plaguebloom",
+          "item_id": 13466,
+          "count": 2
+        },
+        {
+          "name": "Imbued Vial",
+          "item_id": 18256,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Potion of Beast Slaying",
+        "item_id": 250955,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_alchemy_80_potion02yellow"
+    },
+    {
+      "spell_id": 1251752,
+      "name": "Potion of Elemental Purging",
+      "required_skill": 280,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        280,
+        285,
+        287,
+        290
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250998,
+          "name": "Recipe: Potion of Elemental Purging",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Firebloom",
+          "item_id": 4625,
+          "count": 2
+        },
+        {
+          "name": "Wintersbite",
+          "item_id": 3819,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Potion of Elemental Purging",
+        "item_id": 250954,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_alchemy_80_potion02blue"
+    },
+    {
+      "spell_id": 1250792,
+      "name": "Elixir of Nature Power",
+      "required_skill": 285,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        285,
+        290,
+        292,
+        295
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250379,
+          "name": "Recipe: Elixir of Nature Power",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Golden Sansam",
+          "item_id": 13464,
+          "count": 4
+        },
+        {
+          "name": "Sungrass",
+          "item_id": 8838,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Nature Power",
+        "item_id": 250343,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_97"
+    },
+    {
+      "spell_id": 1250785,
+      "name": "Elixir of Wicked Regeneration",
+      "required_skill": 285,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        285,
+        290,
+        292,
+        295
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250372,
+          "name": "Recipe: Elixir of Wicked Regeneration",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Golden Sansam",
+          "item_id": 13464,
+          "count": 3
+        },
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of Wicked Regeneration",
+        "item_id": 250336,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "trade_alchemy_dpotion_a22"
+    },
+    {
+      "spell_id": 17573,
+      "name": "Greater Arcane Elixir",
+      "required_skill": 285,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        285,
+        300,
+        320,
+        340
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13493,
+          "name": "Recipe: Greater Arcane Elixir",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 3
+        },
+        {
+          "name": "Mountain Silversage",
+          "item_id": 13465,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Greater Arcane Elixir",
+        "item_id": 13454,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_109"
+    },
+    {
+      "spell_id": 24367,
+      "name": "Living Action Potion",
+      "required_skill": 285,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        285,
+        300,
+        320,
+        340
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 20013,
+          "name": "Recipe: Living Action Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Icecap",
+          "item_id": 13467,
+          "count": 2
+        },
+        {
+          "name": "Mountain Silversage",
+          "item_id": 13465,
+          "count": 2
+        },
+        {
+          "name": "Heart of the Wild",
+          "item_id": 10286,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Living Action Potion",
+        "item_id": 20008,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_07"
+    },
+    {
+      "spell_id": 1251734,
+      "name": "Major Spellblasting Potion",
+      "required_skill": 285,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        285,
+        290,
+        292,
+        295
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250981,
+          "name": "Recipe: Major Spellblasting Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 2
+        },
+        {
+          "name": "Mountain Silversage",
+          "item_id": 13465,
+          "count": 1
+        },
+        {
+          "name": "Imbued Vial",
+          "item_id": 18256,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Major Spellblasting Potion",
+        "item_id": 250937,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potione_4"
+    },
+    {
+      "spell_id": 17572,
+      "name": "Purification Potion",
+      "required_skill": 285,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        285,
+        300,
+        320,
+        340
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13492,
+          "name": "Recipe: Purification Potion",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Icecap",
+          "item_id": 13467,
+          "count": 2
+        },
+        {
+          "name": "Plaguebloom",
+          "item_id": 13466,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Purification Potion",
+        "item_id": 13462,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_31"
+    },
+    {
+      "spell_id": 17577,
+      "name": "Greater Arcane Protection Potion",
+      "required_skill": 290,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        290,
+        305,
+        325,
+        345
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13497,
+          "name": "Recipe: Greater Arcane Protection Potion",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Cobalt Mageweaver",
+            "drop_chance_pct": 2.88
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Dream Dust",
+          "item_id": 11176,
+          "count": 1
+        },
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Greater Arcane Protection Potion",
+        "item_id": 13461,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_83"
+    },
+    {
+      "spell_id": 17574,
+      "name": "Greater Fire Protection Potion",
+      "required_skill": 290,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        290,
+        305,
+        325,
+        345
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13494,
+          "name": "Recipe: Greater Fire Protection Potion",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Elemental Fire",
+          "item_id": 7068,
+          "count": 1
+        },
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Greater Fire Protection Potion",
+        "item_id": 13457,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_24"
+    },
+    {
+      "spell_id": 17575,
+      "name": "Greater Frost Protection Potion",
+      "required_skill": 290,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        290,
+        305,
+        325,
+        345
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13495,
+          "name": "Recipe: Greater Frost Protection Potion",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Frostmaul Giant",
+            "drop_chance_pct": 4.14
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Elemental Water",
+          "item_id": 7070,
+          "count": 1
+        },
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Greater Frost Protection Potion",
+        "item_id": 13456,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_20"
+    },
+    {
+      "spell_id": 17579,
+      "name": "Greater Holy Protection Potion",
+      "required_skill": 290,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        290,
+        305,
+        325,
+        345
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13500,
+          "name": "Recipe: Greater Holy Protection Potion",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Elemental Air",
+          "item_id": 7069,
+          "count": 1
+        },
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Greater Holy Protection Potion",
+        "item_id": 13460,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_09"
+    },
+    {
+      "spell_id": 17576,
+      "name": "Greater Nature Protection Potion",
+      "required_skill": 290,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        290,
+        305,
+        325,
+        345
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13496,
+          "name": "Recipe: Greater Nature Protection Potion",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Elemental Earth",
+          "item_id": 7067,
+          "count": 1
+        },
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Greater Nature Protection Potion",
+        "item_id": 13458,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_22"
+    },
+    {
+      "spell_id": 17578,
+      "name": "Greater Shadow Protection Potion",
+      "required_skill": 290,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        290,
+        305,
+        325,
+        345
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13499,
+          "name": "Recipe: Greater Shadow Protection Potion",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Shadow Oil",
+          "item_id": 3824,
+          "count": 1
+        },
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Greater Shadow Protection Potion",
+        "item_id": 13459,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_23"
+    },
+    {
+      "spell_id": 1251740,
+      "name": "Major Frenzy Potion",
+      "required_skill": 290,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        290,
+        295,
+        297,
+        300
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250987,
+          "name": "Recipe: Major Frenzy Potion",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Plaguebloom",
+          "item_id": 13466,
+          "count": 3
+        },
+        {
+          "name": "Blindweed",
+          "item_id": 8839,
+          "count": 2
+        },
+        {
+          "name": "Imbued Vial",
+          "item_id": 18256,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Major Frenzy Potion",
+        "item_id": 250943,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potione_6"
+    },
+    {
+      "spell_id": 24368,
+      "name": "Major Troll's Blood Elixir",
+      "required_skill": 290,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        290,
+        305,
+        325,
+        345
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 20014,
+          "name": "Recipe: Major Troll's Blood Elixir",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Gromsblood",
+          "item_id": 8846,
+          "count": 1
+        },
+        {
+          "name": "Plaguebloom",
+          "item_id": 13466,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Major Troll's Blood Elixir",
+        "item_id": 20004,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_82"
+    },
+    {
+      "spell_id": 17580,
+      "name": "Major Mana Potion",
+      "required_skill": 295,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        295,
+        310,
+        330,
+        350
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13501,
+          "name": "Recipe: Major Mana Potion",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Darkmaster Gandling",
+            "drop_chance_pct": 8.13
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 3
+        },
+        {
+          "name": "Icecap",
+          "item_id": 13467,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Major Mana Potion",
+        "item_id": 13444,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_76"
+    },
+    {
+      "spell_id": 1250800,
+      "name": "Elixir of the Grizzly",
+      "required_skill": 300,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        300,
+        305,
+        307,
+        310
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250387,
+          "name": "Recipe: Elixir of the Grizzly",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Gromsblood",
+          "item_id": 8846,
+          "count": 3
+        },
+        {
+          "name": "Blindweed",
+          "item_id": 8839,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elixir of the Grizzly",
+        "item_id": 250351,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_160"
+    },
+    {
+      "spell_id": 17638,
+      "name": "Flask of Chromatic Resistance",
+      "required_skill": 300,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        300,
+        315,
+        322,
+        330
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13522,
+          "name": "Recipe: Flask of Chromatic Resistance",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Gyth",
+            "drop_chance_pct": 4.69
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Icecap",
+          "item_id": 13467,
+          "count": 30
+        },
+        {
+          "name": "Mountain Silversage",
+          "item_id": 13465,
+          "count": 10
+        },
+        {
+          "name": "Black Lotus",
+          "item_id": 13468,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Flask of Chromatic Resistance",
+        "item_id": 13513,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Alchemy Lab",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_48"
+    },
+    {
+      "spell_id": 17636,
+      "name": "Flask of Distilled Wisdom",
+      "required_skill": 300,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        300,
+        315,
+        322,
+        330
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13520,
+          "name": "Recipe: Flask of Distilled Wisdom",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 30
+        },
+        {
+          "name": "Icecap",
+          "item_id": 13467,
+          "count": 10
+        },
+        {
+          "name": "Black Lotus",
+          "item_id": 13468,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Flask of Distilled Wisdom",
+        "item_id": 13511,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Alchemy Lab",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_97"
+    },
+    {
+      "spell_id": 1293559,
+      "name": "Flask of Natural Accuracy",
+      "required_skill": 300,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        300,
+        320,
+        325,
+        330
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 274277,
+          "name": "Recipe: Flask of Natural Accuracy",
+          "quality": "rare",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Death Lotus",
+          "item_id": 248822,
+          "count": 1
+        },
+        {
+          "name": "Demonsage",
+          "item_id": 248821,
+          "count": 12
+        },
+        {
+          "name": "Golden Sansam",
+          "item_id": 13464,
+          "count": 9
+        },
+        {
+          "name": "Imbued Vial",
+          "item_id": 18256,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Flask of Natural Accuracy",
+        "item_id": 274273,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": "Alchemy Lab",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potionc_5"
+    },
+    {
+      "spell_id": 1293560,
+      "name": "Flask of Natural Aggression",
+      "required_skill": 300,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        300,
+        320,
+        325,
+        330
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 274278,
+          "name": "Recipe: Flask of Natural Aggression",
+          "quality": "rare",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Death Lotus",
+          "item_id": 248822,
+          "count": 1
+        },
+        {
+          "name": "Demonsage",
+          "item_id": 248821,
+          "count": 18
+        },
+        {
+          "name": "Mountain Silversage",
+          "item_id": 13465,
+          "count": 6
+        },
+        {
+          "name": "Imbued Vial",
+          "item_id": 18256,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Flask of Natural Aggression",
+        "item_id": 274274,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": "Alchemy Lab",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potionc_1"
+    },
+    {
+      "spell_id": 1293561,
+      "name": "Flask of Natural Precision",
+      "required_skill": 300,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        300,
+        320,
+        325,
+        330
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 274279,
+          "name": "Recipe: Flask of Natural Precision",
+          "quality": "rare",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Death Lotus",
+          "item_id": 248822,
+          "count": 1
+        },
+        {
+          "name": "Marefoil",
+          "item_id": 248823,
+          "count": 12
+        },
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 9
+        },
+        {
+          "name": "Imbued Vial",
+          "item_id": 18256,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Flask of Natural Precision",
+        "item_id": 274275,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": "Alchemy Lab",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potionc_3"
+    },
+    {
+      "spell_id": 1293562,
+      "name": "Flask of Natural Swiftness",
+      "required_skill": 300,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        300,
+        320,
+        325,
+        330
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 274280,
+          "name": "Recipe: Flask of Natural Swiftness",
+          "quality": "rare",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Death Lotus",
+          "item_id": 248822,
+          "count": 1
+        },
+        {
+          "name": "Marefoil",
+          "item_id": 248823,
+          "count": 18
+        },
+        {
+          "name": "Icecap",
+          "item_id": 13467,
+          "count": 6
+        },
+        {
+          "name": "Imbued Vial",
+          "item_id": 18256,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Flask of Natural Swiftness",
+        "item_id": 274276,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": "Alchemy Lab",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potionc_4"
+    },
+    {
+      "spell_id": 17634,
+      "name": "Flask of Petrification",
+      "required_skill": 300,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        300,
+        315,
+        322,
+        330
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13518,
+          "name": "Recipe: Flask of Petrification",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Stonescale Oil",
+          "item_id": 13423,
+          "count": 30
+        },
+        {
+          "name": "Mountain Silversage",
+          "item_id": 13465,
+          "count": 10
+        },
+        {
+          "name": "Black Lotus",
+          "item_id": 13468,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Flask of Petrification",
+        "item_id": 13506,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Alchemy Lab",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_26"
+    },
+    {
+      "spell_id": 17637,
+      "name": "Flask of Supreme Power",
+      "required_skill": 300,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        300,
+        315,
+        322,
+        330
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13521,
+          "name": "Recipe: Flask of Supreme Power",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Ras Frostwhisper",
+            "drop_chance_pct": 4.22
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 30
+        },
+        {
+          "name": "Mountain Silversage",
+          "item_id": 13465,
+          "count": 10
+        },
+        {
+          "name": "Black Lotus",
+          "item_id": 13468,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Flask of Supreme Power",
+        "item_id": 13512,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Alchemy Lab",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_41"
+    },
+    {
+      "spell_id": 17635,
+      "name": "Flask of the Titans",
+      "required_skill": 300,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        300,
+        315,
+        322,
+        330
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13519,
+          "name": "Recipe: Flask of the Titans",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "General Drakkisath",
+            "drop_chance_pct": 4.5
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Gromsblood",
+          "item_id": 8846,
+          "count": 30
+        },
+        {
+          "name": "Stonescale Oil",
+          "item_id": 13423,
+          "count": 10
+        },
+        {
+          "name": "Black Lotus",
+          "item_id": 13468,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Flask of the Titans",
+        "item_id": 13510,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Alchemy Lab",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_62"
+    },
+    {
+      "spell_id": 22732,
+      "name": "Major Rejuvenation Potion",
+      "required_skill": 300,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        300,
+        310,
+        320,
+        330
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 18257,
+          "name": "Recipe: Major Rejuvenation Potion",
+          "quality": "rare",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Heart of the Wild",
+          "item_id": 10286,
+          "count": 1
+        },
+        {
+          "name": "Golden Sansam",
+          "item_id": 13464,
+          "count": 4
+        },
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 4
+        },
+        {
+          "name": "Imbued Vial",
+          "item_id": 18256,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Major Rejuvenation Potion",
+        "item_id": 18253,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_47"
+    },
+    {
+      "spell_id": 25146,
+      "name": "Transmute: Elemental Fire",
+      "required_skill": 300,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        300,
+        301,
+        305,
+        310
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 20761,
+          "name": "Recipe: Transmute Elemental Fire",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Heart of Fire",
+          "item_id": 7077,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Elemental Fire",
+        "item_id": 7068,
+        "count": 3,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "spell_fire_fire"
+    },
+    {
+      "spell_id": 24266,
+      "name": "Gurubashi Mojo Madness",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        315,
+        322,
+        330
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Blood of Heroes",
+          "item_id": 12938,
+          "count": 1
+        },
+        {
+          "name": "Massive Mojo",
+          "item_id": 19943,
+          "count": 1
+        },
+        {
+          "name": "Powerful Mojo",
+          "item_id": 12804,
+          "count": 6
+        },
+        {
+          "name": "Black Lotus",
+          "item_id": 13468,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Gurubashi Mojo Madness",
+        "item_id": 19931,
+        "count": 3,
+        "quality": "rare"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_poison_mindnumbing"
+    },
+    {
+      "spell_id": 22430,
+      "name": "Refined Scale of Onyxia",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        315,
+        322,
+        330
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Scale of Onyxia",
+          "item_id": 15410,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Refined Scale of Onyxia",
+        "item_id": 17967,
+        "count": 1,
+        "quality": "rare"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_monsterscales_07"
+    }
+  ],
+  "recipes_unresearched": [],
+  "camp": [
+    {
+      "placed_item_id": 279956,
+      "blueprint_item_id": 279956,
+      "kind": "item",
+      "required_skill": 20,
+      "blueprint": "Mana Well",
+      "name": "Mana Well",
+      "blueprint_source": null,
+      "effect": "Constructs a mana well that allows you and others sitting nearby to regenerate",
+      "build_reagents": []
+    },
+    {
+      "placed_item_id": 279970,
+      "blueprint_item_id": 273085,
+      "kind": "blueprint",
+      "required_skill": 140,
+      "blueprint": "Blueprint: Fermenter",
+      "name": "Fermenter",
+      "blueprint_source": {
+        "npc": "Rath'mael",
+        "drop_chance_pct": 7.35
+      },
+      "effect": "Places a fermenter that allows the creation of certain reagents, and provides all of the benefits of a Mana Well. Requires a Campfire nearby.",
+      "build_reagents": [
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        },
+        {
+          "name": "Kingsblood",
+          "item_id": 3356,
+          "count": 1
+        },
+        {
+          "name": "Swiftthistle",
+          "item_id": 2452,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "placed_item_id": 279990,
+      "blueprint_item_id": 273112,
+      "kind": "blueprint",
+      "required_skill": 300,
+      "blueprint": "Blueprint: Alchemy Laboratory",
+      "name": "Alchemy Laboratory",
+      "blueprint_source": {
+        "npc": "Ras Frostwhisper",
+        "drop_chance_pct": 3.4
+      },
+      "effect": "Places an Alchemy Laboratory usable for recipes that require it, and provides all of the benefits of a Mana Well. Requires a Campfire nearby.",
+      "build_reagents": [
+        {
+          "name": "Lich's Index Finger",
+          "item_id": 273125,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        },
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "other_items": [],
+  "skill_up_rule": "Recipes are orange (always gives a skill point) from the skill they need, yellow (usually gives one) from the first number in the client data, green (rarely) from halfway to grey, and grey (never) from the last number. The yellow and grey thresholds come from the Forever client.",
+  "sources": [
+    {
+      "name": "WoW Forever client tables on wago.tools",
+      "url": "https://wago.tools/db2/SkillLineAbility",
+      "used_for": "recipe lists, skill-up thresholds, reagents, created items, recipe items, required tools and objects"
+    },
+    {
+      "name": "Wowhead Forever tooltip API",
+      "url": "https://nether.wowhead.com/forever/tooltip/",
+      "used_for": "item and spell icons, item details, drop sources of recipe items, camp feature blueprints"
+    }
+  ],
+  "conflicts": [],
+  "gaps": [
+    "The client does not record the skill a trainer recipe needs, so trainer recipes show \"?\" for their orange threshold. Recipes taught by an item show the item's required skill.",
+    "Trainers, their locations and training costs are not researched.",
+    "Which recipe items are sold by vendors (and for how much) is not on the tooltip API. Drop sources are listed where Wowhead gives one.",
+    "A few recipes without a recipe item are taught by quests, not trainers; the client does not say which."
+  ],
+  "fetched": "2026-12-05",
+  "recipes_build": "1.60.1.71309"
+}

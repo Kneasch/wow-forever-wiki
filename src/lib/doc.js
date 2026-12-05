@@ -11,7 +11,8 @@
 //   { icon: 'inv_ore_copper_01' }           18px item icon
 //   { tag: 'New in Forever' }               small green tag
 //   { unknown: true | 'text' }              "?" (or the text) in the not-known-yet style
-//   { skill: 75 }                           skill-up colour bar for a required skill
+//   { skill: 75 }                           skill-up colour bar for a required skill (Classic rule)
+//   { skill: [o, y, g, grey] }              skill-up colour bar from explicit thresholds (o may be null)
 //
 // A page: { title, tab, infobox?, intro: [block], toc: bool, sections: [{ id, label, blocks: [block] }] }
 // Blocks, rendered by src/components/Blocks.vue:
@@ -34,7 +35,7 @@ const q = (quality, text) => ({ q: quality, text: String(text) });
 const icon = (name) => ({ icon: name });
 const tag = (text) => ({ tag: text });
 const unknown = (text = true) => ({ unknown: text });
-const skill = (req) => ({ skill: req });
+const skill = (req) => ({ skill: req }); // a number, or [orange, yellow, green, grey]
 
 // A value, or "?" when it is missing
 const val = (v) => (isBlank(v) ? [unknown()] : [String(v)]);

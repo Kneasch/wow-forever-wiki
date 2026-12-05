@@ -5694,5 +5694,6 @@
     "How seeds drop, how long the Greenhouse takes, and what the Seed Hybridizer tiers give are not known yet.",
     "Herbalism trainers and training costs are not covered."
   ],
-  "fetched": "2026-11-27"
+  "fetched": "2026-11-27",
+  "recipes_build": "1.60.1.71309"
 }

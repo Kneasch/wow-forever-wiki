@@ -1,0 +1,1278 @@
+{
+  "profession": "First Aid",
+  "kind": "secondary",
+  "game_version": "WoW Forever",
+  "icon": "spell_holy_sealofsacrifice",
+  "summary": "First Aid is a secondary profession. It turns cloth into bandages that heal over time, and makes anti-venoms that cure poisons. WoW Forever adds new bandages and two First Aid camp features.",
+  "ranks": [
+    {
+      "rank": "Apprentice",
+      "spell_id": 3273,
+      "max_skill": 75,
+      "requires_skill": null,
+      "requires_level": null,
+      "basis": "Max skill from the Forever spell tooltip."
+    },
+    {
+      "rank": "Journeyman",
+      "spell_id": 3274,
+      "max_skill": 150,
+      "requires_skill": 50,
+      "requires_level": 10,
+      "basis": "Max skill from the Forever spell tooltip. Skill and level requirements are the Classic values, not yet confirmed for Forever."
+    },
+    {
+      "rank": "Expert",
+      "spell_id": 7924,
+      "max_skill": 225,
+      "requires_skill": 125,
+      "requires_level": 20,
+      "basis": "Max skill from the Forever spell tooltip. Skill and level requirements are the Classic values, not yet confirmed for Forever."
+    },
+    {
+      "rank": "Artisan",
+      "spell_id": 10846,
+      "max_skill": 300,
+      "requires_skill": 200,
+      "requires_level": 35,
+      "basis": "Max skill from the Forever spell tooltip. Skill and level requirements are the Classic values, not yet confirmed for Forever."
+    }
+  ],
+  "tools": [],
+  "abilities": [],
+  "nodes": [],
+  "nodes_contents_basis": "",
+  "materials": [
+    {
+      "item_id": 19441,
+      "kind": "other",
+      "name": "Huge Venom Sac",
+      "quality": "common",
+      "icon": "inv_misc_organ_04",
+      "item_level": 1,
+      "sell_price": "15s",
+      "max_stack": 5,
+      "dropped_by": null
+    },
+    {
+      "item_id": 255645,
+      "kind": "other",
+      "new_in_forever": true,
+      "name": "Swollen Venom Sac",
+      "quality": "common",
+      "icon": "inv_misc_organ_06",
+      "item_level": 1,
+      "sell_price": "3s 70c",
+      "max_stack": 5,
+      "dropped_by": null
+    }
+  ],
+  "recipes": [
+    {
+      "spell_id": 3275,
+      "name": "Linen Bandage",
+      "required_skill": 1,
+      "skill_basis": "learned with the profession",
+      "skill_levels": [
+        1,
+        30,
+        45,
+        60
+      ],
+      "learned": "profession",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Linen Cloth",
+          "item_id": 2589,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Linen Bandage",
+        "item_id": 1251,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_bandage_15"
+    },
+    {
+      "spell_id": 3276,
+      "name": "Heavy Linen Bandage",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        50,
+        75,
+        100
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Linen Cloth",
+          "item_id": 2589,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Heavy Linen Bandage",
+        "item_id": 2581,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_bandage_18"
+    },
+    {
+      "spell_id": 1244431,
+      "name": "Minor Healing Potion",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        55,
+        75,
+        95
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        },
+        {
+          "name": "Peacebloom",
+          "item_id": 2447,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Minor Healing Potion",
+        "item_id": 118,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_49"
+    },
+    {
+      "spell_id": 7934,
+      "name": "Anti-Venom",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        80,
+        115,
+        150
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Small Venom Sac",
+          "item_id": 1475,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Anti-Venom",
+        "item_id": 6452,
+        "count": 3,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_slime_01"
+    },
+    {
+      "spell_id": 3277,
+      "name": "Wool Bandage",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        80,
+        115,
+        150
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Wool Cloth",
+          "item_id": 2592,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Wool Bandage",
+        "item_id": 3530,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_bandage_14"
+    },
+    {
+      "spell_id": 1244432,
+      "name": "Lesser Healing Potion",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        85,
+        105,
+        125
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Empty Vial",
+          "item_id": 3371,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 2
+        },
+        {
+          "name": "Briarthorn",
+          "item_id": 2450,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Lesser Healing Potion",
+        "item_id": 858,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_50"
+    },
+    {
+      "spell_id": 1259342,
+      "name": "Simple Poultice",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        90,
+        125,
+        160
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Spider Ichor",
+          "item_id": 3174,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        },
+        {
+          "name": "Bottle of Dalaran Noir",
+          "item_id": 2723,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Simple Poultice",
+        "item_id": 255716,
+        "count": 3,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_10_alchemy2_quenchingfluid_color2"
+    },
+    {
+      "spell_id": 3278,
+      "name": "Heavy Wool Bandage",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        115,
+        150,
+        185
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Wool Cloth",
+          "item_id": 2592,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Heavy Wool Bandage",
+        "item_id": 3531,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_bandage_17"
+    },
+    {
+      "spell_id": 1259347,
+      "name": "Woolen Tourniquet",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        120,
+        155,
+        190
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Wool Cloth",
+          "item_id": 2592,
+          "count": 2
+        },
+        {
+          "name": "Fine Thread",
+          "item_id": 2321,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Woolen Tourniquet",
+        "item_id": 255720,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_bandage_05"
+    },
+    {
+      "spell_id": 7935,
+      "name": "Strong Anti-Venom",
+      "required_skill": 130,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        130,
+        130,
+        165,
+        200
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6454,
+          "name": "Manual: Strong Anti-Venom",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Large Venom Sac",
+          "item_id": 1288,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Strong Anti-Venom",
+        "item_id": 6453,
+        "count": 3,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_slime_01"
+    },
+    {
+      "spell_id": 1244433,
+      "name": "Healing Potion",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        135,
+        155,
+        175
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        },
+        {
+          "name": "Bruiseweed",
+          "item_id": 2453,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Healing Potion",
+        "item_id": 929,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_51"
+    },
+    {
+      "spell_id": 1259343,
+      "name": "Clever Poultice",
+      "required_skill": 140,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        140,
+        160,
+        190,
+        220
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 255724,
+          "name": "Manual: Clever Poultice",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Defias Enchanter",
+            "drop_chance_pct": 10.83
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Murloc Fin",
+          "item_id": 1468,
+          "count": 1
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 1
+        },
+        {
+          "name": "Thunder Ale",
+          "item_id": 2686,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Clever Poultice",
+        "item_id": 255717,
+        "count": 3,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_10_alchemy2_quenchingfluid_color4"
+    },
+    {
+      "spell_id": 7928,
+      "name": "Silk Bandage",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        150,
+        180,
+        210
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Silk Cloth",
+          "item_id": 4306,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Silk Bandage",
+        "item_id": 6450,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_bandage_01"
+    },
+    {
+      "spell_id": 1244434,
+      "name": "Greater Healing Potion",
+      "required_skill": 155,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        155,
+        175,
+        195,
+        215
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 255723,
+          "name": "Manual: Greater Healing Potion",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Syndicate Mercenary",
+            "drop_chance_pct": 13.74
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 3
+        },
+        {
+          "name": "Liferoot",
+          "item_id": 3357,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Greater Healing Potion",
+        "item_id": 1710,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_52"
+    },
+    {
+      "spell_id": 7929,
+      "name": "Heavy Silk Bandage",
+      "required_skill": 180,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        180,
+        180,
+        210,
+        240
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 16112,
+          "name": "Manual: Heavy Silk Bandage",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Silk Cloth",
+          "item_id": 4306,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Heavy Silk Bandage",
+        "item_id": 6451,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_bandage_02"
+    },
+    {
+      "spell_id": 1259348,
+      "name": "Leather Tourniquet",
+      "required_skill": 200,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        200,
+        220,
+        250,
+        280
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 255726,
+          "name": "Manual: Leather Tourniquet",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Shadowforge Tunneler",
+            "drop_chance_pct": 11.23
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Thick Leather",
+          "item_id": 4304,
+          "count": 2
+        },
+        {
+          "name": "Silken Thread",
+          "item_id": 4291,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Leather Tourniquet",
+        "item_id": 255721,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_bandage_06"
+    },
+    {
+      "spell_id": 10840,
+      "name": "Mageweave Bandage",
+      "required_skill": 210,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        210,
+        210,
+        240,
+        270
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 16113,
+          "name": "Manual: Mageweave Bandage",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Mageweave Cloth",
+          "item_id": 4338,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Mageweave Bandage",
+        "item_id": 8544,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_bandage_19"
+    },
+    {
+      "spell_id": 1259344,
+      "name": "Superior Poultice",
+      "required_skill": 210,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        210,
+        225,
+        255,
+        285
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 255727,
+          "name": "Manual: Superior Poultice",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Syndicate Sentry",
+            "drop_chance_pct": 12.95
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Elemental Water",
+          "item_id": 7070,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        },
+        {
+          "name": "Skin of Dwarven Stout",
+          "item_id": 2596,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Superior Poultice",
+        "item_id": 255718,
+        "count": 3,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_10_alchemy2_quenchingfluid_color3"
+    },
+    {
+      "spell_id": 1259341,
+      "name": "Potent Anti-Venom",
+      "required_skill": 215,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        215,
+        230,
+        260,
+        290
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 255728,
+          "name": "Manual: Potent Anti-Venom",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Lost One Muckdweller",
+            "drop_chance_pct": 12.86
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Swollen Venom Sac",
+          "item_id": 255645,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Potent Anti-Venom",
+        "item_id": 255715,
+        "count": 3,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "ability_creature_poison_02"
+    },
+    {
+      "spell_id": 1244435,
+      "name": "Superior Healing Potion",
+      "required_skill": 215,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        215,
+        230,
+        250,
+        270
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 255725,
+          "name": "Manual: Superior Healing Potion",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Gordunni Shaman",
+            "drop_chance_pct": 14.9
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 1
+        },
+        {
+          "name": "Sungrass",
+          "item_id": 8838,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Superior Healing Potion",
+        "item_id": 3928,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_53"
+    },
+    {
+      "spell_id": 10841,
+      "name": "Heavy Mageweave Bandage",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        240,
+        270,
+        300
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Mageweave Cloth",
+          "item_id": 4338,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Heavy Mageweave Bandage",
+        "item_id": 8545,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_bandage_20"
+    },
+    {
+      "spell_id": 18629,
+      "name": "Runecloth Bandage",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        260,
+        290,
+        320
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Runecloth",
+          "item_id": 14047,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Runecloth Bandage",
+        "item_id": 14529,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_bandage_11"
+    },
+    {
+      "spell_id": 1259349,
+      "name": "Surgical Tourniquet",
+      "required_skill": 265,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        265,
+        280,
+        310,
+        340
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 255730,
+          "name": "Manual: Surgical Tourniquet",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Scarlet Trainee",
+            "drop_chance_pct": 4.93
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Rugged Leather",
+          "item_id": 8170,
+          "count": 2
+        },
+        {
+          "name": "Runecloth",
+          "item_id": 14047,
+          "count": 2
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "item_id": 8343,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Surgical Tourniquet",
+        "item_id": 255722,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_bandage_09"
+    },
+    {
+      "spell_id": 1244436,
+      "name": "Major Healing Potion",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        290,
+        310,
+        330
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 255729,
+          "name": "Manual: Major Healing Potion",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 3
+        },
+        {
+          "name": "Golden Sansam",
+          "item_id": 13464,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Major Healing Potion",
+        "item_id": 13446,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_potion_54"
+    },
+    {
+      "spell_id": 1259345,
+      "name": "Powerful Poultice",
+      "required_skill": 280,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        280,
+        295,
+        325,
+        355
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 255731,
+          "name": "Manual: Powerful Poultice",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Essence of Water",
+          "item_id": 7080,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        },
+        {
+          "name": "Flagon of Dwarven Honeymead",
+          "item_id": 2594,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Powerful Poultice",
+        "item_id": 255719,
+        "count": 3,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_10_alchemy2_quenchingfluid_color1"
+    },
+    {
+      "spell_id": 18630,
+      "name": "Heavy Runecloth Bandage",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        290,
+        320,
+        350
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Runecloth",
+          "item_id": 14047,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Heavy Runecloth Bandage",
+        "item_id": 14530,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_bandage_12"
+    },
+    {
+      "spell_id": 23787,
+      "name": "Powerful Anti-Venom",
+      "required_skill": 300,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        300,
+        300,
+        330,
+        360
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 19442,
+          "name": "Formula: Powerful Anti-Venom",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Huge Venom Sac",
+          "item_id": 19441,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Powerful Anti-Venom",
+        "item_id": 19440,
+        "count": 3,
+        "quality": "common"
+      },
+      "focus": null,
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_drink_14"
+    }
+  ],
+  "recipes_unresearched": [],
+  "camp": [
+    {
+      "placed_item_id": 279968,
+      "blueprint_item_id": 279968,
+      "kind": "item",
+      "required_skill": 20,
+      "blueprint": "First Aid Kit",
+      "name": "First Aid Kit",
+      "blueprint_source": null,
+      "effect": "Unpacks a first aid kit that allows you and others sitting nearby to gain",
+      "build_reagents": []
+    },
+    {
+      "placed_item_id": 279940,
+      "blueprint_item_id": 273105,
+      "kind": "blueprint",
+      "required_skill": 140,
+      "blueprint": "Blueprint: Toxin Study",
+      "name": "Toxin Study",
+      "blueprint_source": {
+        "npc": "Commander Springvale",
+        "drop_chance_pct": 7.57
+      },
+      "effect": "Places a Toxin Study that contains healing potions and anti-venom, and provides all of the benefits of a First Aid Kit. Requires a Campfire nearby.",
+      "build_reagents": [
+        {
+          "name": "Anti-Venom",
+          "item_id": 6452,
+          "count": 1
+        },
+        {
+          "name": "Mageweave Bandage",
+          "item_id": 8544,
+          "count": 2
+        },
+        {
+          "name": "Simple Wood",
+          "item_id": 4470,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "placed_item_id": 279951,
+      "blueprint_item_id": 273118,
+      "kind": "blueprint",
+      "required_skill": 300,
+      "blueprint": "Blueprint: Plague Doctor's Laboratory",
+      "name": "Plague Doctor's Laboratory",
+      "blueprint_source": {
+        "npc": "Doctor Theolen Krastinov",
+        "drop_chance_pct": 3.71
+      },
+      "effect": "Places a Plague Doctor's Laboratory that contains healing potions and poultices, and provides all of the benefits of a First Aid Kit. Requires a Campfire nearby.",
+      "build_reagents": [
+        {
+          "name": "Simple Wood",
+          "item_id": 4470,
+          "count": 2
+        },
+        {
+          "name": "Strong Anti-Venom",
+          "item_id": 6453,
+          "count": 2
+        },
+        {
+          "name": "Heavy Runecloth Bandage",
+          "item_id": 14530,
+          "count": 5
+        }
+      ]
+    }
+  ],
+  "other_items": [],
+  "skill_up_rule": "Recipes are orange (always gives a skill point) from the skill they need, yellow (usually gives one) from the first number in the client data, green (rarely) from halfway to grey, and grey (never) from the last number. The yellow and grey thresholds come from the Forever client.",
+  "sources": [
+    {
+      "name": "WoW Forever client tables on wago.tools",
+      "url": "https://wago.tools/db2/SkillLineAbility",
+      "used_for": "recipe lists, skill-up thresholds, reagents, created items, recipe items, required tools and objects"
+    },
+    {
+      "name": "Wowhead Forever tooltip API",
+      "url": "https://nether.wowhead.com/forever/tooltip/",
+      "used_for": "item and spell icons, item details, drop sources of recipe items, camp feature blueprints"
+    }
+  ],
+  "conflicts": [],
+  "gaps": [
+    "The client does not record the skill a trainer recipe needs, so trainer recipes show \"?\" for their orange threshold. Recipes taught by an item show the item's required skill.",
+    "Trainers, their locations and training costs are not researched.",
+    "Which recipe items are sold by vendors (and for how much) is not on the tooltip API. Drop sources are listed where Wowhead gives one.",
+    "A few recipes without a recipe item are taught by quests, not trainers; the client does not say which."
+  ],
+  "fetched": "2026-12-05",
+  "recipes_build": "1.60.1.71309"
+}

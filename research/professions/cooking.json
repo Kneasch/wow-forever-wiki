@@ -1,0 +1,6081 @@
+{
+  "profession": "Cooking",
+  "kind": "secondary",
+  "game_version": "WoW Forever",
+  "icon": "inv_misc_food_15",
+  "summary": "Cooking is a secondary profession. Cooks turn meat, fish and other ingredients into food that restores health and mana and gives buffs, at a cooking fire. WoW Forever adds new recipes and four cooking camp features, the most of any profession.",
+  "ranks": [
+    {
+      "rank": "Apprentice",
+      "spell_id": 2550,
+      "max_skill": 75,
+      "requires_skill": null,
+      "requires_level": null,
+      "basis": "Max skill from the Forever spell tooltip."
+    },
+    {
+      "rank": "Journeyman",
+      "spell_id": 3102,
+      "max_skill": 150,
+      "requires_skill": 50,
+      "requires_level": 10,
+      "basis": "Max skill from the Forever spell tooltip. Skill and level requirements are the Classic values, not yet confirmed for Forever."
+    },
+    {
+      "rank": "Expert",
+      "spell_id": 3413,
+      "max_skill": 225,
+      "requires_skill": 125,
+      "requires_level": 20,
+      "basis": "Max skill from the Forever spell tooltip. Skill and level requirements are the Classic values, not yet confirmed for Forever."
+    },
+    {
+      "rank": "Artisan",
+      "spell_id": 18260,
+      "max_skill": 300,
+      "requires_skill": 200,
+      "requires_level": 35,
+      "basis": "Max skill from the Forever spell tooltip. Skill and level requirements are the Classic values, not yet confirmed for Forever."
+    }
+  ],
+  "tools": [],
+  "abilities": [],
+  "nodes": [],
+  "nodes_contents_basis": "",
+  "materials": [
+    {
+      "item_id": 723,
+      "kind": "meat",
+      "name": "Goretusk Liver",
+      "quality": "common",
+      "icon": "inv_misc_organ_04",
+      "item_level": 12,
+      "sell_price": "15c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 729,
+      "kind": "meat",
+      "name": "Stringy Vulture Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_16",
+      "item_level": 10,
+      "sell_price": "17c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 730,
+      "kind": "meat",
+      "name": "Murloc Eye",
+      "quality": "common",
+      "icon": "inv_misc_eye_01",
+      "item_level": 11,
+      "sell_price": "16c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 731,
+      "kind": "meat",
+      "name": "Goretusk Snout",
+      "quality": "common",
+      "icon": "spell_magic_polymorphpig",
+      "item_level": 12,
+      "sell_price": "27c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 769,
+      "kind": "meat",
+      "name": "Chunk of Boar Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_14",
+      "item_level": 5,
+      "sell_price": "3c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 1015,
+      "kind": "meat",
+      "name": "Lean Wolf Flank",
+      "quality": "common",
+      "icon": "inv_misc_food_14",
+      "item_level": 19,
+      "sell_price": "24c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 1080,
+      "kind": "meat",
+      "name": "Tough Condor Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_72",
+      "item_level": 15,
+      "sell_price": "78c",
+      "max_stack": 20,
+      "dropped_by": {
+        "npc": "Dire Condor",
+        "drop_chance_pct": 34.7
+      }
+    },
+    {
+      "item_id": 1081,
+      "kind": "meat",
+      "name": "Crisp Spider Meat",
+      "quality": "common",
+      "icon": "inv_misc_monsterspidercarapace_01",
+      "item_level": 15,
+      "sell_price": "50c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 1468,
+      "kind": "meat",
+      "name": "Murloc Fin",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_02",
+      "item_level": 16,
+      "sell_price": "28c",
+      "max_stack": 10,
+      "dropped_by": null
+    },
+    {
+      "item_id": 1475,
+      "kind": "other",
+      "name": "Small Venom Sac",
+      "quality": "common",
+      "icon": "inv_misc_organ_02",
+      "item_level": 1,
+      "sell_price": "82c",
+      "max_stack": 5,
+      "dropped_by": null
+    },
+    {
+      "item_id": 2251,
+      "kind": "meat",
+      "name": "Gooey Spider Leg",
+      "quality": "common",
+      "icon": "inv_misc_monsterspidercarapace_01",
+      "item_level": 25,
+      "sell_price": "12c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 2672,
+      "kind": "meat",
+      "name": "Stringy Wolf Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_14",
+      "item_level": 5,
+      "sell_price": "4c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 2673,
+      "kind": "meat",
+      "name": "Coyote Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_69",
+      "item_level": 10,
+      "sell_price": "10c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 2674,
+      "kind": "meat",
+      "name": "Crawler Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_51",
+      "item_level": 13,
+      "sell_price": "12c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 2675,
+      "kind": "meat",
+      "name": "Crawler Claw",
+      "quality": "common",
+      "icon": "inv_misc_birdbeck_02",
+      "item_level": 13,
+      "sell_price": "11c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 2677,
+      "kind": "meat",
+      "name": "Boar Ribs",
+      "quality": "common",
+      "icon": "inv_misc_food_16",
+      "item_level": 14,
+      "sell_price": "15c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 2678,
+      "kind": "other",
+      "name": "Mild Spices",
+      "quality": "common",
+      "icon": "inv_misc_food_wheat_02",
+      "item_level": 5,
+      "sell_price": "1c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 2692,
+      "kind": "other",
+      "name": "Hot Spices",
+      "quality": "common",
+      "icon": "inv_misc_food_legion_dalapenopepper",
+      "item_level": 20,
+      "sell_price": "10c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 2886,
+      "kind": "meat",
+      "name": "Crag Boar Rib",
+      "quality": "common",
+      "icon": "inv_misc_food_16",
+      "item_level": 5,
+      "sell_price": "5c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 2924,
+      "kind": "meat",
+      "name": "Crocolisk Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_14",
+      "item_level": 14,
+      "sell_price": "16c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 3172,
+      "kind": "meat",
+      "name": "Boar Intestines",
+      "quality": "common",
+      "icon": "inv_misc_organ_05",
+      "item_level": 10,
+      "sell_price": "18c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 3173,
+      "kind": "meat",
+      "name": "Bear Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_71",
+      "item_level": 11,
+      "sell_price": "15c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 3174,
+      "kind": "meat",
+      "name": "Spider Ichor",
+      "quality": "common",
+      "icon": "inv_misc_slime_01",
+      "item_level": 10,
+      "sell_price": "16c",
+      "max_stack": 10,
+      "dropped_by": null
+    },
+    {
+      "item_id": 3404,
+      "kind": "meat",
+      "name": "Buzzard Wing",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_02",
+      "item_level": 35,
+      "sell_price": "1s 81c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 3667,
+      "kind": "meat",
+      "name": "Tender Crocolisk Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_14",
+      "item_level": 23,
+      "sell_price": "25c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 3685,
+      "kind": "meat",
+      "name": "Raptor Egg",
+      "quality": "common",
+      "icon": "inv_egg_03",
+      "item_level": 22,
+      "sell_price": "71c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 3712,
+      "kind": "meat",
+      "name": "Turtle Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_70",
+      "item_level": 30,
+      "sell_price": "87c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 3713,
+      "kind": "other",
+      "name": "Soothing Spices",
+      "quality": "common",
+      "icon": "inv_misc_food_vendor_rice",
+      "item_level": 30,
+      "sell_price": "40c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 3730,
+      "kind": "meat",
+      "name": "Big Bear Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_14",
+      "item_level": 21,
+      "sell_price": "45c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 3731,
+      "kind": "meat",
+      "name": "Lion Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_71",
+      "item_level": 23,
+      "sell_price": "55c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 4402,
+      "kind": "other",
+      "name": "Small Flame Sac",
+      "quality": "common",
+      "icon": "inv_misc_organ_06",
+      "item_level": 25,
+      "sell_price": "2s 50c",
+      "max_stack": 5,
+      "dropped_by": null
+    },
+    {
+      "item_id": 4655,
+      "kind": "meat",
+      "name": "Giant Clam Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_51",
+      "item_level": 35,
+      "sell_price": "71c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 5465,
+      "kind": "meat",
+      "name": "Small Spider Leg",
+      "quality": "common",
+      "icon": "inv_misc_monsterspidercarapace_01",
+      "item_level": 5,
+      "sell_price": "3c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 5466,
+      "kind": "meat",
+      "name": "Scorpid Stinger",
+      "quality": "common",
+      "icon": "spell_nature_nullifypoison",
+      "item_level": 8,
+      "sell_price": "8c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 5467,
+      "kind": "meat",
+      "name": "Kodo Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_14",
+      "item_level": 10,
+      "sell_price": "7c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 5468,
+      "kind": "meat",
+      "name": "Soft Frenzy Flesh",
+      "quality": "common",
+      "icon": "inv_misc_fish_04",
+      "item_level": 15,
+      "sell_price": "12c",
+      "max_stack": 10,
+      "dropped_by": null
+    },
+    {
+      "item_id": 5469,
+      "kind": "meat",
+      "name": "Strider Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_16",
+      "item_level": 10,
+      "sell_price": "9c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 5470,
+      "kind": "meat",
+      "name": "Thunder Lizard Tail",
+      "quality": "common",
+      "icon": "inv_misc_bone_04",
+      "item_level": 22,
+      "sell_price": "28c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 5471,
+      "kind": "meat",
+      "name": "Stag Meat",
+      "quality": "common",
+      "icon": "inv_misc_pelt_wolf_ruin_03",
+      "item_level": 23,
+      "sell_price": "30c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 5503,
+      "kind": "meat",
+      "name": "Clam Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_51",
+      "item_level": 14,
+      "sell_price": "16c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 5504,
+      "kind": "meat",
+      "name": "Tangy Clam Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_51",
+      "item_level": 23,
+      "sell_price": "22c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 6889,
+      "kind": "meat",
+      "name": "Small Egg",
+      "quality": "common",
+      "icon": "inv_egg_01",
+      "item_level": 5,
+      "sell_price": "4c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 7974,
+      "kind": "meat",
+      "name": "Zesty Clam Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_51",
+      "item_level": 45,
+      "sell_price": "50c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 8959,
+      "kind": "meat",
+      "name": "Raw Spinefin Halibut",
+      "quality": "common",
+      "icon": "inv_misc_fish_22",
+      "item_level": 55,
+      "sell_price": "1s 60c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 12037,
+      "kind": "meat",
+      "name": "Mystery Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_67",
+      "item_level": 30,
+      "sell_price": "87c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 12184,
+      "kind": "meat",
+      "name": "Raptor Flesh",
+      "quality": "common",
+      "icon": "inv_misc_food_69",
+      "item_level": 30,
+      "sell_price": "87c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 12202,
+      "kind": "meat",
+      "name": "Tiger Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_14",
+      "item_level": 30,
+      "sell_price": "87c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 12203,
+      "kind": "meat",
+      "name": "Red Wolf Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_71",
+      "item_level": 30,
+      "sell_price": "87c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 12204,
+      "kind": "meat",
+      "name": "Heavy Kodo Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_70",
+      "item_level": 35,
+      "sell_price": "1s 12c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 12205,
+      "kind": "meat",
+      "name": "White Spider Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_51",
+      "item_level": 40,
+      "sell_price": "1s 12c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 12206,
+      "kind": "meat",
+      "name": "Tender Crab Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_51",
+      "item_level": 40,
+      "sell_price": "1s 12c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 12207,
+      "kind": "meat",
+      "name": "Giant Egg",
+      "quality": "common",
+      "icon": "inv_egg_03",
+      "item_level": 45,
+      "sell_price": "1s 50c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 12208,
+      "kind": "meat",
+      "name": "Tender Wolf Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_14",
+      "item_level": 40,
+      "sell_price": "1s 50c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 12223,
+      "kind": "meat",
+      "name": "Meaty Bat Wing",
+      "quality": "common",
+      "icon": "inv_misc_pelt_bear_ruin_05",
+      "item_level": 5,
+      "sell_price": "4c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 13888,
+      "kind": "meat",
+      "name": "Darkclaw Lobster",
+      "quality": "common",
+      "icon": "inv_misc_fish_14",
+      "item_level": 55,
+      "sell_price": "12c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 20424,
+      "kind": "meat",
+      "name": "Sandworm Meat",
+      "quality": "common",
+      "icon": "inv_misc_food_51",
+      "item_level": 55,
+      "sell_price": "1s 75c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 21024,
+      "kind": "meat",
+      "name": "Chimaerok Tenderloin",
+      "quality": "common",
+      "icon": "inv_misc_food_70",
+      "item_level": 60,
+      "sell_price": null,
+      "max_stack": 20,
+      "dropped_by": null
+    }
+  ],
+  "recipes": [
+    {
+      "spell_id": 7751,
+      "name": "Brilliant Smallfish",
+      "required_skill": 1,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        1,
+        45,
+        65,
+        85
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6325,
+          "name": "Recipe: Brilliant Smallfish",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Brilliant Smallfish",
+          "item_id": 6291,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Brilliant Smallfish",
+        "item_id": 6290,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_fish_07"
+    },
+    {
+      "spell_id": 2538,
+      "name": "Charred Wolf Meat",
+      "required_skill": 1,
+      "skill_basis": "learned with the profession",
+      "skill_levels": [
+        1,
+        45,
+        65,
+        85
+      ],
+      "learned": "profession",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Stringy Wolf Meat",
+          "item_id": 2672,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Charred Wolf Meat",
+        "item_id": 2679,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_18"
+    },
+    {
+      "spell_id": 15935,
+      "name": "Crispy Bat Wing",
+      "required_skill": 1,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        1,
+        45,
+        65,
+        85
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 12226,
+          "name": "Recipe: Crispy Bat Wing",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Meaty Bat Wing",
+          "item_id": 12223,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Crispy Bat Wing",
+        "item_id": 12224,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_46"
+    },
+    {
+      "spell_id": 21143,
+      "name": "Gingerbread Cookie",
+      "required_skill": 1,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        1,
+        45,
+        65,
+        85
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 17200,
+          "name": "Recipe: Gingerbread Cookie",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Small Egg",
+          "item_id": 6889,
+          "count": 1
+        },
+        {
+          "name": "Holiday Spices",
+          "item_id": 17194,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Gingerbread Cookie",
+        "item_id": 17197,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_62"
+    },
+    {
+      "spell_id": 8604,
+      "name": "Herb Baked Egg",
+      "required_skill": 1,
+      "skill_basis": "learned with the profession",
+      "skill_levels": [
+        1,
+        45,
+        65,
+        85
+      ],
+      "learned": "profession",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Small Egg",
+          "item_id": 6889,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Herb Baked Egg",
+        "item_id": 6888,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_egg_03"
+    },
+    {
+      "spell_id": 2540,
+      "name": "Roasted Boar Meat",
+      "required_skill": 1,
+      "skill_basis": "learned with the profession",
+      "skill_levels": [
+        1,
+        45,
+        65,
+        85
+      ],
+      "learned": "profession",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Chunk of Boar Meat",
+          "item_id": 769,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Roasted Boar Meat",
+        "item_id": 2681,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_18"
+    },
+    {
+      "spell_id": 7752,
+      "name": "Slitherskin Mackerel",
+      "required_skill": 1,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        1,
+        45,
+        65,
+        85
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6326,
+          "name": "Recipe: Slitherskin Mackerel",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Slitherskin Mackerel",
+          "item_id": 6303,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Slitherskin Mackerel",
+        "item_id": 787,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_fish_24"
+    },
+    {
+      "spell_id": 6412,
+      "name": "Kaldorei Spider Kabob",
+      "required_skill": 10,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        10,
+        50,
+        70,
+        90
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 5482,
+          "name": "Recipe: Kaldorei Spider Kabob",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Small Spider Leg",
+          "item_id": 5465,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Kaldorei Spider Kabob",
+        "item_id": 5472,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_68"
+    },
+    {
+      "spell_id": 6413,
+      "name": "Scorpid Surprise",
+      "required_skill": 20,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        20,
+        60,
+        80,
+        100
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 5483,
+          "name": "Recipe: Scorpid Surprise",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Scorpid Stinger",
+          "item_id": 5466,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Scorpid Surprise",
+        "item_id": 5473,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_10"
+    },
+    {
+      "spell_id": 2795,
+      "name": "Beer Basted Boar Ribs",
+      "required_skill": 25,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        25,
+        60,
+        80,
+        100
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 2889,
+          "name": "Recipe: Beer Basted Boar Ribs",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Crag Boar Rib",
+          "item_id": 2886,
+          "count": 1
+        },
+        {
+          "name": "Rhapsody Malt",
+          "item_id": 2894,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Beer Basted Boar Ribs",
+        "item_id": 2888,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_48"
+    },
+    {
+      "spell_id": 1249957,
+      "name": "Peace Tea",
+      "required_skill": 25,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        25,
+        30,
+        37,
+        45
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 249879,
+          "name": "Recipe: Peace Tea",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Frostmane Seer",
+            "drop_chance_pct": 4.95
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Refreshing Spring Water",
+          "item_id": 159,
+          "count": 1
+        },
+        {
+          "name": "Peacebloom",
+          "item_id": 2447,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Peace Tea",
+        "item_id": 249865,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_drink_15"
+    },
+    {
+      "spell_id": 1270633,
+      "name": "Skywall Souffle",
+      "required_skill": 25,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        25,
+        30,
+        37,
+        45
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 263511,
+          "name": "Recipe: Skywall Souffle",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Small Egg",
+          "item_id": 6889,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Skywall Souffle",
+        "item_id": 263509,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_food_cooked_fishcake"
+    },
+    {
+      "spell_id": 1250156,
+      "name": "Tasty Raptor Bites",
+      "required_skill": 25,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        25,
+        35,
+        55,
+        75
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250187,
+          "name": "Recipe: Tasty Raptor Bites",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raptor Egg",
+          "item_id": 3685,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 4
+        }
+      ],
+      "creates": {
+        "name": "Tasty Raptor Bites",
+        "item_id": 250079,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_food_68"
+    },
+    {
+      "spell_id": 1249963,
+      "name": "Venomous Smoothie",
+      "required_skill": 25,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        25,
+        30,
+        37,
+        45
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 249885,
+          "name": "Recipe: Venomous Smoothie",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Refreshing Spring Water",
+          "item_id": 159,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        },
+        {
+          "name": "Small Venom Sac",
+          "item_id": 1475,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Venomous Smoothie",
+        "item_id": 249871,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_drink_21"
+    },
+    {
+      "spell_id": 21144,
+      "name": "Egg Nog",
+      "required_skill": 35,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        35,
+        75,
+        95,
+        115
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 17201,
+          "name": "Recipe: Egg Nog",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Small Egg",
+          "item_id": 6889,
+          "count": 1
+        },
+        {
+          "name": "Ice Cold Milk",
+          "item_id": 1179,
+          "count": 1
+        },
+        {
+          "name": "Holiday Spirits",
+          "item_id": 17196,
+          "count": 1
+        },
+        {
+          "name": "Holiday Spices",
+          "item_id": 17194,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Egg Nog",
+        "item_id": 17198,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_drink_04"
+    },
+    {
+      "spell_id": 1270635,
+      "name": "Pincer Bites",
+      "required_skill": 35,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        35,
+        40,
+        47,
+        55
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 263513,
+          "name": "Recipe: Pincer Bites",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Crawler Claw",
+          "item_id": 2675,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Pincer Bites",
+        "item_id": 263512,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_claw_deepcrab_purple"
+    },
+    {
+      "spell_id": 6414,
+      "name": "Roasted Kodo Meat",
+      "required_skill": 35,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        35,
+        75,
+        95,
+        115
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 5484,
+          "name": "Recipe: Roasted Kodo Meat",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Kodo Meat",
+          "item_id": 5467,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Roasted Kodo Meat",
+        "item_id": 5474,
+        "count": 2,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_60"
+    },
+    {
+      "spell_id": 8607,
+      "name": "Smoked Bear Meat",
+      "required_skill": 40,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        40,
+        80,
+        100,
+        120
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6892,
+          "name": "Recipe: Smoked Bear Meat",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Bear Meat",
+          "item_id": 3173,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Smoked Bear Meat",
+        "item_id": 6890,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_13"
+    },
+    {
+      "spell_id": 6415,
+      "name": "Fillet of Frenzy",
+      "required_skill": 50,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        50,
+        90,
+        110,
+        130
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 5485,
+          "name": "Recipe: Fillet of Frenzy",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Soft Frenzy Flesh",
+          "item_id": 5468,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Fillet of Frenzy",
+        "item_id": 5476,
+        "count": 2,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_fish_05"
+    },
+    {
+      "spell_id": 2542,
+      "name": "Goretusk Liver Pie",
+      "required_skill": 50,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        50,
+        90,
+        110,
+        130
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 2697,
+          "name": "Recipe: Goretusk Liver Pie",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Goretusk Liver",
+          "item_id": 723,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Goretusk Liver Pie",
+        "item_id": 724,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_10"
+    },
+    {
+      "spell_id": 7754,
+      "name": "Loch Frenzy Delight",
+      "required_skill": 50,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        50,
+        90,
+        110,
+        130
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6329,
+          "name": "Recipe: Loch Frenzy Delight",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Loch Frenzy",
+          "item_id": 6317,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Loch Frenzy Delight",
+        "item_id": 6316,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_01"
+    },
+    {
+      "spell_id": 7753,
+      "name": "Longjaw Mud Snapper",
+      "required_skill": 50,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        50,
+        90,
+        110,
+        130
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6328,
+          "name": "Recipe: Longjaw Mud Snapper",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Longjaw Mud Snapper",
+          "item_id": 6289,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Longjaw Mud Snapper",
+        "item_id": 4592,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_fish_32"
+    },
+    {
+      "spell_id": 7827,
+      "name": "Rainbow Fin Albacore",
+      "required_skill": 50,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        50,
+        90,
+        110,
+        130
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6368,
+          "name": "Recipe: Rainbow Fin Albacore",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Rainbow Fin Albacore",
+          "item_id": 6361,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Rainbow Fin Albacore",
+        "item_id": 5095,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_fish_27"
+    },
+    {
+      "spell_id": 2539,
+      "name": "Spiced Wolf Meat",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        50,
+        70,
+        90
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Stringy Wolf Meat",
+          "item_id": 2672,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Spiced Wolf Meat",
+        "item_id": 2680,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_65"
+    },
+    {
+      "spell_id": 6416,
+      "name": "Strider Stew",
+      "required_skill": 50,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        50,
+        90,
+        110,
+        130
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 5486,
+          "name": "Recipe: Strider Stew",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Strider Meat",
+          "item_id": 5469,
+          "count": 1
+        },
+        {
+          "name": "Shiny Red Apple",
+          "item_id": 4536,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Strider Stew",
+        "item_id": 5477,
+        "count": 2,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_bowl_01"
+    },
+    {
+      "spell_id": 3371,
+      "name": "Blood Sausage",
+      "required_skill": 60,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        60,
+        100,
+        120,
+        140
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 3679,
+          "name": "Recipe: Blood Sausage",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Bear Meat",
+          "item_id": 3173,
+          "count": 1
+        },
+        {
+          "name": "Boar Intestines",
+          "item_id": 3172,
+          "count": 1
+        },
+        {
+          "name": "Spider Ichor",
+          "item_id": 3174,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Blood Sausage",
+        "item_id": 3220,
+        "count": 2,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_49"
+    },
+    {
+      "spell_id": 9513,
+      "name": "Thistle Tea",
+      "required_skill": 60,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        60,
+        100,
+        120,
+        140
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 7678,
+          "name": "Recipe: Thistle Tea",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        },
+        {
+          "item_id": 18160,
+          "name": "Recipe: Thistle Tea",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Swiftthistle",
+          "item_id": 2452,
+          "count": 1
+        },
+        {
+          "name": "Refreshing Spring Water",
+          "item_id": 159,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Thistle Tea",
+        "item_id": 7676,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_drink_milk_05"
+    },
+    {
+      "spell_id": 1250157,
+      "name": "Breakfast Omelette",
+      "required_skill": 75,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        75,
+        80,
+        87,
+        95
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250188,
+          "name": "Recipe: Breakfast Omelette",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Dire Condor",
+            "drop_chance_pct": 5.22
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Small Egg",
+          "item_id": 6889,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 4
+        }
+      ],
+      "creates": {
+        "name": "Breakfast Omelette",
+        "item_id": 250080,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_food_cooked_fishcake"
+    },
+    {
+      "spell_id": 1250154,
+      "name": "Twice-Spiced Raptor Slice",
+      "required_skill": 75,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        75,
+        115,
+        132,
+        150
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250185,
+          "name": "Recipe: Twice-Spiced Raptor Slice",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Young Stranglethorn Raptor",
+            "drop_chance_pct": 6.57
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raptor Flesh",
+          "item_id": 12184,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Twice-Spiced Raptor Slice",
+        "item_id": 250077,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_food_legion_saltpeppershank"
+    },
+    {
+      "spell_id": 2543,
+      "name": "Westfall Stew",
+      "required_skill": 75,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        75,
+        115,
+        135,
+        155
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 728,
+          "name": "Recipe: Westfall Stew",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Stringy Vulture Meat",
+          "item_id": 729,
+          "count": 1
+        },
+        {
+          "name": "Murloc Eye",
+          "item_id": 730,
+          "count": 1
+        },
+        {
+          "name": "Goretusk Snout",
+          "item_id": 731,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Westfall Stew",
+        "item_id": 733,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_bowl_01"
+    },
+    {
+      "spell_id": 3370,
+      "name": "Crocolisk Steak",
+      "required_skill": 80,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        80,
+        120,
+        140,
+        160
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 3678,
+          "name": "Recipe: Crocolisk Steak",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Crocolisk Meat",
+          "item_id": 2924,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Crocolisk Steak",
+        "item_id": 3662,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_47"
+    },
+    {
+      "spell_id": 25704,
+      "name": "Smoked Sagefish",
+      "required_skill": 80,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        80,
+        120,
+        140,
+        160
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 21099,
+          "name": "Recipe: Smoked Sagefish",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Sagefish",
+          "item_id": 21071,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Smoked Sagefish",
+        "item_id": 21072,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_fish_20"
+    },
+    {
+      "spell_id": 2545,
+      "name": "Cooked Crab Claw",
+      "required_skill": 85,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        85,
+        125,
+        145,
+        165
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 2698,
+          "name": "Recipe: Cooked Crab Claw",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Crawler Claw",
+          "item_id": 2675,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Cooked Crab Claw",
+        "item_id": 2682,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_birdbeck_02"
+    },
+    {
+      "spell_id": 8238,
+      "name": "Savory Deviate Delight",
+      "required_skill": 85,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        85,
+        125,
+        145,
+        165
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6661,
+          "name": "Recipe: Savory Deviate Delight",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Deviate Fish",
+          "item_id": 6522,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Savory Deviate Delight",
+        "item_id": 6657,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_monsterhead_04"
+    },
+    {
+      "spell_id": 1252566,
+      "name": "Savory Whimsyfin Delight",
+      "required_skill": 85,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        85,
+        125,
+        145,
+        165
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 251526,
+          "name": "Recipe: Savory Whimsyfin Delight",
+          "quality": "uncommon",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Whimsyfin",
+          "item_id": 251524,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Savory Whimsyfin Delight",
+        "item_id": 251525,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_fish_69"
+    },
+    {
+      "spell_id": 6499,
+      "name": "Boiled Clams",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        90,
+        110,
+        130
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Clam Meat",
+          "item_id": 5503,
+          "count": 1
+        },
+        {
+          "name": "Refreshing Spring Water",
+          "item_id": 159,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Boiled Clams",
+        "item_id": 5525,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_shell_02"
+    },
+    {
+      "spell_id": 6501,
+      "name": "Clam Chowder",
+      "required_skill": 90,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        90,
+        130,
+        150,
+        170
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 5528,
+          "name": "Recipe: Clam Chowder",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Clam Meat",
+          "item_id": 5503,
+          "count": 1
+        },
+        {
+          "name": "Ice Cold Milk",
+          "item_id": 1179,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Clam Chowder",
+        "item_id": 5526,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_potion_01"
+    },
+    {
+      "spell_id": 2541,
+      "name": "Coyote Steak",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        90,
+        110,
+        130
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Coyote Meat",
+          "item_id": 2673,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Coyote Steak",
+        "item_id": 2684,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_65"
+    },
+    {
+      "spell_id": 6417,
+      "name": "Dig Rat Stew",
+      "required_skill": 90,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        90,
+        130,
+        150,
+        170
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 5487,
+          "name": "Recipe: Dig Rat Stew",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Dig Rat",
+          "item_id": 5051,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Dig Rat Stew",
+        "item_id": 5478,
+        "count": 2,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_bowl_01"
+    },
+    {
+      "spell_id": 3372,
+      "name": "Murloc Fin Soup",
+      "required_skill": 90,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        90,
+        130,
+        150,
+        170
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 3680,
+          "name": "Recipe: Murloc Fin Soup",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Murloc Fin",
+          "item_id": 1468,
+          "count": 2
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Murloc Fin Soup",
+        "item_id": 3663,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_bowl_01"
+    },
+    {
+      "spell_id": 7755,
+      "name": "Bristle Whisker Catfish",
+      "required_skill": 100,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        100,
+        140,
+        160,
+        180
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6330,
+          "name": "Recipe: Bristle Whisker Catfish",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Bristle Whisker Catfish",
+          "item_id": 6308,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Bristle Whisker Catfish",
+        "item_id": 4593,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_fish_30"
+    },
+    {
+      "spell_id": 6418,
+      "name": "Crispy Lizard Tail",
+      "required_skill": 100,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        100,
+        140,
+        160,
+        180
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 5488,
+          "name": "Recipe: Crispy Lizard Tail",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Thunder Lizard Tail",
+          "item_id": 5470,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Crispy Lizard Tail",
+        "item_id": 5479,
+        "count": 2,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_17"
+    },
+    {
+      "spell_id": 2547,
+      "name": "Redridge Goulash",
+      "required_skill": 100,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        100,
+        135,
+        155,
+        175
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 2699,
+          "name": "Recipe: Redridge Goulash",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Crisp Spider Meat",
+          "item_id": 1081,
+          "count": 1
+        },
+        {
+          "name": "Tough Condor Meat",
+          "item_id": 1080,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Redridge Goulash",
+        "item_id": 1082,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_bowl_01"
+    },
+    {
+      "spell_id": 1249958,
+      "name": "Royal Tea",
+      "required_skill": 100,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        100,
+        105,
+        115,
+        125
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 249880,
+          "name": "Recipe: Royal Tea",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Windshear Geomancer",
+            "drop_chance_pct": 5.31
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Ice Cold Milk",
+          "item_id": 1179,
+          "count": 1
+        },
+        {
+          "name": "Mageroyal",
+          "item_id": 785,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Royal Tea",
+        "item_id": 249866,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_drink_15"
+    },
+    {
+      "spell_id": 2549,
+      "name": "Seasoned Wolf Kabob",
+      "required_skill": 100,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        100,
+        140,
+        160,
+        180
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 2701,
+          "name": "Recipe: Seasoned Wolf Kabob",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Lean Wolf Flank",
+          "item_id": 1015,
+          "count": 2
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Seasoned Wolf Kabob",
+        "item_id": 1017,
+        "count": 3,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_16"
+    },
+    {
+      "spell_id": 1249964,
+      "name": "Slimy Smoothie",
+      "required_skill": 100,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        100,
+        105,
+        112,
+        120
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 249886,
+          "name": "Recipe: Slimy Smoothie",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Ice Cold Milk",
+          "item_id": 1179,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 2
+        },
+        {
+          "name": "Spider Ichor",
+          "item_id": 3174,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Slimy Smoothie",
+        "item_id": 249872,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_drink_15_color03"
+    },
+    {
+      "spell_id": 3397,
+      "name": "Big Bear Steak",
+      "required_skill": 110,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        110,
+        150,
+        170,
+        190
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 3734,
+          "name": "Recipe: Big Bear Steak",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Big Bear Meat",
+          "item_id": 3730,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Big Bear Steak",
+        "item_id": 3726,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_47"
+    },
+    {
+      "spell_id": 3377,
+      "name": "Gooey Spider Cake",
+      "required_skill": 110,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        110,
+        150,
+        170,
+        190
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 3683,
+          "name": "Recipe: Gooey Spider Cake",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Gooey Spider Leg",
+          "item_id": 2251,
+          "count": 2
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Gooey Spider Cake",
+        "item_id": 3666,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_10"
+    },
+    {
+      "spell_id": 6419,
+      "name": "Lean Venison",
+      "required_skill": 110,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        110,
+        150,
+        170,
+        190
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 5489,
+          "name": "Recipe: Lean Venison",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Stag Meat",
+          "item_id": 5471,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 4
+        }
+      ],
+      "creates": {
+        "name": "Lean Venison",
+        "item_id": 5480,
+        "count": 2,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_72"
+    },
+    {
+      "spell_id": 2548,
+      "name": "Succulent Pork Ribs",
+      "required_skill": 110,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        110,
+        130,
+        150,
+        170
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 2700,
+          "name": "Recipe: Succulent Pork Ribs",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Boar Ribs",
+          "item_id": 2677,
+          "count": 2
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Succulent Pork Ribs",
+        "item_id": 2685,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_16"
+    },
+    {
+      "spell_id": 2544,
+      "name": "Crab Cake",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        115,
+        135,
+        155
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Crawler Meat",
+          "item_id": 2674,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Crab Cake",
+        "item_id": 2683,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_08"
+    },
+    {
+      "spell_id": 3373,
+      "name": "Crocolisk Gumbo",
+      "required_skill": 120,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        120,
+        160,
+        180,
+        200
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 3681,
+          "name": "Recipe: Crocolisk Gumbo",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Tender Crocolisk Meat",
+          "item_id": 3667,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Crocolisk Gumbo",
+        "item_id": 3664,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_bowl_01"
+    },
+    {
+      "spell_id": 2546,
+      "name": "Dry Pork Ribs",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        120,
+        140,
+        160
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Boar Ribs",
+          "item_id": 2677,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Dry Pork Ribs",
+        "item_id": 2687,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_48"
+    },
+    {
+      "spell_id": 3398,
+      "name": "Hot Lion Chops",
+      "required_skill": 125,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        125,
+        175,
+        195,
+        215
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 3735,
+          "name": "Recipe: Hot Lion Chops",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Lion Meat",
+          "item_id": 3731,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Hot Lion Chops",
+        "item_id": 3727,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_18"
+    },
+    {
+      "spell_id": 15853,
+      "name": "Lean Wolf Steak",
+      "required_skill": 125,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        125,
+        165,
+        185,
+        205
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 12227,
+          "name": "Recipe: Lean Wolf Steak",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Lean Wolf Flank",
+          "item_id": 1015,
+          "count": 1
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Lean Wolf Steak",
+        "item_id": 12209,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_47"
+    },
+    {
+      "spell_id": 1249965,
+      "name": "Mrrggl Smrrthle",
+      "required_skill": 125,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        125,
+        135,
+        140,
+        145
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 249887,
+          "name": "Recipe: Mrrggl Smrrthle",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Melon Juice",
+          "item_id": 1205,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 2
+        },
+        {
+          "name": "Murloc Fin",
+          "item_id": 1468,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Mrrggl Smrrthle",
+        "item_id": 249873,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_drink_21_color01"
+    },
+    {
+      "spell_id": 1249959,
+      "name": "Root Tea",
+      "required_skill": 125,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        125,
+        155,
+        170,
+        185
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 249881,
+          "name": "Recipe: Root Tea",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Torn Fin Oracle",
+            "drop_chance_pct": 4.77
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Melon Juice",
+          "item_id": 1205,
+          "count": 1
+        },
+        {
+          "name": "Liferoot",
+          "item_id": 3357,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Root Tea",
+        "item_id": 249867,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_drink_15"
+    },
+    {
+      "spell_id": 3376,
+      "name": "Curiously Tasty Omelet",
+      "required_skill": 130,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        130,
+        170,
+        190,
+        210
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 3682,
+          "name": "Recipe: Curiously Tasty Omelet",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raptor Egg",
+          "item_id": 3685,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Curiously Tasty Omelet",
+        "item_id": 3665,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_egg_04"
+    },
+    {
+      "spell_id": 24418,
+      "name": "Heavy Crocolisk Stew",
+      "required_skill": 150,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        150,
+        160,
+        180,
+        200
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 20075,
+          "name": "Recipe: Heavy Crocolisk Stew",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Tender Crocolisk Meat",
+          "item_id": 3667,
+          "count": 2
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Heavy Crocolisk Stew",
+        "item_id": 20074,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_64"
+    },
+    {
+      "spell_id": 3399,
+      "name": "Tasty Lion Steak",
+      "required_skill": 150,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        150,
+        190,
+        210,
+        230
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 3736,
+          "name": "Recipe: Tasty Lion Steak",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Lion Meat",
+          "item_id": 3731,
+          "count": 2
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Tasty Lion Steak",
+        "item_id": 3728,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_14"
+    },
+    {
+      "spell_id": 6500,
+      "name": "Goblin Deviled Clams",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        165,
+        185,
+        205
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Tangy Clam Meat",
+          "item_id": 5504,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Goblin Deviled Clams",
+        "item_id": 5527,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_shell_01"
+    },
+    {
+      "spell_id": 4094,
+      "name": "Barbecued Buzzard Wing",
+      "required_skill": 175,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        175,
+        215,
+        235,
+        255
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 4609,
+          "name": "Recipe: Barbecued Buzzard Wing",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Buzzard Wing",
+          "item_id": 3404,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Barbecued Buzzard Wing",
+        "item_id": 4457,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_18"
+    },
+    {
+      "spell_id": 1250151,
+      "name": "Bear Brisket",
+      "required_skill": 175,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        175,
+        200,
+        210,
+        220
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250182,
+          "name": "Recipe: Bear Brisket",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Ashenvale Bear",
+            "drop_chance_pct": 6.57
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Big Bear Meat",
+          "item_id": 3730,
+          "count": 2
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 3
+        }
+      ],
+      "creates": {
+        "name": "Bear Brisket",
+        "item_id": 250074,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_food_47"
+    },
+    {
+      "spell_id": 15863,
+      "name": "Carrion Surprise",
+      "required_skill": 175,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        175,
+        215,
+        235,
+        255
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 12232,
+          "name": "Recipe: Carrion Surprise",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Mystery Meat",
+          "item_id": 12037,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Carrion Surprise",
+        "item_id": 12213,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_49"
+    },
+    {
+      "spell_id": 7213,
+      "name": "Giant Clam Scorcho",
+      "required_skill": 175,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        175,
+        215,
+        235,
+        255
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6039,
+          "name": "Recipe: Giant Clam Scorcho",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Giant Clam Meat",
+          "item_id": 4655,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Giant Clam Scorcho",
+        "item_id": 6038,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_ammo_firetar"
+    },
+    {
+      "spell_id": 1250155,
+      "name": "Giant Scrambled Eggs",
+      "required_skill": 175,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        175,
+        195,
+        207,
+        220
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250186,
+          "name": "Recipe: Giant Scrambled Eggs",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Lost One Cook",
+            "drop_chance_pct": 92
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Giant Egg",
+          "item_id": 12207,
+          "count": 2
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 4
+        }
+      ],
+      "creates": {
+        "name": "Giant Scrambled Eggs",
+        "item_id": 250078,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_bowl_01"
+    },
+    {
+      "spell_id": 15856,
+      "name": "Hot Wolf Ribs",
+      "required_skill": 175,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        175,
+        215,
+        235,
+        255
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 12229,
+          "name": "Recipe: Hot Wolf Ribs",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Red Wolf Meat",
+          "item_id": 12203,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Hot Wolf Ribs",
+        "item_id": 13851,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_48"
+    },
+    {
+      "spell_id": 15861,
+      "name": "Jungle Stew",
+      "required_skill": 175,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        175,
+        215,
+        235,
+        255
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 12231,
+          "name": "Recipe: Jungle Stew",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Tiger Meat",
+          "item_id": 12202,
+          "count": 1
+        },
+        {
+          "name": "Refreshing Spring Water",
+          "item_id": 159,
+          "count": 1
+        },
+        {
+          "name": "Shiny Red Apple",
+          "item_id": 4536,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Jungle Stew",
+        "item_id": 12212,
+        "count": 2,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_drink_17"
+    },
+    {
+      "spell_id": 20916,
+      "name": "Mithril Headed Trout",
+      "required_skill": 175,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        175,
+        215,
+        235,
+        255
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 17062,
+          "name": "Recipe: Mithril Head Trout",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Mithril Head Trout",
+          "item_id": 8365,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Mithril Head Trout",
+        "item_id": 8364,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_fish_02"
+    },
+    {
+      "spell_id": 15865,
+      "name": "Mystery Stew",
+      "required_skill": 175,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        175,
+        215,
+        235,
+        255
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 12233,
+          "name": "Recipe: Mystery Stew",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Mystery Meat",
+          "item_id": 12037,
+          "count": 1
+        },
+        {
+          "name": "Skin of Dwarven Stout",
+          "item_id": 2596,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Mystery Stew",
+        "item_id": 12214,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_drink_19"
+    },
+    {
+      "spell_id": 15855,
+      "name": "Roast Raptor",
+      "required_skill": 175,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        175,
+        215,
+        235,
+        255
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 12228,
+          "name": "Recipe: Roast Raptor",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raptor Flesh",
+          "item_id": 12184,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Roast Raptor",
+        "item_id": 12210,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_50"
+    },
+    {
+      "spell_id": 7828,
+      "name": "Rockscale Cod",
+      "required_skill": 175,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        175,
+        190,
+        210,
+        230
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 6369,
+          "name": "Recipe: Rockscale Cod",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Rockscale Cod",
+          "item_id": 6362,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Rockscale Cod",
+        "item_id": 4594,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_fish_04"
+    },
+    {
+      "spell_id": 25954,
+      "name": "Sagefish Delight",
+      "required_skill": 175,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        175,
+        215,
+        235,
+        255
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 21219,
+          "name": "Recipe: Sagefish Delight",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Greater Sagefish",
+          "item_id": 21153,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Sagefish Delight",
+        "item_id": 21217,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_fish_21"
+    },
+    {
+      "spell_id": 3400,
+      "name": "Soothing Turtle Bisque",
+      "required_skill": 175,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        175,
+        215,
+        235,
+        255
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 3737,
+          "name": "Recipe: Soothing Turtle Bisque",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Turtle Meat",
+          "item_id": 3712,
+          "count": 1
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Soothing Turtle Bisque",
+        "item_id": 3729,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_bowl_01"
+    },
+    {
+      "spell_id": 1249966,
+      "name": "Calcified Smoothie",
+      "required_skill": 180,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        180,
+        185,
+        190,
+        195
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 249888,
+          "name": "Recipe: Calcified Smoothie",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Sweet Nectar",
+          "item_id": 1708,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 3
+        },
+        {
+          "name": "Large Fang",
+          "item_id": 5637,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Calcified Smoothie",
+        "item_id": 249874,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_drink_15_color01"
+    },
+    {
+      "spell_id": 1250150,
+      "name": "Raging Raptor Ribs",
+      "required_skill": 180,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        180,
+        280,
+        295,
+        310
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250181,
+          "name": "Recipe: Raging Raptor Ribs",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Venomhide Ravasaur",
+            "drop_chance_pct": 5.99
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raptor Flesh",
+          "item_id": 12184,
+          "count": 2
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 3
+        }
+      ],
+      "creates": {
+        "name": "Raging Raptor Ribs",
+        "item_id": 250073,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_food_legion_spicedribroast"
+    },
+    {
+      "spell_id": 1249960,
+      "name": "Triage Tea",
+      "required_skill": 180,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        180,
+        195,
+        215,
+        235
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 249882,
+          "name": "Recipe: Triage Tea",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Woodpaw Mystic",
+            "drop_chance_pct": 5.35
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Sweet Nectar",
+          "item_id": 1708,
+          "count": 1
+        },
+        {
+          "name": "Fadeleaf",
+          "item_id": 3818,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Triage Tea",
+        "item_id": 249868,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_drink_15"
+    },
+    {
+      "spell_id": 1295834,
+      "name": "Plain Ol' Paletusk",
+      "required_skill": 185,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        185,
+        200,
+        215,
+        230
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 274977,
+          "name": "Recipe: Plain Ol' Paletusk",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Chunk of Boar Meat",
+          "item_id": 769,
+          "count": 2
+        },
+        {
+          "name": "Mild Spices",
+          "item_id": 2678,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Plain Ol' Paletusk",
+        "item_id": 274976,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_food_16"
+    },
+    {
+      "spell_id": 1295805,
+      "name": "Briny Seafood Stew",
+      "required_skill": 200,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        200,
+        220,
+        230,
+        240
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 274972,
+          "name": "Recipe: Briny Seafood Stew",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Murloc Eye",
+          "item_id": 730,
+          "count": 2
+        },
+        {
+          "name": "Tender Crab Meat",
+          "item_id": 12206,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Briny Seafood Stew",
+        "item_id": 274971,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_food_154_fish_77green"
+    },
+    {
+      "spell_id": 15906,
+      "name": "Dragonbreath Chili",
+      "required_skill": 200,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        200,
+        240,
+        260,
+        280
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 12239,
+          "name": "Recipe: Dragonbreath Chili",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Searing Hatchling",
+            "drop_chance_pct": 1.12
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Mystery Meat",
+          "item_id": 12037,
+          "count": 1
+        },
+        {
+          "name": "Small Flame Sac",
+          "item_id": 4402,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Dragonbreath Chili",
+        "item_id": 12217,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_drink_17"
+    },
+    {
+      "spell_id": 15910,
+      "name": "Heavy Kodo Stew",
+      "required_skill": 200,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        200,
+        240,
+        260,
+        280
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 12240,
+          "name": "Recipe: Heavy Kodo Stew",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Heavy Kodo Meat",
+          "item_id": 12204,
+          "count": 2
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 1
+        },
+        {
+          "name": "Refreshing Spring Water",
+          "item_id": 159,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Heavy Kodo Stew",
+        "item_id": 12215,
+        "count": 2,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_drink_19"
+    },
+    {
+      "spell_id": 1249967,
+      "name": "Spicy Smoothie",
+      "required_skill": 200,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        200,
+        215,
+        220,
+        225
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 249889,
+          "name": "Recipe: Spicy Smoothie",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Moonberry Juice",
+          "item_id": 1645,
+          "count": 1
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 3
+        },
+        {
+          "name": "Small Flame Sac",
+          "item_id": 4402,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Spicy Smoothie",
+        "item_id": 249875,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_drink_21_color04"
+    },
+    {
+      "spell_id": 1249961,
+      "name": "Sunny Tea",
+      "required_skill": 200,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        200,
+        220,
+        235,
+        250
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 249883,
+          "name": "Recipe: Sunny Tea",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Marsh Oracle",
+            "drop_chance_pct": 4.63
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Moonberry Juice",
+          "item_id": 1645,
+          "count": 1
+        },
+        {
+          "name": "Sungrass",
+          "item_id": 8838,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Sunny Tea",
+        "item_id": 249869,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_drink_15"
+    },
+    {
+      "spell_id": 1247741,
+      "name": "Spinefin Halibut",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        210,
+        215,
+        220
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Raw Spinefin Halibut",
+          "item_id": 8959,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Spinefin Halibut",
+        "item_id": 8957,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_fish_22"
+    },
+    {
+      "spell_id": 13028,
+      "name": "Goldthorn Tea",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        215,
+        235,
+        255
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Goldthorn",
+          "item_id": 3821,
+          "count": 1
+        },
+        {
+          "name": "Refreshing Spring Water",
+          "item_id": 159,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Goldthorn Tea",
+        "item_id": 10841,
+        "count": 4,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_drink_15"
+    },
+    {
+      "spell_id": 18239,
+      "name": "Cooked Glossy Mightfish",
+      "required_skill": 225,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        225,
+        265,
+        285,
+        305
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13940,
+          "name": "Recipe: Cooked Glossy Mightfish",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Glossy Mightfish",
+          "item_id": 13754,
+          "count": 1
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Cooked Glossy Mightfish",
+        "item_id": 13927,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_monsterhead_03"
+    },
+    {
+      "spell_id": 18241,
+      "name": "Filet of Redgill",
+      "required_skill": 225,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        225,
+        265,
+        285,
+        305
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13941,
+          "name": "Recipe: Filet of Redgill",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Redgill",
+          "item_id": 13758,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Filet of Redgill",
+        "item_id": 13930,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_fish_06"
+    },
+    {
+      "spell_id": 15933,
+      "name": "Monster Omelet",
+      "required_skill": 225,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        225,
+        265,
+        285,
+        305
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 16110,
+          "name": "Recipe: Monster Omelet",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Giant Egg",
+          "item_id": 12207,
+          "count": 1
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Monster Omelet",
+        "item_id": 12218,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_06"
+    },
+    {
+      "spell_id": 1319313,
+      "name": "Plated Armorfish",
+      "required_skill": 225,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        225,
+        245,
+        250,
+        255
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 286153,
+          "name": "Recipe: Plated Armorfish",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Plated Armorfish",
+          "item_id": 13890,
+          "count": 1
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Plated Armorfish",
+        "item_id": 286152,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_fish_04"
+    },
+    {
+      "spell_id": 1250153,
+      "name": "Raptor Rouladen",
+      "required_skill": 225,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        225,
+        230,
+        237,
+        245
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250184,
+          "name": "Recipe: Raptor Rouladen",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Bloodfen Lashtail",
+            "drop_chance_pct": 5.99
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raptor Flesh",
+          "item_id": 12184,
+          "count": 2
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 4
+        }
+      ],
+      "creates": {
+        "name": "Raptor Rouladen",
+        "item_id": 250076,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_food_meat_cooked_07"
+    },
+    {
+      "spell_id": 1250142,
+      "name": "Savory Stag Sliders",
+      "required_skill": 225,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        225,
+        230,
+        237,
+        245
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250173,
+          "name": "Recipe: Savory Stag Sliders",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Stag Meat",
+          "item_id": 5471,
+          "count": 2
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 3
+        }
+      ],
+      "creates": {
+        "name": "Savory Stag Sliders",
+        "item_id": 250065,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_food_122_steak"
+    },
+    {
+      "spell_id": 15915,
+      "name": "Spiced Chili Crab",
+      "required_skill": 225,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        225,
+        265,
+        285,
+        305
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 16111,
+          "name": "Recipe: Spiced Chili Crab",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Tender Crab Meat",
+          "item_id": 12206,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Spiced Chili Crab",
+        "item_id": 12216,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_48"
+    },
+    {
+      "spell_id": 18238,
+      "name": "Spotted Yellowtail",
+      "required_skill": 225,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        225,
+        265,
+        285,
+        305
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13939,
+          "name": "Recipe: Spotted Yellowtail",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Spotted Yellowtail",
+          "item_id": 4603,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Spotted Yellowtail",
+        "item_id": 6887,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_fish_01"
+    },
+    {
+      "spell_id": 22480,
+      "name": "Tender Wolf Steak",
+      "required_skill": 225,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        225,
+        265,
+        285,
+        305
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 18046,
+          "name": "Recipe: Tender Wolf Steak",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Tender Wolf Meat",
+          "item_id": 12208,
+          "count": 1
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Tender Wolf Steak",
+        "item_id": 18045,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_47"
+    },
+    {
+      "spell_id": 20626,
+      "name": "Undermine Clam Chowder",
+      "required_skill": 225,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        225,
+        265,
+        285,
+        305
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 16767,
+          "name": "Recipe: Undermine Clam Chowder",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Zesty Clam Meat",
+          "item_id": 7974,
+          "count": 2
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        },
+        {
+          "name": "Ice Cold Milk",
+          "item_id": 1179,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Undermine Clam Chowder",
+        "item_id": 16766,
+        "count": 2,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_drink_17"
+    },
+    {
+      "spell_id": 18240,
+      "name": "Grilled Squid",
+      "required_skill": 240,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        240,
+        280,
+        300,
+        320
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13942,
+          "name": "Recipe: Grilled Squid",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Winter Squid",
+          "item_id": 13755,
+          "count": 1
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Grilled Squid",
+        "item_id": 13928,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Iron Oven",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_fish_13"
+    },
+    {
+      "spell_id": 18242,
+      "name": "Hot Smoked Bass",
+      "required_skill": 240,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        240,
+        280,
+        300,
+        320
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13943,
+          "name": "Recipe: Hot Smoked Bass",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Summer Bass",
+          "item_id": 13756,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Hot Smoked Bass",
+        "item_id": 13929,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Iron Oven",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_fish_03"
+    },
+    {
+      "spell_id": 21175,
+      "name": "Spider Sausage",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        240,
+        260,
+        280
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "White Spider Meat",
+          "item_id": 12205,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Spider Sausage",
+        "item_id": 17222,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_66"
+    },
+    {
+      "spell_id": 18243,
+      "name": "Nightfin Soup",
+      "required_skill": 250,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        250,
+        290,
+        310,
+        330
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13945,
+          "name": "Recipe: Nightfin Soup",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Nightfin Snapper",
+          "item_id": 13759,
+          "count": 1
+        },
+        {
+          "name": "Refreshing Spring Water",
+          "item_id": 159,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Nightfin Soup",
+        "item_id": 13931,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_drink_17"
+    },
+    {
+      "spell_id": 18244,
+      "name": "Poached Sunscale Salmon",
+      "required_skill": 250,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        250,
+        290,
+        310,
+        330
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13946,
+          "name": "Recipe: Poached Sunscale Salmon",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Sunscale Salmon",
+          "item_id": 13760,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Poached Sunscale Salmon",
+        "item_id": 13932,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Iron Oven",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_fish_19"
+    },
+    {
+      "spell_id": 1249962,
+      "name": "Sage's Tea",
+      "required_skill": 250,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        250,
+        260,
+        275,
+        290
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 249884,
+          "name": "Recipe: Sage's Tea",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Deadwind Ogre Mage",
+            "drop_chance_pct": 4.15
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Morning Glory Dew",
+          "item_id": 8766,
+          "count": 1
+        },
+        {
+          "name": "Mountain Silversage",
+          "item_id": 13465,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Sage's Tea",
+        "item_id": 249870,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_drink_15"
+    },
+    {
+      "spell_id": 1249968,
+      "name": "Wicked Smoothie",
+      "required_skill": 250,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        250,
+        255,
+        262,
+        270
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 249890,
+          "name": "Recipe: Wicked Smoothie",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Morning Glory Dew",
+          "item_id": 8766,
+          "count": 1
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 4
+        },
+        {
+          "name": "Wicked Claw",
+          "item_id": 8146,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Wicked Smoothie",
+        "item_id": 249876,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_drink_15_color04"
+    },
+    {
+      "spell_id": 18247,
+      "name": "Baked Salmon",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        315,
+        335,
+        355
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13949,
+          "name": "Recipe: Baked Salmon",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raw Whitescale Salmon",
+          "item_id": 13889,
+          "count": 1
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Baked Salmon",
+        "item_id": 13935,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Iron Oven",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_fish_20"
+    },
+    {
+      "spell_id": 1250144,
+      "name": "Bat Hachee",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        280,
+        295,
+        310
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250175,
+          "name": "Recipe: Bat Hachee",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Monstrous Plaguebat",
+            "drop_chance_pct": 6.76
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Meaty Bat Wing",
+          "item_id": 12223,
+          "count": 3
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Bat Hachee",
+        "item_id": 250067,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Iron Oven",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_food_115_condorsoup"
+    },
+    {
+      "spell_id": 1250147,
+      "name": "Bear Bruscitti",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        280,
+        295,
+        310
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250178,
+          "name": "Recipe: Bear Bruscitti",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Rabid Shardtooth",
+            "drop_chance_pct": 5.94
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Big Bear Meat",
+          "item_id": 3730,
+          "count": 3
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 3
+        }
+      ],
+      "creates": {
+        "name": "Bear Bruscitti",
+        "item_id": 250070,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Iron Oven",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_food_legion_fighterchow"
+    },
+    {
+      "spell_id": 1250158,
+      "name": "Clam Linguine",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        280,
+        295,
+        310
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250189,
+          "name": "Recipe: Clam Linguine",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Spitelash Enchantress",
+            "drop_chance_pct": 6.3
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Zesty Clam Meat",
+          "item_id": 7974,
+          "count": 3
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 4
+        }
+      ],
+      "creates": {
+        "name": "Clam Linguine",
+        "item_id": 250081,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Iron Oven",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_bowl_01"
+    },
+    {
+      "spell_id": 1250146,
+      "name": "Flank au Poivre",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        285,
+        300,
+        315
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250177,
+          "name": "Recipe: Flank au Poivre",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Ghostfang Alpha",
+            "drop_chance_pct": 9.48
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Red Wolf Meat",
+          "item_id": 12203,
+          "count": 3
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 3
+        }
+      ],
+      "creates": {
+        "name": "Flank au Poivre",
+        "item_id": 250069,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Iron Oven",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_food_meat_cooked_06"
+    },
+    {
+      "spell_id": 18245,
+      "name": "Lobster Stew",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        315,
+        335,
+        355
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13947,
+          "name": "Recipe: Lobster Stew",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Darkclaw Lobster",
+          "item_id": 13888,
+          "count": 1
+        },
+        {
+          "name": "Refreshing Spring Water",
+          "item_id": 159,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Lobster Stew",
+        "item_id": 13933,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Iron Oven",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_drink_17"
+    },
+    {
+      "spell_id": 18246,
+      "name": "Mightfish Steak",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        315,
+        335,
+        355
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 13948,
+          "name": "Recipe: Mightfish Steak",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Large Raw Mightfish",
+          "item_id": 13893,
+          "count": 1
+        },
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Mightfish Steak",
+        "item_id": 13934,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Iron Oven",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_47"
+    },
+    {
+      "spell_id": 1250152,
+      "name": "Prehistoric Pulled Raptor",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        280,
+        295,
+        310
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250183,
+          "name": "Recipe: Prehistoric Pulled Raptor",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Raptor Flesh",
+          "item_id": 12184,
+          "count": 3
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 4
+        }
+      ],
+      "creates": {
+        "name": "Prehistoric Pulled Raptor",
+        "item_id": 250075,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Iron Oven",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_food_124_skewer"
+    },
+    {
+      "spell_id": 22761,
+      "name": "Runn Tum Tuber Surprise",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        315,
+        335,
+        355
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 18267,
+          "name": "Recipe: Runn Tum Tuber Surprise",
+          "quality": "uncommon",
+          "dropped_by": {
+            "npc": "Pusillin",
+            "drop_chance_pct": 83.24
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Runn Tum Tuber",
+          "item_id": 18255,
+          "count": 1
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Runn Tum Tuber Surprise",
+        "item_id": 18254,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Cooking Fire",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_63"
+    },
+    {
+      "spell_id": 1250145,
+      "name": "Savory Turtle Stew",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        280,
+        295,
+        310
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250176,
+          "name": "Recipe: Savory Turtle Stew",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Child of Tortolla",
+            "drop_chance_pct": 4.16
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Turtle Meat",
+          "item_id": 3712,
+          "count": 3
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 3
+        }
+      ],
+      "creates": {
+        "name": "Savory Turtle Stew",
+        "item_id": 250068,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Iron Oven",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_food_cooked_braisedturtle"
+    },
+    {
+      "spell_id": 1250143,
+      "name": "Soaring Pamplona",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        280,
+        295,
+        310
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250174,
+          "name": "Recipe: Soaring Pamplona",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Buzzard Wing",
+          "item_id": 3404,
+          "count": 3
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 3
+        }
+      ],
+      "creates": {
+        "name": "Soaring Pamplona",
+        "item_id": 250066,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Iron Oven",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_food_meat_cooked_05"
+    },
+    {
+      "spell_id": 1250148,
+      "name": "Steaming Stag Steak",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        280,
+        295,
+        310
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250179,
+          "name": "Recipe: Steaming Stag Steak",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Stag Meat",
+          "item_id": 5471,
+          "count": 3
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 4
+        }
+      ],
+      "creates": {
+        "name": "Steaming Stag Steak",
+        "item_id": 250071,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Iron Oven",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_food_meat_cooked_01"
+    },
+    {
+      "spell_id": 1294014,
+      "name": "Sweetpaw Jam",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        280,
+        282,
+        285
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 274415,
+          "name": "Recipe: Sweetpaw Jam",
+          "quality": "common",
+          "dropped_by": null,
+          "reputation": {
+            "faction": "Barkskin Burrow",
+            "standing": "Friendly"
+          }
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Hyjal Berries",
+          "item_id": 249796,
+          "count": 3
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Sweetpaw Jam",
+        "item_id": 267341,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Iron Oven",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_bowl_01"
+    },
+    {
+      "spell_id": 1250149,
+      "name": "Swiftstrike Steak",
+      "required_skill": 275,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        275,
+        280,
+        295,
+        310
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 250180,
+          "name": "Recipe: Swiftstrike Steak",
+          "quality": "common",
+          "dropped_by": {
+            "npc": "Frostsaber Pride Watcher",
+            "drop_chance_pct": 7.21
+          },
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Tiger Meat",
+          "item_id": 12202,
+          "count": 3
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 2
+        }
+      ],
+      "creates": {
+        "name": "Swiftstrike Steak",
+        "item_id": 250072,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Iron Oven",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_misc_food_49"
+    },
+    {
+      "spell_id": 25659,
+      "name": "Dirge's Kickin' Chimaerok Chops",
+      "required_skill": 300,
+      "skill_basis": "recipe item",
+      "skill_levels": [
+        300,
+        325,
+        345,
+        365
+      ],
+      "learned": "item",
+      "recipe_items": [
+        {
+          "item_id": 21025,
+          "name": "Recipe: Dirge's Kickin' Chimaerok Chops",
+          "quality": "epic",
+          "dropped_by": null,
+          "reputation": null
+        }
+      ],
+      "reagents": [
+        {
+          "name": "Hot Spices",
+          "item_id": 2692,
+          "count": 1
+        },
+        {
+          "name": "Goblin Rocket Fuel",
+          "item_id": 9061,
+          "count": 1
+        },
+        {
+          "name": "Deeprock Salt",
+          "item_id": 8150,
+          "count": 1
+        },
+        {
+          "name": "Chimaerok Tenderloin",
+          "item_id": 21024,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Dirge's Kickin' Chimaerok Chops",
+        "item_id": 21023,
+        "count": 5,
+        "quality": "common"
+      },
+      "focus": "Iron Oven",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_65"
+    },
+    {
+      "spell_id": 24801,
+      "name": "Smoked Desert Dumplings",
+      "required_skill": null,
+      "skill_basis": null,
+      "skill_levels": [
+        null,
+        325,
+        345,
+        365
+      ],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Sandworm Meat",
+          "item_id": 20424,
+          "count": 1
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Smoked Desert Dumplings",
+        "item_id": 20452,
+        "count": 1,
+        "quality": "common"
+      },
+      "focus": "Iron Oven",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_misc_food_64"
+    }
+  ],
+  "recipes_unresearched": [],
+  "camp": [
+    {
+      "placed_item_id": 279957,
+      "blueprint_item_id": 273102,
+      "kind": "blueprint",
+      "required_skill": 140,
+      "blueprint": "Blueprint: Cookie's Feast",
+      "name": "Cookie's Feast",
+      "blueprint_source": {
+        "npc": "Cookie",
+        "drop_chance_pct": 7.11
+      },
+      "effect": "Lay out Cookie's Feast that contains Stamina-boosting food.",
+      "build_reagents": [
+        {
+          "name": "Mystery Meat",
+          "item_id": 12037,
+          "count": 2
+        },
+        {
+          "name": "Heavy Kodo Meat",
+          "item_id": 12204,
+          "count": 1
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "placed_item_id": 279982,
+      "blueprint_item_id": 273115,
+      "kind": "blueprint",
+      "required_skill": 300,
+      "blueprint": "Blueprint: Iron Oven",
+      "name": "Iron Oven",
+      "blueprint_source": {
+        "npc": "Quartermaster Zigris",
+        "drop_chance_pct": 4.46
+      },
+      "effect": "Places an Iron Oven required for the most advanced cooking recipes.",
+      "build_reagents": [
+        {
+          "name": "Simple Flour",
+          "item_id": 10284,
+          "count": 10
+        },
+        {
+          "name": "Refreshing Spring Water",
+          "item_id": 159,
+          "count": 5
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "placed_item_id": 279961,
+      "blueprint_item_id": 273087,
+      "kind": "blueprint",
+      "required_skill": 90,
+      "blueprint": "Blueprint: Journeyman Campfire",
+      "name": "Journeyman Campfire",
+      "blueprint_source": {
+        "npc": "Lord Serpentis",
+        "drop_chance_pct": 6.55
+      },
+      "effect": "Builds a journeyman campfire that allows cooking and the placement of up to 5 additional camp features. Players sitting or crafting nearby for 1 min will gain benefits from other camp features. (5 Min Cooldown)",
+      "build_reagents": [
+        {
+          "name": "Star Wood",
+          "item_id": 11291,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "placed_item_id": 279974,
+      "blueprint_item_id": 273101,
+      "kind": "blueprint",
+      "required_skill": 200,
+      "blueprint": "Blueprint: Expert Campfire",
+      "name": "Expert Campfire",
+      "blueprint_source": {
+        "npc": "Slavecrusher Grox",
+        "drop_chance_pct": 4.3
+      },
+      "effect": "Builds an expert campfire that allows cooking and the placement of up to 10 additional camp features. Players sitting or crafting nearby for 1 min will gain benefits from other camp features. (5 Min Cooldown)",
+      "build_reagents": [
+        {
+          "name": "Thick Logs",
+          "item_id": 272941,
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "other_items": [],
+  "skill_up_rule": "Recipes are orange (always gives a skill point) from the skill they need, yellow (usually gives one) from the first number in the client data, green (rarely) from halfway to grey, and grey (never) from the last number. The yellow and grey thresholds come from the Forever client.",
+  "sources": [
+    {
+      "name": "WoW Forever client tables on wago.tools",
+      "url": "https://wago.tools/db2/SkillLineAbility",
+      "used_for": "recipe lists, skill-up thresholds, reagents, created items, recipe items, required tools and objects"
+    },
+    {
+      "name": "Wowhead Forever tooltip API",
+      "url": "https://nether.wowhead.com/forever/tooltip/",
+      "used_for": "item and spell icons, item details, drop sources of recipe items, camp feature blueprints"
+    }
+  ],
+  "conflicts": [],
+  "gaps": [
+    "The client does not record the skill a trainer recipe needs, so trainer recipes show \"?\" for their orange threshold. Recipes taught by an item show the item's required skill.",
+    "Trainers, their locations and training costs are not researched.",
+    "Which recipe items are sold by vendors (and for how much) is not on the tooltip API. Drop sources are listed where Wowhead gives one.",
+    "A few recipes without a recipe item are taught by quests, not trainers; the client does not say which."
+  ],
+  "fetched": "2026-12-05",
+  "recipes_build": "1.60.1.71309"
+}

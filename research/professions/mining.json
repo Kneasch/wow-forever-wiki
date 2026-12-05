@@ -3548,10 +3548,12 @@
   "recipes": [
     {
       "spell_id": 2657,
-      "required_skill": 1,
-      "skill_basis": "classic",
       "name": "Smelt Copper",
-      "icon": "inv_ingot_02",
+      "required_skill": 1,
+      "skill_basis": "learned with the profession",
+      "skill_levels": [1, 25, 47, 70],
+      "learned": "profession",
+      "recipe_items": [],
       "reagents": [
         {
           "name": "Copper Ore",
@@ -3562,16 +3564,24 @@
       "creates": {
         "name": "Copper Bar",
         "item_id": 2840,
-        "count": 1
+        "count": 1,
+        "quality": "common"
       },
+      "focus": "Forge",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_ingot_02",
       "description": "Allows the miner to smelt a chunk of copper ore into a copper bar. Smelting copper requires a forge."
     },
     {
       "spell_id": 3304,
+      "name": "Smelt Tin",
       "required_skill": 65,
       "skill_basis": "classic",
-      "name": "Smelt Tin",
-      "icon": "inv_ingot_05",
+      "skill_levels": [65, 65, 70, 75],
+      "learned": "trainer",
+      "recipe_items": [],
       "reagents": [
         {
           "name": "Tin Ore",
@@ -3582,16 +3592,24 @@
       "creates": {
         "name": "Tin Bar",
         "item_id": 3576,
-        "count": 1
+        "count": 1,
+        "quality": "common"
       },
+      "focus": "Forge",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_ingot_05",
       "description": "Allows the miner to smelt a chunk of tin ore into a tin bar. Smelting tin requires a forge."
     },
     {
       "spell_id": 2659,
+      "name": "Smelt Bronze",
       "required_skill": 65,
       "skill_basis": "classic",
-      "name": "Smelt Bronze",
-      "icon": "inv_ingot_bronze",
+      "skill_levels": [65, 65, 90, 115],
+      "learned": "trainer",
+      "recipe_items": [],
       "reagents": [
         {
           "name": "Copper Bar",
@@ -3607,16 +3625,24 @@
       "creates": {
         "name": "Bronze Bar",
         "item_id": 2841,
-        "count": 2
+        "count": 2,
+        "quality": "common"
       },
+      "focus": "Forge",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_ingot_bronze",
       "description": "Allows the miner to smelt a tin bar and a copper bar together into two bronze bars. Smelting bronze requires a forge."
     },
     {
       "spell_id": 2658,
+      "name": "Smelt Silver",
       "required_skill": 75,
       "skill_basis": "classic",
-      "name": "Smelt Silver",
-      "icon": "inv_ingot_01",
+      "skill_levels": [75, 100, 112, 125],
+      "learned": "trainer",
+      "recipe_items": [],
       "reagents": [
         {
           "name": "Silver Ore",
@@ -3627,16 +3653,24 @@
       "creates": {
         "name": "Silver Bar",
         "item_id": 2842,
-        "count": 1
+        "count": 1,
+        "quality": "uncommon"
       },
+      "focus": "Forge",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_ingot_01",
       "description": "Allows the miner to smelt a chunk of silver ore into a silver bar. Smelting silver requires a forge."
     },
     {
       "spell_id": 3307,
+      "name": "Smelt Iron",
       "required_skill": 125,
       "skill_basis": "classic",
-      "name": "Smelt Iron",
-      "icon": "inv_ingot_iron",
+      "skill_levels": [125, 130, 135, 140],
+      "learned": "trainer",
+      "recipe_items": [],
       "reagents": [
         {
           "name": "Iron Ore",
@@ -3647,36 +3681,24 @@
       "creates": {
         "name": "Iron Bar",
         "item_id": 3575,
-        "count": 1
+        "count": 1,
+        "quality": "common"
       },
+      "focus": "Forge",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_ingot_iron",
       "description": "Allows the miner to smelt a chunk of iron ore into an iron bar. Smelting iron requires a forge."
     },
     {
-      "spell_id": 3308,
-      "required_skill": 155,
-      "skill_basis": "classic",
-      "name": "Smelt Gold",
-      "icon": "inv_ingot_03",
-      "reagents": [
-        {
-          "name": "Gold Ore",
-          "item_id": 2776,
-          "count": 1
-        }
-      ],
-      "creates": {
-        "name": "Gold Bar",
-        "item_id": 3577,
-        "count": 1
-      },
-      "description": "Allows the miner to smelt a chunk of gold ore into a gold bar. Smelting gold requires a forge."
-    },
-    {
       "spell_id": 3569,
+      "name": "Smelt Steel",
       "required_skill": 165,
       "skill_basis": "classic",
-      "name": "Smelt Steel",
-      "icon": "inv_ingot_steel",
+      "skill_levels": [165, 165, 165, 165],
+      "learned": "trainer",
+      "recipe_items": [],
       "reagents": [
         {
           "name": "Iron Bar",
@@ -3692,16 +3714,52 @@
       "creates": {
         "name": "Steel Bar",
         "item_id": 3859,
-        "count": 1
+        "count": 1,
+        "quality": "common"
       },
+      "focus": "Forge",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_ingot_steel",
       "description": "Allows the miner to smelt a chunk of iron ore and a lump of coal together into a steel bar. Smelting steel requires a forge."
     },
     {
+      "spell_id": 3308,
+      "name": "Smelt Gold",
+      "required_skill": 155,
+      "skill_basis": "classic",
+      "skill_levels": [155, 170, 177, 185],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Gold Ore",
+          "item_id": 2776,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Gold Bar",
+        "item_id": 3577,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": "Forge",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_ingot_03",
+      "description": "Allows the miner to smelt a chunk of gold ore into a gold bar. Smelting gold requires a forge."
+    },
+    {
       "spell_id": 10097,
+      "name": "Smelt Mithril",
       "required_skill": 175,
       "skill_basis": "classic",
-      "name": "Smelt Mithril",
-      "icon": "inv_ingot_06",
+      "skill_levels": [175, 175, 175, 175],
+      "learned": "trainer",
+      "recipe_items": [],
       "reagents": [
         {
           "name": "Mithril Ore",
@@ -3712,36 +3770,24 @@
       "creates": {
         "name": "Mithril Bar",
         "item_id": 3860,
-        "count": 1
+        "count": 1,
+        "quality": "common"
       },
+      "focus": "Forge",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_ingot_06",
       "description": "Allows the miner to smelt a chunk of mithril ore into a mithril bar. Smelting mithril requires a forge."
     },
     {
-      "spell_id": 10098,
-      "required_skill": 230,
-      "skill_basis": "classic",
-      "name": "Smelt Truesilver",
-      "icon": "inv_ingot_08",
-      "reagents": [
-        {
-          "name": "Truesilver Ore",
-          "item_id": 7911,
-          "count": 1
-        }
-      ],
-      "creates": {
-        "name": "Truesilver Bar",
-        "item_id": 6037,
-        "count": 1
-      },
-      "description": "Allows the miner to smelt a chunk of truesilver ore into a truesilver bar. Smelting truesilver requires a forge."
-    },
-    {
       "spell_id": 14891,
+      "name": "Smelt Dark Iron",
       "required_skill": 230,
       "skill_basis": "classic",
-      "name": "Smelt Dark Iron",
-      "icon": "inv_ingot_mithril",
+      "skill_levels": [230, 230, 230, 230],
+      "learned": "trainer",
+      "recipe_items": [],
       "reagents": [
         {
           "name": "Dark Iron Ore",
@@ -3752,16 +3798,52 @@
       "creates": {
         "name": "Dark Iron Bar",
         "item_id": 11371,
-        "count": 1
+        "count": 1,
+        "quality": "common"
       },
+      "focus": "Black Forge",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_ingot_mithril",
       "description": "Allows the miner to smelt chunks of dark iron ore into a dark iron bar. Smelting Dark Iron can only be done at the Black Forge in Blackrock Depths."
     },
     {
+      "spell_id": 10098,
+      "name": "Smelt Truesilver",
+      "required_skill": 230,
+      "skill_basis": "classic",
+      "skill_levels": [230, 230, 230, 230],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Truesilver Ore",
+          "item_id": 7911,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Truesilver Bar",
+        "item_id": 6037,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": "Forge",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_ingot_08",
+      "description": "Allows the miner to smelt a chunk of truesilver ore into a truesilver bar. Smelting truesilver requires a forge."
+    },
+    {
       "spell_id": 16153,
+      "name": "Smelt Thorium",
       "required_skill": 250,
       "skill_basis": "classic",
-      "name": "Smelt Thorium",
-      "icon": "inv_ingot_07",
+      "skill_levels": [250, 250, 250, 250],
+      "learned": "trainer",
+      "recipe_items": [],
       "reagents": [
         {
           "name": "Thorium Ore",
@@ -3772,16 +3854,83 @@
       "creates": {
         "name": "Thorium Bar",
         "item_id": 12359,
-        "count": 1
+        "count": 1,
+        "quality": "common"
       },
+      "focus": "Forge",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_ingot_07",
       "description": "Allows the miner to smelt a chunk of thorium ore into a thorium bar. Smelting thorium requires a forge."
     },
     {
+      "spell_id": 1249637,
+      "name": "Smelt Azerothium",
+      "required_skill": 275,
+      "skill_basis": "guides",
+      "skill_levels": [275, 275, 275, 275],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Pitchblende",
+          "item_id": 249426,
+          "count": 2
+        },
+        {
+          "name": "Coal",
+          "item_id": 3857,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Azerothium Bar",
+        "item_id": 249726,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": "Forge",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "inv_ingot_livingsteel"
+    },
+    {
+      "spell_id": 1306126,
+      "name": "Smelt Heavy Thorium",
+      "required_skill": 300,
+      "skill_basis": "guides",
+      "skill_levels": [300, 300, 307, 315],
+      "learned": "trainer",
+      "recipe_items": [],
+      "reagents": [
+        {
+          "name": "Heavy Thorium Ore",
+          "item_id": 248815,
+          "count": 1
+        }
+      ],
+      "creates": {
+        "name": "Heavy Thorium Bar",
+        "item_id": 251291,
+        "count": 1,
+        "quality": "uncommon"
+      },
+      "focus": "Molten Foundry",
+      "tools": [],
+      "new_in_forever": true,
+      "basis": "client",
+      "icon": "item_elementiumbar"
+    },
+    {
       "spell_id": 22967,
+      "name": "Smelt Elementium",
       "required_skill": 300,
       "skill_basis": "classic",
-      "name": "Smelt Elementium",
-      "icon": "inv_ingot_thorium",
+      "skill_levels": [300, 310, 315, 320],
+      "learned": "trainer",
+      "recipe_items": [],
       "reagents": [
         {
           "name": "Elementium Ore",
@@ -3807,33 +3956,21 @@
       "creates": {
         "name": "Elementium Bar",
         "item_id": 17771,
-        "count": 1
+        "count": 1,
+        "quality": "legendary"
       },
-      "description": null
+      "focus": "Forge",
+      "tools": [],
+      "new_in_forever": false,
+      "basis": "client",
+      "icon": "inv_ingot_thorium"
     }
   ],
-  "recipes_unresearched": [
-    {
-      "name": "Smelt Azerothium",
-      "required_skill": 275,
-      "reagent_item_ids": [249426, 3857],
-      "creates_item_id": 249726,
-      "note": "Fan guides say it uses Pitchblende and Coal at a forge. The items exist on Wowhead; the spell was not found on the tooltip API yet, so reagent counts are unknown."
-    },
-    {
-      "name": "Smelt Heavy Thorium",
-      "required_skill": 300,
-      "reagent_item_ids": [
-        248815
-      ],
-      "creates_item_id": 251291,
-      "note": "Fan guides say it needs Heavy Thorium Ore and a Molten Foundry. The items exist on Wowhead; the spell was not found on the tooltip API yet."
-    }
-  ],
+  "recipes_unresearched": [],
   "recipe_section": {
     "id": "Smelting",
     "label": "Smelting",
-    "intro": "Smelting needs a forge unless noted. Skill levels are the Classic values; reagents and results are from the Forever tooltips."
+    "intro": "Smelting needs a forge unless noted. Reagents, results and the yellow, green and grey skill levels come from the Forever client. The skill each recipe needs is the Classic value (or, for Smelt Azerothium and Smelt Heavy Thorium, the fan guides' value, which is where the client turns them yellow); the client does not record it for trainer recipes."
   },
   "materials_note": "Gems come from mining nodes as a bonus. Which nodes drop which gems has not been researched yet.",
   "camp": [
@@ -3951,17 +4088,17 @@
     }
   ],
   "conflicts": [
-    "Smelt Azerothium (Mining 275) and Smelt Heavy Thorium (Mining 300) come from fan guides. Their items (Pitchblende 249426, Azerothium Bar 249726, Heavy Thorium Ore 248815, Heavy Thorium Bar 251291) are on Wowhead, but the smelting spells were not found, so the skill levels are unconfirmed.",
     "One guide says Blizzard reduced the number of Poor Copper Vein nodes in starter areas on 1 October (beta). No Poor Copper Vein object was found in the tooltip scan, which did turn up two new starter-zone nodes, Chunk of Amber and Large Chunk of Amber."
   ],
   "gaps": [
     "The tooltip API maps only the zone with the most spawns of each node object. Other zones a node appears in are not listed. The full zone lists are on the Wowhead object pages, which could not be read from this environment.",
     "Chunk of Amber and Large Chunk of Amber (new in Forever, Mining 1) have no known contents yet.",
     "Node contents: ore and stone are the Classic contents and gem drops are not listed (see nodes_contents_basis).",
-    "Recipe skill levels are the Classic values (skill_basis: classic).",
+    "Recipe skill levels are the Classic values (skill_basis: classic). The Forever client confirms where each turns yellow, green and grey, but not the skill it needs.",
     "Trainers and their locations are not researched. Guides name Zephras Isle trainers, but spell them differently.",
     "Rank training costs are not researched.",
     "Where Heavy Thorium Ore and the scarce materials (Pyrite, Bauxite, Pitchblende) are gathered is not known. Fan guides say scarce materials come from normal nodes as a bonus."
   ],
-  "fetched": "2026-11-27"
+  "fetched": "2026-11-27",
+  "recipes_build": "1.60.1.71309"
 }

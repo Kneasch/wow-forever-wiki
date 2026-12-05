@@ -800,5 +800,6 @@
     "Max skill and rank requirements are the Classic values: the Fishing spell tooltips do not state them.",
     "Fishing trainers, training costs and the Expert and Artisan rank sources are not covered."
   ],
-  "fetched": "2026-11-27"
+  "fetched": "2026-11-27",
+  "recipes_build": "1.60.1.71309"
 }
