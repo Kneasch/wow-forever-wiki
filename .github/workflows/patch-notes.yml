@@ -1,0 +1,55 @@
+# Keep the Patch notes pages up to date: every three hours, read Blizzard's WoW Forever posts on the official forums
+# (scripts/fetch-patch-notes.js), and when anything is new, commit research/patch-notes/ to main and redeploy the site.
+# A push made with the workflow's own token does not start other workflows, so the deploy is started explicitly.
+# If main is protected, allow GitHub Actions to push to it (or the push step fails and nothing is deployed).
+name: Update patch notes
+
+on:
+  schedule:
+    - cron: '23 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: patch-notes
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - run: node scripts/fetch-patch-notes.js
+
+      - id: diff
+        run: |
+          if [ -n "$(git status --porcelain -- research/patch-notes)" ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "No new patch notes"; fi
+
+      # The new pages must render with every link resolving before they go live
+      - if: steps.diff.outputs.changed == 'true'
+        run: npm run check
+
+      - if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add research/patch-notes
+          git commit -m "Update patch notes from the official forums"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run pages.yml --ref main

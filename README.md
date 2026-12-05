@@ -4,7 +4,7 @@ A static wiki generated from JSON research data with Vue. Every page is rendered
 only two small scripts: the theme toggle and search (`site/assets/search.js`). The generated pages are not committed: GitHub Actions builds them.
 
 ```
-research/               the wiki's data: dungeon research, professions, zone maps (JSON)
+research/               the wiki's data: dungeon research, professions, zone maps, patch notes (JSON)
 src/data/               page sources: research JSON -> page models (plain data, no HTML)
 src/pages/              Vue templates for whole pages (Doc.vue renders most of them)
 src/components/         Vue components: infobox, tables, zone map, tooltip, ...
@@ -101,6 +101,14 @@ Quest pages (the Quests hub, a quest list per zone and a page per quest) are gen
 `src/data/quests.js`, laid out like the OSRS Wiki's quest pages. `scripts/fetch-quests.js` fetches a zone's quests from
 Wowhead. Zones are being done region by region, starting with Desolace. See [research/quests/README.md](research/quests/README.md)
 and [docs/quests-plan.md](docs/quests-plan.md).
+
+## Patch notes
+
+The Patch notes hub, a page per hotfix day, Beta build and announcement, and the **Patch changes** section of class and
+dungeon pages come from Blizzard's posts on the official forums, saved in `research/patch-notes/` by
+`scripts/fetch-patch-notes.js`. The `Update patch notes` workflow (`.github/workflows/patch-notes.yml`) runs it every
+three hours and, when there is something new, commits it to `main` and redeploys, so the pages keep themselves up to date.
+See [research/patch-notes/README.md](research/patch-notes/README.md).
 
 ## Search
 

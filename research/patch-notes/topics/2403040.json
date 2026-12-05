@@ -1,0 +1,5433 @@
+{
+  "topic_id": 2403040,
+  "title": "WoW: Forever Hotfixes - December 4, 2026",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-4-2026/2403040",
+  "kind": "hotfixes",
+  "beta": false,
+  "author": "Kaivax",
+  "created_at": "2026-11-06T02:34:10.142Z",
+  "entries": [
+    {
+      "date": "2026-12-04",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Hunter",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Developers’ notes: We’re reducing the damage done by all Hunter specs. This will also reduce their burst potential in PvP.",
+                          "i": true
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. The tooltip for these will be updated in a future hotfix."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Damage on all ranks of Arcane Shot reduced by approximately 30%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Hunter’s Mark now grants 90 Ranged Attack Power at max rank (was 143), with lower ranks reduced proportionately."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Trueshot Aura now grants 90 Ranged Attack Power at max rank (was 100), with lower ranks reduced proportionately."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Lone Wolf now increases damage done while the Hunter has no pet by 15% (was 20%)."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Volley now has a 30 second cooldown."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Summon Hawk damage reduced by approximately 25%."
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            {
+                              "text": "Developers’ notes: This change accounts for an unintended increase to pet damage that was part of a previous fix.",
+                              "i": true
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dungeons",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Blackmaw Hold",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Elder Bloodmane’s Purge spell can no longer remove player buffs."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Reginald Windsor is now immune to Sap and other similar effects during the quest “The Great Masquerade.”"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed an issue where Dire Maul Tribute buffs were persisting through death."
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Paladin",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Retribution",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed an issue where Eye for an Eye was dealing damage to the Paladin’s current target, instead of the target that struck them."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fixed an issue where Eye for an Eye was dealing damage when the Paladin was critically healed by a Heal over Time effect."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fixed an issue where the Sanctified Judgements talent was restoring more Mana than intended when talented into Benediction."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Rogue",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Assassination",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed an issue where Relentless Strikes was being treated as if it were always 5/5."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Subtlety",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed an issue where Shank’s cooldowns was not properly reset by Preparation."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Warlock",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Demonology",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed an issue where Demonic Aegis was causing Demon Skin and Demon Armor to fall off when entering and exiting instances."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dungeons",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Stratholme",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Baron Rivendare now opens the outer portcullis upon his death or reset."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Enemies and NPCs",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Stormwind - A Stormwind Crier now informs players that great heroes of the Alliance have slain Rend Blackhand, cruel warchief of Blackrock’s Dark Horde, as Major Mattingly prepares to deliver news about a certain black dragon’s demise."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed an issue where the Discombobulator Ray was not dismounting targets."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Stranglethorn Fishing Extravaganza",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Tastyfish schools now continue to spawn for the remainder of the event duration after all winners have been declared."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "“A Crumpled-Up Note” will no longer incorrectly drop for Horde players in Blackrock Depths."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Stamina now provides 15 health per point (was 10 health per point) of Stamina above 20 points of Stamina."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Health granted by bandages, food, and healing potions (including rejuvenation and discolored potions) increased by 25%."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Mana gained from drinks increased by 25%."
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Developers’ notes: With the changes above, we’re increasing the health of a typical leveling character by about 25%, varying by class and gearing. We expect typical players at level 60 with dungeon or Honor gear to gain about 35% health with this adjustment. Please see the first notes in the ",
+                      "i": true
+                    },
+                    {
+                      "text": "Dungeons",
+                      "b": true,
+                      "i": true
+                    },
+                    {
+                      "text": ", ",
+                      "i": true
+                    },
+                    {
+                      "text": "Enemies and NPCs",
+                      "b": true,
+                      "i": true
+                    },
+                    {
+                      "text": ", and ",
+                      "i": true
+                    },
+                    {
+                      "text": "Player versus Player",
+                      "b": true,
+                      "i": true
+                    },
+                    {
+                      "text": " sections below.",
+                      "i": true
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Druid",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Demoralizing Roar now correctly taps targets to the Druid when cast."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Feral",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed an issue where Feral Charge (Cat) was causing Prowl to break when the result was No Path Available or No Line of Sight."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Mage",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Arcane",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed an issue where Frostfire Bolt was gaining two times the normal benefit from Arcane Blast stacks."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fixed an issue where Blizzard was still rolling for Clearcasting activations at lower ranks and rolling twice on max rank."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Fire",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed an issue where casting Pyroblast back-to-back caused the second Pyroblast to still benefit from your active Heating Up stacks minus 1."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Frost",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fingers of Frost no longer rolls 1 time for every target struck by an Area of Effect. It now rolls 1 time per wave of Blizzard."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            {
+                              "text": "Developers’ notes: There is still a high likelihood that during the entire channeled duration of Blizzard that Fingers of Frost activates, but this will prevent the spamming of the proc while channeling Blizzard.",
+                              "i": true
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Priest",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Corrected an interaction where Soulstone would not trigger for a Priest with Spirit of Redemption. Soulstone resurrection should now be available after Spirit of Redemption ends."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Shadow Focus now increases the chance that your Mana Burn spell lands."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Rogue",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where the Hack and Slash talent was failing to reapply correctly after resurrecting in a battleground."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Sap no longer has a chance to increase your weapon skill."
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            {
+                              "text": "Developers’ notes: This is changed because Sap doesn’t break stealth like it does in Classic Era.",
+                              "i": true
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Shaman",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where Windfury Totem was not granting its increase to attack power on the attack."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Warlock",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where succubus and incubus were not getting the correct spell critical strike chance."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Affliction",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed a bug where Wrack was being pushed to player’s action bars whenever they learned it or changed specializations."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Demonology",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed an issue where players would lose their Demonic Sacrifice buff whenever they logged in and had a pet active from the Demonic Pact talent."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Destruction",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed an issue where Bane of Havoc would fail to continue functioning under certain conditions such as changing your Bane of Havoc target while the original target was not dead, or the original target despawned with Bane of Havoc active."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dungeons",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Damage done by enemies in high-level (50+) dungeons increased by 10%."
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Developers’ notes: This goes along with the increase to player health noted above. Enemies in lower-level dungeons have not been adjusted.",
+                      "i": true
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Blackmaw Hold",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Blackmaw and Legashi creatures in the exterior portion of Blackmaw Hold should now properly leash at a reasonable distance."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "City of Dalaran",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "The lever to open the Sewer Grate entering the city should no longer become inactive and unable to use for long periods of time."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Dire Maul",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Immol’thar should no longer fail to respawn when reset."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Tsu’zee should no longer fail to respawn when reset."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Excavation Site: Wetlands",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Muculet Rot effect reduced."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Scholomance",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Rattlegore should no longer fail to respawn when reset."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Stratholme",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Timmy the Cruel should no longer fail to respawn when reset."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Ramstein the Gorger should no longer fail to respawn when reset."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "The gates and doors inside Stratholme should now properly Close and Open when Baron Rivendare enters and leave combat."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Loot from Jarien and Sothos is now granted to the party (was lootable by the player who opened the chest)."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Enemies and NPCs",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Damage done by all outdoor world enemies increased by 20%."
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Developers’ notes: This goes along with the increase to player health noted above.",
+                      "i": true
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    "The Blackthorne’s Ward buff that Blackthorne Cultists on the Summit of Eternity cast can no longer be purged by ordinary dispel effects and now correctly reduces damage taken."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Executor Asharell should no longer despawn immediately after being slain."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Furze can no longer be engaged in combat."
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Developers’ notes: This NPC has a quest for those who are Friendly with Timbermaw Hold.",
+                          "i": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "The Magician’s Cord purchased with Undermine Reals is now available to priests and warlocks."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Don Rodrigo’s Band is no longer class restricted."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Don Julio’s Band and Don Rodrigo’s Band share a unique equip category, allowing players to only equip one of the two at a time."
+                  ]
+                },
+                {
+                  "runs": [
+                    "The Plated Armorfish no longer has its Armor multiplied by Bear Form and Dire Bear Form."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed an issue where some Bleed effects on items like the Barman Shanker were incorrectly flagged to interact partially with the target’s armor."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Player versus Player",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Stamina now provides 15 health per point (was 10 health per point) of Stamina above 20 points of Stamina."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Health granted by bandages, food, and healing potions (including rejuvenation and discolored potions) increased by 25%."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Mana gained from drinks increased by 25%."
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Developers’ notes: The above are a part of a larger strategy to address PvP balance concerns, specifically the quick lethality of burst damage in many PvP situations. We will continue to closely monitor PvP, as we expect to make further changes to PvP balance.",
+                      "i": true
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Mage",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Frigid Power is now categorized as Magic and can be dispelled."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Professions",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Cooking",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Pincer Bites and Skywall Souffle now require Mild Spices to craft rather than Simple Flour."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Skywall Souffle now only requires one Small Egg to craft."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Engineering",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "The patterns for SAF-T Tabs and SAF-T Copper Bomb have been corrected to require Linen Cloth (was incorrectly a Linen Cloak)."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Races",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Undead",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Touch of the Grave can no longer activate on targets affected by breakable crowd control or roots, such as Frost Nova."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Tanaris - Fixed an issue where the Model 4711-FTZ Power Source would not clean up from bags after completing the quest “Tanaris Field Sampling.”"
+                  ]
+                },
+                {
+                  "runs": [
+                    "Dustwallow Marsh - Fixed an issue where players could fail to spy on Jaina during the quest “The Return of the King?”"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Druid",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Hurricane now correctly lands its final hit."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Balance",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Improved Wrath is now renamed Starlight Wrath."
+                          ],
+                          "items": [
+                            {
+                              "runs": [
+                                "Starlight Wrath also reduces the cast time of Starfire by 0.1/0.2/0.3/0.4/0.5 seconds."
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Improved Moonfire is now renamed Moon and Stars."
+                          ],
+                          "items": [
+                            {
+                              "runs": [
+                                "Moon and Stars also grants Starfire a 50/100% chance not lose casting time when the Druid takes damage."
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Improved Starfire reduced from to 2 points (was 5 points), and now grants 8/15% chance with 1/2 talent points. Druids with 3 or more points spent in this talent will have all their talent points reset and unspent."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Eclipse now also increases the critical strike chance of Wrath by 7/13/20% at all times."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Moonfury talent removed and replaced with Dreamstate."
+                          ],
+                          "items": [
+                            {
+                              "runs": [
+                                "Dreamstate grants the Druid 20/40/60/80/100% of the benefit of Innervate when casting Innervate on a target other than self."
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Moonkin Form now also increases Arcane and Nature damage done by 10% while in that form."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fixed a bug where Genesis was not increasing the damage of Hurricane or the healing of Tranquility."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Hunter",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where pets had 0% critical strike chance on melee basic attacks."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Beast Mastery",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Summoned Hawks now attack the target they’re summoned on even if the player’s pet is set to Passive."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Summoned Hawks are now dismissed when the Dismiss Pet spell is completed."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Summoned Hawks can also be dismissed by right-clicking their icon below the Hunter’s portrait."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Summoned Hawks will attack your current target if they are not actively attacking a target."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fixed an issue where Summoned Hawks had ~5% less critical strike chance than intended."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Paladin",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where Judgements on enemies failed to refresh from attacks if they dropped below a 20 second duration."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed an issue where Exorcism was not able to critically strike."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Holy",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Oath of Light duration increased to 60 minutes."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Rogue",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "All Rogue Poisons and Blinding Powder are temporarily bind-on-pickup, while we work to fix a bug."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed a bug where Poised was not being removed when the Rogue casts Sap or Distract while in Stealth."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Shaman",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where Chain Lightning would not consume Clearcasting if the Shaman had both Clearcasting and 5 stacks of Maelstrom Weapon active at the same time."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Warlock",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where pets had 0% critical strike chance on melee basic attacks."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed an issue where Succubus and Incubus had 5% higher critical strike chance than intended."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Warrior",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Arms",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "The Weaponmaster talent no longer fails to reapply when the Warrior dies in Battlegrounds."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dungeons",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Blackfathom Deeps",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "The Altar of the Deeps should now resume its interactability after 3 seconds and properly grant the Blessing of Blackfathom."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "The Temple of Atal’Hakkar",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "The Avatar of Hakkar should no longer fail to spawn."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Enemies and NPCs",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Desolace - The centaurs in Magram Village now respawn more quickly."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Duskwood - Fixed an issue where the Lost Knight would sometimes spawn inside a tree."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Riverglades - Clubtoe in Sunnyglade no longer flags players for PvP."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Unerring Purpose can now be sold to vendors for more than 2 copper."
+                  ]
+                },
+                {
+                  "runs": [
+                    "The Totem of the Storm has been renamed Totem of the Maelstrom."
+                  ]
+                },
+                {
+                  "runs": [
+                    "The Blackblade of Shahram will now correctly perform its haste buff, but only to the wielder of the Blackblade."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed a bug causing Libram of Law to not affect Judgement of Command."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed an issue where Chained Essence of Eranikus’ was going through immunities."
+                  ]
+                },
+                {
+                  "runs": [
+                    "The Blackhand’s Breadth’s trinket can no longer be resisted."
+                  ]
+                },
+                {
+                  "runs": [
+                    "The Night Watchman’s Torch can once again be used while mounted, casting spells, etc. This was an unintended side-effect of a separate bug fix. Ride on!"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Legacy System",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed a bug that caused PvP Legacy achievements to not grant credit once you have reached Exalted."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Players who complete ",
+                    {
+                      "text": "Lord Valthalak Laid to Rest",
+                      "i": true
+                    },
+                    " should now correctly receive Legacy credit."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Reinforce now correctly reduces the amount of durability lost by 8/16/24/32/40%."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed a bug where ",
+                    {
+                      "text": "The Quick and the Dead",
+                      "i": true
+                    },
+                    " was not causing Shadowform, Moonkin Form, Travel Form, and Trueshot Aura to be free, as intended."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Player versus Player",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Alterac Valley",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Storm Crystals and other Alterac Valley lootable quest items are no longer mailed to players if left unlooted."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Developers’ notes: We’ve seen that players in Alterac Valley were frequently completing the battleground without capturing the objectives, so we’ve made some adjustments to incentivize a focus on the objectives rather than rushing to kill the enemy faction’s General. The intent with these adjustments is for Honor gains to be relatively the same and reputation to be increased per match, so that it feels more meaningful even with longer match lengths. Additionally, the difficulty of enemy creatures inside Alterac Valley has been lower than intended, so we’ve increased that, and we’ve made some adjustments to how the Warmasters/Marshals and Faction Generals behave to improve their sturdiness.",
+                          "i": true
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Reputation and Honor from killing the enemy faction General has been significantly reduced. The reputation from objectives (Towers, Graveyards, and Mines) has been increased to compensate. Honor from these objectives has been slightly increased as a redistribution."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Reputation from killing enemy NPCs has been increased."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Reputation gained by defeating Lieutenants has been significantly increased."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Shortened the threshold for a “long match” bonus reputation to 20 minutes (was 60 minutes in Era and prior to today’s adjustments). This results in significant reputation earnings when you hold graveyards and mines at the end of long matches."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Damage and Health has been increased for all enemy creatures in Alterac Valley."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Warmasters/Marshals will now leash if they leave their respective rooms, and they now aggro from further away."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Generals and Warmasters/Marshals all are stronger if the objectives are present. This buff lasts for 20 minutes and starts with 4 stacks. Each objective taken removes a stack."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Generals now deal more damage."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed a bug where some Generals were not as powerfully defensive as intended."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Generals now have increased stealth detection."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Professions",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Enchanting",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "The Revelation weapon enchant no longer rolls its proc chance for every target struck by an area of effect spell. It now rolls once per wave."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "The Revelation enchant no longer affects the entire duration of channeled spells."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Races and Reputations",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Gnomes, Humans, Night Elves, and Dwarves can no longer go to war with the Kirin Tor."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Dwarves can no longer go to war with the Wildhammer Clan. Been there, done that."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Riding",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Paladins and Warlocks should now be granted their Journeyman Riding Skill when completing one of the following quests."
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "“Justice and Retribution” (Forsaken Paladins)"
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "“Judgment and Redemption” (Dwarf and Human Paladins)"
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "“Dreadsteed of Xoroth” (All Warlocks)"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    "Any player who has already completed these quests can speak with the following NPCs to get a special gossip option to allow them to learn Journeyman Riding for free."
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Danitha Morr in Bandarion Keep (Forsaken Paladins)"
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Lord Grayson Shadowbreaker in the Stormwind Cathedral (Alliance Paladins)"
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Zevrost at the Cleft of Shadow in Orgrimmar (Horde Warlocks)"
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Ursula Deline at the Slaughtered Lamb in Stormwind (Alliance Warlocks)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Mount Hyjal - Explosive Runeshard should no longer dramatically increase the damage of Mortal Strike used by Felguard Sentinel on “Blind Vengeance”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Hunter - The Horde version of “Saving the Best for Last” can now be properly completed."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed a bug that prevented Encrypted Twilight Texts from dropping in Silithus for the quests “Secret Communication”, “True Believers”, and “Still Believing”."
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Developers’ notes: The repeatable “Encrypted Twilight Texts” for Cenarion Circle reputation is intentionally unavailable, but you can do “Still Believing” for a chance at recipes from the mail reward that is delivered later.",
+                          "i": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    "Searing Gorge – Players on “STOLEN: Smithing Tuyere and Lookout’s Spyglass” will find that the Dark Iron have recruited additional Steamsmiths to support their efforts."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Western Plaguelands - The Scarlet Illusion granted during the quest “Scarlet Subterfuge” now lasts an hour (was 30 minutes)."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Druid",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "The 4-piece Feralheart set for Druids now correctly grants 4 Energy regeneration every 1 second for 5 seconds."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Priest",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Mind Vision should no longer proc effects."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Shadow",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed an issue where Dark Inspiration was not granting the correct amount of %Spirit increase if Mind Flay was used to activate it."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fixed an issue where Chastise was not usable in Shadowform."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Warlock",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Destruction",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed an issue where Intensity was not working on Incinerate."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Warrior",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where players could have and use Mortal Strike from their spellbook, even without the Mortal Strike talent. This does not remove it from their spellbook but prevents it from being used without the talent point spent."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dungeons",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Uldaman",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "The Obsidian Sentinel drops loot as intended."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "The Filcher’s Cowl no longer has a level requirement."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Professions",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Cooking",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Boiled Clams, Clam Chowder, Goblin Deviled Clams, Giant Clam Scorcho, Undermine Clam Chowder, and Clam Linguine each now offer the correct Well Fed bonuses and have been recategorized in the recipe list under “Stamina Food”."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Murloc Fin Soup has had its recovery and Well-Fed amounts increased to the next tier of food, bringing it closer to other food of that level."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Engineering",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed a bug that caused Goblin Engineer’s Renewal Gift and Gnome Engineer’s Renewal Gift to appear as broken, unusable question marks in the inventory."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed a bug that prevented “The Mortar: Reloaded” recipe from being learned upon learning the “Goblin Mortar” recipe."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Leatherworking",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed a bug that prevented Pattern: Centaur Hoofwarmers from being learnable."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Riverglades - Dunston Willis once again runs near the end of the escort “Dunston Checks Out.”"
+                  ]
+                },
+                {
+                  "runs": [
+                    "Wetlands - After further study, the quest “For Further Study” now has rewards."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Wetlands - The quest “Uncovering the Past” now rewards Ironforge reputation."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Wetlands - The quest “Gleaning Our Future” now rewards Ironforge reputation."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Races",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed an issue where Wisp Form could be applied to players while they were alive."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Spells",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed an issue where a few spells and abilities were causing more weapon procs than intended."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed an issue where World Buffs would fall off when changing areas. They will still fall off when entering raid instances."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed an issue where Fengus’ Ferocity was granting twice as much Spell Power as intended."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed an issue where Darkmoon Faire buffs were granting twice as much power as intended."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Rogue",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Combat",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Blade Flurry will now correctly cause Shank’s damage to hit an additional target."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Warlock",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Demonology",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed a bug where the effects of the Demonic Aegis talent could be snapshotted into your Demon Armor or Demon Skin and then untalented to retain the effects. Demonic Aegis and Demon Skin are removed when your talents are unlearned."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dungeons",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Players can now reset and enter each dungeon a maximum of 5 times per hour (was 10)."
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Blackrock Spire",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "A rebel stone pillar should no longer trap unsuspecting adventurers."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Enemies and NPCs",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Orgrimmar - Mayhoa Skyhoof no longer has glowing eyes."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Stormshroud Armor 3-piece bonus changed to a 3% chance (was 4%) on melee attack of restoring 18 energy (was 30)."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Professions",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Toron Rockhoof has repaired his forge and anvil in Summit of Eternity and they should now be usable for blacksmithing and smelting."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "The Hinterlands - Witch Doctor Ti’ik now drops multiple copies of his head when killed by a group that have the quest “Witch Doctor Ti’ik.” It be da voodoo, mon."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Feralas - Fixed an issue where Perfect Yeti Hide could drop again while you’re already on the quest it starts, “Perfect Yeti Hide.”"
+                  ]
+                },
+                {
+                  "runs": [
+                    "Tanaris - Gor’marok now respawns more quickly for the quest “The Dunemaul Compound.”"
+                  ]
+                },
+                {
+                  "runs": [
+                    "Riverglades - Dunston Willis no longer runs partway through the quest “Dunston Checks Out.”"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "User Interface",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Resolved an issue that caused some players to see fewer groups than intended when looking for a group."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Camping",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Seed Hybridizer has been re-enabled."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Seed Hybridization now has adjusted values, as well as a chance of failure when combining seeds."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Scarce Herb Seeds are no longer able to be used in the Seed Hybridizer."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Paladin",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Retribution",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Two-Handed Weapon Specialization now correctly increases all Holy Damage you deal while a two-handed weapon is equipped."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dungeons",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "City of Dalaran",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Shade of the Archmage should no longer despawn immediately upon entering combat."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "The Shaper’s Terrace",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Vitrix’s Poison Shock now deals less damage."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Enemies and NPCs",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Shimmering Flats - Fixed a Silithid Hive Drone that would stuck under the world near the Rustmaul Dig Site."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Riverglades – Fixed a bug preventing Mosh’gra’s from ever dropping rare loot."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Motes of Unstable Magic are now soulbound."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Squall-breaker’s Potion can now be deleted."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Booty Bay - Rix Xizzix should no longer incorrectly provide access to a strange tome after completing the quest “Rift Away”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Alterac Mountains - Fixed an issue where players could not obtain a new Ensorcelled Parchment while on the quest “Stormpike’s Deciphering” if destroyed from their inventory."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Resolved an issue with “Hunting for Ectoplasm” quest where the wrong creature type was used to gather ectoplasm."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Races",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Skyborne",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue preventing the Skyborne from being able to receive the Honored reputation 10% gold discount on their Apprentice and Journeyman Riding skills sold by Genn Fairweather on Zephras Isle."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Tauren",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Cultivation should now succeed more reliably when used on herbs you have the Herbalism skill for."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed a bug that prevented Cultivation from working correctly with Purple Lotus."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Camping",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Mounted Players will no longer be permitted to sleep while saddled up atop the Cozy Sleeping Bag."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Cozy Sleeping Bag can now be placed in specific locations, like hunter traps."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Cozy Sleeping Bag will now provide a Resting aura indicating when you are within its area of effect."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Might of Stormwind and Warchief’s Blessing should now always correctly cancel on death."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Might of Stormwind and Warchief’s Blessing are no longer applied to non-players."
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Shaman",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where Flurry incorrectly lost stacks when Windfury totem attacks landed."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dungeons",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Upper Blackrock Spire",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Corrected an issue causing enemy health and damage to be significantly lower than intended."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Developers’ notes: This should bring UBRS back in line with its intended difficulty, and it again requires a full complement of diligent players to complete.",
+                          "i": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Enemies and NPCs",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Thousand Needles - Fixed an issue where a Pesterhide Snarler or Needles Cougar could spawn inside a rock."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Thousand Needles - Fixed an issue where a Gravelysnout Digger or Surveyour could path inside a rock."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Shadow Priests can now hold a Night Watchman’s Torch."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Escape Plan now has correct range and damage values."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Corrected Whiteout Staff and Crackling Staff so that they have the same stats: 25 Stamina, 25 Intellect, 74 Spell Power from Weapon damage."
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Paladin",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Soulforge Armor (upgraded Dungeon Set for tanks) now has Spell Power (was Strength)."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Developers’ notes: We are leaning more into Paladin tanks favoring Spell Power as their primary stat for dealing damage.",
+                          "i": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Legacy",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Reagent Economy should no longer randomly stop working."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Player versus Player",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed an issue allowing players to mount up in the starting rooms in Warsong Gulch."
+                  ]
+                },
+                {
+                  "runs": [
+                    "The Battle for Alterac Valley quests now require level 58 to accept."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Professions",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed a bug that allowed for certain Waylaid Crate conversions to reward an obsolete turn-in item. Players affected can now turn these crates in for the intended reward."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Various Paletusks can no longer be pickpocketed"
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Blacksmithing",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "The quest “The Old Ways” now grants the Orcish War Leggings recipe via an item. Players who did not receive their recipe, or lose it, can acquire a replacement from Sumi inside the nearby blacksmithing hut once the quest is completed."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Bronze Mace is now Bind on Equip (was unbound). This also allows it to be added to the Transmog Collection."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Craftsman’s Writ: Golden Scale Gauntlets now correctly directs players to the completion NPC when ready to turn-in."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Herbalism",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed a bug that prevented Cultivation from working correctly on Mageroyal."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Wildflowers for the quest “Her World” will no longer be tracked by Find Herb unless you are on the quest."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Skinning",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Skinners can no longer skin a few creatures that typically are not skinnable."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "A bin of mail has been discovered in SI:7 quarters and Mathias Shaw can now give rogues the letter that they’ve been expecting for “The Manor, Ravenholdt”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "“Show Them How It’s Done” can now be properly seen on your map."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Questing players should now encounter more Fen Creepers in Wetlands for “Blisters on the Land”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Quest “Step One: Rock” rockpiles will now be tracked via Find Minerals (was Find Treasure) while on the quest."
+                  ]
+                },
+                {
+                  "runs": [
+                    "There are now more Gravelsnout Diggers and Surveyors available for the quest “A New Ore Sample”. You may take ore sample, but we strongly advise you do ",
+                    {
+                      "text": "not",
+                      "b": true
+                    },
+                    " take candle."
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Shen’dralas",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Repairing pylon objectives for “Powering the Pylons” is now shared with nearby party members."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "The Depleted Crystal Heart for the quest “Heart of Crystal” now drops for all players in a party."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Rokren for the Gelkis escort quest “Going Home” has had his escape speed reduced."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Miners can now track “Spectral Iron Ore”."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Spectral Iron Ore spawn rate increased."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Reduced the frequency that Bristleback Skullcrushers cast their abilities."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Reduced the frequency that Decrepit Pylon Protectors cast their abilities."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Summon Undead Ravager cast by various necromancers can now be interrupted."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "The quest “Agamaggan’s Blood” is no longer a Dungeon Quest and can be completed in the elite area outside of Razorfen Downs."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "User Interface",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed a bug preventing players’ ignore lists from persisting through logging out of the game."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fix a UI bug with Master Swordsmith, Master Axesmith, Master Hammersmith."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Camping",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "The Fishing Rack now provides lures for everyone."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Bloated Fish caught from the Fishing Rack effect have had their drop chance increased and their loot tables adjusted accordingly."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Druid",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where ranks of Wild Growth were not going on cooldown."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Balance",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed an issue where the Genesis talent was not increasing the damage of Pounce’s bleed."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Priest",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where Dark Inspiration was stacking if there were multiple Shadow priests in the same party."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "[With scheduled weekly maintenance] Vampiric Embrace healing is now based on 10% of the Shadow damage done by the casting Priest (was 20%). The casting Priest receives 100% increased healing from this effect."
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            {
+                              "text": "Developers’ notes: This change results in no difference for Priest solo play.",
+                              "i": true
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Rogue",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Rogue Poison ranks can no longer go above the maximum rank."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed an issue where using Shank on a target that didn’t have your combo points active on them would remove your combo points on other targets, even if Boot Knife wasn’t talented."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Shaman",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where Windfury Totem attacks were ignoring armor and had no internal cooldown."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed an issue causing Windfury Totem extra attacks to not generate Rage."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed an issue where Mutilate and Execute would have an extra attempt to activate Windfury Totem."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed an issue where Shield Slam, Shield Bash, and Shieldworn empowered Holy Strikes could attempt to activate Windfury Totem."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Enhancement",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed an issue where Maelstrom Weapon could benefit two casts."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fixed an issue where the Thundering Strikes talent required a weapon equipped to grant its critical strike chance."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Warrior",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue that prevented the Revered Champion from offering Legacy of Valor to qualified Warriors."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Fury",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed an issue where Unbridled Wrath was not activated by Cleave or Heroic Strike."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fixed an issue where Flurry stacks were consumed by Cleave or Heroic Strike."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fixed an issue where Reckless Swings was not activated by Cleave or Heroic Strike."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reckless Swings adjusted in the cooldown manager for tracking."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dungeons",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "The Drowned City",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Captain Dreadrise is no longer immune to stun effects."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "The rare spawn “Pyromancer” Braxton is now less focused on his duties and will respond to combat."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "The Abyssal Bubble summoned by Captain Dreadrise can no longer block, dodge or parry."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Sunken Temple",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue that stopped the Atal’alarion serpent statues in the Pit of Refuse to become non-interactive if activated in the wrong order."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Formula: Enchant Boots - Speed from reputation is now bind-on-pickup, as intended."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Outrider’s Gloves now work correctly."
+                  ]
+                },
+                {
+                  "runs": [
+                    "The Violet Tragan no longer breaks crowd control effects."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Player versus Player",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Dying in Arathi Basin Gold Mine should no longer port you to a graveyard in Riverglades."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "The drop rate of “Blood Red Bandanas” has been increased."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Resolved an issue where Witch Doctor Zum’rah may not spawn properly during “The Talisman of Kazdor”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Scout prisoners in Twilight’s Shroud will now grant credit for “No Soldier Left Behind” for the entire party."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Vale Screamers have found a new home on the Isle of Dread coastline for “Screecher Spirits”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "The repeatable quest “Water Pouch Bounty” no longer grants experience."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed an issue that could halt progress on the Theramore quest “The Return of the King?”."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed a bug causing players to have no diminishing returns against creature stuns."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed a bug causing players to have no diminishing returns when using stuns against creatures."
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Druid",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Restoration",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed a bug incorrectly allowing Wild Growth to be cast while moving."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Wild Growth spell healing coefficient increased to 6.6% (was 3.3%)."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Mage",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Frost Nova is now correctly broken by damage from procs and damage from Blizzard."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Paladin",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Judgement of Command now activates on-hit effects and counts as a melee attack."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Developers’ notes: All other judgements will continue to be considered Ranged attacks. This matches Command’s uniqueness across the Judgements, where it was the only one considered a Melee attack. All other seals were considered Spells, but in WoW: Forever they are being considered Ranged attacks.",
+                          "i": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Priest",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "The Legacy Perk ",
+                        {
+                          "text": "The Quick and the Dead",
+                          "i": true
+                        },
+                        " will now correctly reduce the Mana cost of Divine Spirit."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Shaman",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Windfury Totem is now correctly activated by all melee abilities even if it doesn’t involve your main hand weapon."
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            {
+                              "text": "Developers’ notes: Strikes from abilities that involve your offhand weapon like Whirlwind or Mutilate do not have a chance to activate Windfury. The main-hand strike from those abilities still does.",
+                              "i": true
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Warlock",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Siphon Life Rank 1 can no longer be cast while silenced."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Warrior",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where Berserker Rage was not removing Sap."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dungeons",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Killing enemies in dungeons now awards zero experience to all party members if the level of the enemy is trivial to the level of one or more of the party members."
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "The Deadmines",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Sneed should now properly eject if the Sneed’s Shredder is stunned when reaching 0% health."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "The Drowned City",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Non-boss enemies now respawn 2 hours after being killed (was 1 hour)."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Stratholme",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Defeating Balnazzar should now correctly count toward the Legacy Challenge ",
+                        {
+                          "text": "Master Spelunker",
+                          "i": true
+                        },
+                        "."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Enemies and NPCs",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Gnomeregan - Techbot’s respawn time reduced for the quest “Save Techbot’s Brain!”"
+                  ]
+                },
+                {
+                  "runs": [
+                    "Badlands - Lesser Rock Elemental spawns should now appear more frequently."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Eastern Plaguelands - Fixed an issue that caused enemies to sometimes aggro unexpectedly in Stratholme and Eastern Plaguelands, particularly when resurrecting."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Mulgore - Quillboar spawning rates have been reduced in the starting area and should now be less aggressive."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Mulgore - Venture Co. spawn rates have been reduced in the starting area and should now be less aggressive."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Blasted Lands - Nethergarde Keep guards no longer drop loot and should have behavior consistent with other guards."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Stranglethorn Vale - Tiger, panther, and raptor spawns should now appear more frequently."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Zephras Isle - Nyalah Brightfire in Valanaar should now provide a more extensive array of cooking supplies for aspiring culinary artists."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Gloves of Holy Might now have the correct text description. Gloves of Holy Might is now only activated by spells and abilities that are harmful and deal damage."
+                  ]
+                },
+                {
+                  "runs": [
+                    "The Glimmering Mithril Insignia trinket no longer requires the ability to wear Mail armor."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed an issue where Cloak of the Fleshborer had no texture."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Taran Icebreaker now correctly behaves as a 2-handed Mace (was incorrectly behaving as a 1-handed Mace)."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Darkspear signet rings have had their Mp5 corrected and now match Alliance-equivalent rings."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Everstaring Abomination Eye’s Spirit stats corrected."
+                  ]
+                },
+                {
+                  "runs": [
+                    "The Bad Hat no longer provides an incorrect amount of spell power."
+                  ]
+                },
+                {
+                  "runs": [
+                    "The Souvenir Sea Shell’s stats have been corrected."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Blessed Band of Light’s Hit stat has been removed."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Channeler’s Ring now has Spell Power (was Spirit)."
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Developers’ notes: Players may exchange their Blessed Band of Light for a Channeler’s Ring if they wish to. Until raids open, this exchange will be the first item on Pix Xizzix’s vendor list if you have a Blessed Band of Light. This exchange cannot be reversed.",
+                          "i": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed an issue during the quest “The Talisman of Kazdor” where rogues would enter the wrong version of Zul’Farrak."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Deadwood Key, Drop of Stolen Life, Ring of the Fallen Soldier, Venom-dripping heart, and Blackthorne Intelligence should now drop for all players in the party who have the associated quest(s)."
+                  ]
+                },
+                {
+                  "runs": [
+                    "On “A Quick Grocery Run”, Skonk’s list can be read by everyone."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Pix Xizzix’s weekly dungeon quests are now properly removed from the quest log on weekly reset."
+                  ]
+                },
+                {
+                  "runs": [
+                    "When you’re “Coyote Huntin’”, Sootfur’s pelt should now be shared for all members of your party."
+                  ]
+                },
+                {
+                  "runs": [
+                    "The Crow Effigy should now be visible if you meet the quest requirements to interact with it on Mount Hyjal."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Unstable Package should no longer have a chance to proc while on a taxi during “Crate Expectations” and the misfire damage has been reduced."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed a bug that caused a player picking up the quest “Return to the Port” to delete nearby players’ quest items for “The Cook in the Cage”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Doomguard Xarkul kill credit should now be granted to healers who assist Yashiro on “Yashiro’s Windwalk”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Riverglades - Resolved an issue with Jezap Jinglesprocket refusing to offer quests to players attempting the Bloodmaster’s Ring."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Feralas - Fixed several issues during the quest “Gordunni Cobalt.”"
+                  ]
+                },
+                {
+                  "runs": [
+                    "Riverglades - “Gaseous Gold” now denotes the correct amount required for the quest."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Riverglades woodpiles are no longer lootable when not on the associated quests."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Undercity and Stormwind - Fixed an issue where Owen Thadd and Garion Wendell would refuse to accept any books. Our outstanding library fees have been paid and we’re all back in good standing!"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Stranglethorn Fishing Extravaganza",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Improved the weekly fishing tournament by greatly increasing the number of players per ruleset who can win."
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Developers’ notes: We continue to work on performance issues with the tournament, and we will deploy additional fixes in the weeks to come.",
+                          "i": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "User Interface",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed a bug that caused Action Bar settings to reset every time players who acquired Secondary Talents logged out of the game."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "post": 9,
+      "intro": [
+        [
+          "Please note: Due to an unexpected delay in deployment, the following changes went live to all regions at 10:45 a.m. PST today."
+        ]
+      ],
+      "sections": [
+        {
+          "title": "Classes",
+          "blocks": []
+        },
+        {
+          "title": "Shaman",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Weapon imbues and Weapon totems can now be used at the same time."
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Enhancement",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Stormstrike damage reduced to 100% weapon damage (was 150%), and cooldown increased to 8 seconds (was 6 seconds)."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Mental Dexterity: Intellect to Attack Power conversion ratio reduced to 33/66/100% (was 50/100/150%)."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Maelstrom Weapon now grants 20% reduced cast time and Mana cost per application at all ranks (was 4/8/12/16/20% reduced cast time and Mana cost), and chance to activate now increases with rank and activates 6/7/8/9/10 times per minute (was 20 times per minute regardless of rank)."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Maelstrom Weapon tooltip updated to display the Shaman’s % chance to activate it based on their Main Hand Weapon’s speed. For example, if the Shaman has the 5 points into Maelstrom Weapon and has a 3.6 speed weapon it will display a 60% chance to activate on swing, compared to if the Shaman is wielding a 2.0 speed weapon it will display a 33% chance to activate on swing."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "post": 1,
+      "intro": [
+        [
+          "We’ve temporarily removed Auction House changes from yesterday’s update, as they will go live with scheduled weekly maintenance on November 17. They will appear again in the hotfixes update thereafter."
+        ]
+      ],
+      "sections": [
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Druid",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Feral",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Rend and Tear now works on Pounce Bleed."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Hunter",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where Volley was activating procs."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed an issue where Volley would continue to channel even when the Hunter had started moving."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Paladin",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Judgement changed to now be considered a Ranged Attack. This means it no longer counts as a Melee attack for the purposes of item and effect procs and uses the Paladin’s Ranged Hit chance."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Retribution",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "With the fix to Windfury Totem activating from Holy Strike, we have changed Unsealed Fury. Unsealed Fury no longer generates echoes from Windfury Totem attacks."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Priest",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Confounding Flash (Gnome) can now correctly be used while in Shadowform."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Holy",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "The Twilight Focus talent will now correctly work while in Shadowform."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Shaman",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed a bug where Flametongue Totem Rank 2 was not working."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Customer Support",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "The Item Restoration service has been disabled while we investigate and address a critical bug."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Enemies and NPCs",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Riverglades - Significantly reduced the amount of damage dealt by the Twilight Enforcer’s “Smash” ability."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Riverglades - Lowered the damage dealt by Executioner Morg."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Riverglades - Twilight Forgemaster’s “Mark of Flames” now increases damage dealt by 50 (was 1000)."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Bloody Claws of Attack now correctly add +1 Fist/Unarmed Weapon skill."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Earthen Silk Slippers no longer give more spell damage than intended."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Professions",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Tailoring",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Adjusted the required materials and slot size of several bags that were unintentionally smaller than intended."
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Red Mageweave Bag now requires 5 bolts of mageweave (was 4 bolts) and is now 14 slots."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Green Silk Pack now requires 5 bolts of silk (was 4 bolts) and is now 12 slots."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Black Silk Pack now requires 6 bolts of silk (was 5 bolts) and is now 12 slots."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Green Woolen Bag now requires 5 bolts of wool (was 4 bolts) and is now 10 slots."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Red Woolen Bag now requires 5 bolts of wool (was 4 bolts) and is now 10 slots."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Western Plaguelands - Players should now be able to properly interact with the Command Tent while on the quest “Scarlet Diversions”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Arathi Highlands - Fixed an issue where the Witherbark Mallet did not function, preventing players from proceeding to “The Giant in the Den”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Feralas - Fixed an issue where the Cage Door for the quest “Freedom for All Creatures” would not reset. It feels wrong to close it, but…"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "World",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed a bug that prevented the ability to mount in named areas of Shen’dralas."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Druid",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where Omen of Clarity could not activate after swapping specializations."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Restoration",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Nature’s Swiftness now also makes Wild Growth instant."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Hunter",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed a bug where Pets erroneously had 150% of their normal health. This is now corrected to 115% of their normal health."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Arcane Shot mana cost changed to 11% of base Mana for all ranks of Arcane Shot."
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            {
+                              "text": "Developers’ notes: This means the Mana cost on all ranks will always be the same and rise gradually with level. Overall Mana cost at levels 6 and 60 are nearly identical to before this change, and slightly lower for levels in-between.",
+                              "i": true
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Beast Mastery",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Summon Hawk Mana cost changed to 11% of base Mana for all ranks of Summon Hawk, same as Arcane Shot."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Melee damage dealt by the Hawk pet increased by about 80%."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Paladin",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Redoubt can now be tracked in the Cooldown Manager."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Priest",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where the Revelation enchant was activated by Vampiric Embrace healing."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Holy",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed an issue where Holy Nova was not correctly unlearend when untalenting from the spell."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Shaman",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Maelstrom Weapon can now be tracked in the Cooldown Manager."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Weapon imbues and Weapon totems can now be used at the same time."
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            {
+                              "text": "Developers’ notes: For example, this means the Shaman can benefit from Windfury Weapon and Windfury Totem at the same time, granting their attacks a chance to activate both.",
+                              "i": true
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Enhancement",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Stormstrike damage reduced to 100% weapon damage (was 150%), and cooldown increased to 8 seconds (was 6 seconds)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Mental Dexterity: Intellect to Attack Power conversion ratio reduced to 33/66/100% (was 50/100/150%)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Maelstrom Weapon now grants 20% reduced cast time and Mana cost per application at all ranks (was 4/8/12/16/20% reduced cast time and Mana cost), and chance to activate now increases with rank and activates 6/7/8/9/10 times per minute (was 20 times per minute regardless of rank)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Maelstrom Weapon tooltip updated to display the Shaman’s % chance to activate it based on their Main Hand Weapon’s speed. For example, if the Shaman has the 5 points into Maelstrom Weapon and has a 3.6 speed weapon it will display a 60% chance to activate on swing, compared to if the Shaman is wielding a 2.0 speed weapon it will display a 33% chance to activate on swing."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            {
+                              "text": "Developers’ notes: Beta changes to Enhancement Shaman, alongside the Shock and Lightning Bolt changes aimed at Elemental Shaman, caused Enhancement to favor Spell Power and Intellect gear too heavily. While that gearing direction is not inherently a problem, it also pushed Enhancement away from Windfury, which we believe should remain at the heart of the specialization’s fantasy and gameplay. We want to make this adjustment now because it has significant implications for gearing in the upcoming raid. Addressing it before the raid opens will help prevent players from pursuing and winning highly contested items that could become much less valuable after a later change. With that in mind, many of these changes reverse the Beta adjustments aimed specifically at Enhancement and move the specialization in a more Windfury-friendly direction. We believe this better serves both Enhancement’s core fantasy and its intended gearing.",
+                              "i": true
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Warlock",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed a bug causing the Succubus whip sound to play much too often."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Imp base damage of the first 4 Ranks of Imp’s Firebolt increased, and base Imp Health increased by ~15%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Voidwalker base Health increased by ~15%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Incubus base Health increased by ~15%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Succubus base Health increased by ~15%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Affliction",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Soul Siphon now grants increased effect to your Drain Life, Drain Soul, and Wrack spells by 4/8/12% per each of your Corruption, Siphon Life, and Bane of Agony spells active on the target, up to a maximum of 36% (was any Affliction spell)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Wrack damage reduced by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Wrack no longer increases the damage of the Warlock’s periodic effects on the target."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Wrack tears the target apart from within for 6 seconds, inflicting Shadow damage every 1 second. While channeling, your Siphon Life, Corruption, and Bane of Agony effects on the target deal their periodic damage 100% faster."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            {
+                              "text": "Developers’ notes: Wrack speeds up how often your periodic effects deal damage, not how long they last. Bane of Agony still lasts its full 24 seconds, but while Wrack is channeled on the target, it deals damage twice as often. Why this change? Besides being unique, interesting, and more viscerally satisfying to see numbers pop up more often as Affliction - it fixes an issue that the previous design of Wrack had. Previously, Wrack increased periodic damage by a percentage, so if you stopped channeling just before a periodic effect dealt damage, that effect gained 0 benefit from the Wrack you just ended. Now Wrack speeds up your periodic effects while channeled, and the time it skips is kept after Wrack’s channel ends or is interrupted. For example, if you channel Wrack for 1 second during a 3-second Corruption tick, Corruption advances 2 seconds instead of 1, so its next tick lands 1 second later instead of 2, even if you stopped channeling Wrack.",
+                              "i": true
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Destruction",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Bane of Havoc - fixed a bug where this ability was not incurring a global cooldown."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Warrior",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Arms",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Sweeping Strikes no longer loses charges if no second target is hit."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Enemies and NPCs",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Shatterspear Trolls no longer grant XP on kill. They’re dancers, not fighters!"
+                  ]
+                },
+                {
+                  "runs": [
+                    "Innkeepers now provide better responses when asked “Tell me about the dungeons I can explore”."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "All racial vendor mounts are now Bind-on-Pickup."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Sparklance Wand now does Arcane damage (was Nature damage)."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Rage of the Storm (Shaman quest reward) now has 16 Strength (was 16 Intellect), and weapon speed decreased to 3.6 (was 3.2 seconds)."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Reduced the price vendors pay for some crafted armor items from Leatherworking, Tailoring, and Blacksmithing."
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Developers’ notes: The adjusted items were all bind-on-pickup items that a player was intended to craft only once for themselves.",
+                          "i": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Professions",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Alchemy",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Minor Arcane Elixir sell value reduced to 5 copper (was 25 copper)."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Corrected the name of “Recipe: Elixir of Greater Firepower” to “Recipe: Elixir of Holy Power”, and the elixir’s aura is now called “Holy Power”."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Blacksmithing",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Coarse Grinding Stone now provides skill-ups to 90 (was 75)."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Cooking",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Journeyman Campfire Kit now requires Cooking 90 to place, matching its recipe skill requirement (was Cooking 140)."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Enchanting",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Arcane Salvager now requires the Runed Golden Rod tool to craft (was Runed Truesilver Rod)."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Arcane Salvager now correctly applies its disenchanting bonus to lower-level enchanters."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Enchant Boots - Lesser Spirit and Enchant Bracer - Lesser Spirit now correctly give their stated bonus to Spirit (was Resist All)."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Engineering",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Iron Grenades vendor price reduced to 1 silver 25 copper (was 5 silver)."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Swiftstrike Shot and Swiftfeather Arrow are no longer Bind-on-Pickup."
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            {
+                              "text": "Developers’ notes: These are not available until raids unlock, but we want to make sure this change is known, because it may influence profession choice. These were not intended to be Bind-on-Pickup.",
+                              "i": true
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Fishing",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed a condition mismatch that sometimes caused Fishing Racks to fail to provide lures to eligible players."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Developers’ notes: We are aware there are other ongoing issues with the Fishing Rack, including other situations that result in “There is no loot” errors.",
+                          "i": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Most quests level 48 and higher now additionally reward gold."
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Developers’ notes: WoW Forever does not include the XP-to-gold conversion for level 60 quests that was added to original WoW just before the release of the original Burning Crusade. We felt that it would be inappropriate for WoW: Forever players to be compelled to save up quests as they approach level 60 and then not turn them in until they transformed into a great profit. This change brings high-level quests in-line with the rest of questing in WoW: Forever, with the goal of giving players a good reason to complete those quests while leveling up to 60 and thereafter. Quests that were not affected by this change include those that already reward valuable items, repeatable quests, and those that don’t provide significant rewards because they’re quick, easy, or trivial to complete.",
+                          "i": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed an issue for the “Call of Water” quests where the events of the final quests would not play out properly consistently."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed an issue where Sovik would not offer the quest “Chief Engineer Scooty” after selecting his gossip option."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed multiple issues with the quest “Helping Hands.”"
+                  ]
+                },
+                {
+                  "runs": [
+                    "Zephras Isle - “Camping 101: Herbalism” now completes in Shen’dar Village instead of Valanaar."
+                  ]
+                },
+                {
+                  "runs": [
+                    "The Broken Frond of Celastrus quest item dropped by “Celastrus the Bitter” should now properly drop for all eligible members of the party."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Feralas - Fixed an issue where players could not start the quest “Rescue OOX-22/FE!”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Riverglades - There are now significantly more Glade Vipers available for the quest “Poison Tips.”"
+                  ]
+                },
+                {
+                  "runs": [
+                    "Duskwood - There are now more Nightbane Vile Fang and Nightbane Tainted Ones available for the quest “Worgen in the Woods.”"
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed an issue where Murloc Tideskimmers would not drop the Saltwater Murloc Eyes for the quest “A Taste of the Sea”. Mmmmm, murloc eyes."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "World",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed issues causing players to be sent to an incorrect graveyard when they died."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed an issue where the denizens of Pyrewood Village would not spawn around Dawn and Dusk for periods of time. Probably nothing to worry about; the villagers seem fine and love howling at night."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Druid",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "The Cooldown Manager no longer shows Berserk, and now correctly shows Lacerate when learned."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Idol of Ferocity no longer lists Mangle as an ability it discounts."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Feral",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed an issue where Feral Charge (Cat) was not putting the Druid in combat right away."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fixed an issue where Natural Instinct was not applying correctly to Lacerate or Pounce."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fixed an issue where the Pounce Stun debuff was not showing in the enemy debuffs while active."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Hunter",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Vulgara the Insatiable and the Shrieklings of Zephras should now belong to the correct hunter pet families."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed an issue causing Hunters to sometimes aggro enemies from very far away by targeting them."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Mage",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Flamestirke’s ticks on the ground no longer incorrectly consume clearcasting."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Arcane Concentration’s activation chance now correctly splits across the cast and every bolt (was granting 10% on cast and per bolt)."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Paladin",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where Consecration could stop dealing increased damage to enemies if targets inside of the Consecration despawned previously."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed an issue where Cooldown Manager wasn’t showing Seals correctly."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Priest",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Shadowform no longer breaks when casting Fear Ward."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Power Infusion will now correctly persist when used on allies."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Shaman",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Updated the visual effect for Lightning Mastery."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Lightning Overload now deals the correct amount of damage for Lightning Bolt."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed an issue causing Improved Ghost Wolf to not hold the Night Watchman’s Torch in its mouth."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Warlock",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Completing “Summon Felsteed” will correctly grant the player the appropriate riding skill."
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            {
+                              "text": "Developers’ notes: If a player completed the quest before this hotfix, summoning the Felsteed once will grant them the apprentice riding skill, allowing them to ride other mounts if desired.",
+                              "i": true
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed an issue allowing Incinerate to be available to non-Destruction specializations."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Warrior",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Thunderclap no longer tracks its duration on the target via Cooldown Manager and now only shows its cooldown."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dungeons",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Experience rewarded for all enemy kills in dungeons increased by 50%."
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Alcaz Prison",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Defeating Zarla Ober will now drop loot."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Blackfathom Deeps",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue that could cause players to become unable to release after dying in Blackfathom Deeps."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Blackrock Depths",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue that prevented the throne room doors from opening if the party wiped while fighting Emperor Thaurissan."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Heart of the Mountain can now be looted more than once."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "The Drowned City",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue that was causing creatures inside the Drowned City to do about 30% more damage than intended."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Deathless Marrow",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Lowered the health of the creatures in the Deathless Marrow encounter by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Lowered the damage of the Deathless Sorcerer’s Fireball by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Lowered the damage of the Deathless Watcher’s Charge by 50%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the cast frequency of the Deathless Guardian’s Shield Slam ability by about 50%."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "The Shaper’s Terrace",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "The Shaper’s Terrace: Vitrix, Snowtalon, and Cinder now correctly drop loot and higher-level skinning materials."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Cinder should now correctly spawn after players use the Archival Panel."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Stratholme",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue that allowed players to mount inside Stratholme."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Enemies and NPCs",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Silverpine Forest - Fixed an issue where Ivar the Foul was respawning more slowly than intended."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Teldrassil - Spawn time reduced for Ferocitas the Dream Eater."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Un’goro Crater - Fixed an issue that was causing Young Diemetradons to spawn at level 58 (rather than 51 to 52)."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Zephras - Malduko Cloudcrush now respawns slightly more slowly."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed an issue with the Pouch of Violet Dust preventing players from receiving an extra hour of duration of the Camp Benefits aura as intended."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed a bug that prevented Waylaid Crates and Craftsman’s Writs from dropping inside dungeons."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Berdun’s Trusty Rifle no longer has random stats and is not Bind-on-Equip."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed a bug causing Nifty Stopwatch to share a cooldown with Dash, Blink, Sprint, and other movement abilities."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Zephrali Greatstaff and Fallen Dragon’s Scepter now appear correctly oriented when sheathed on the player’s back."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Gloves of Holy Might now work as intended."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Player versus Player",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Removed an invisible wall that was incorrectly blocking the roof of the Alliance base in Warsong Gulch. Please be careful up there."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "“The Monster Surfaces” quest item is now available to all players in a party."
+                  ]
+                },
+                {
+                  "runs": [
+                    "“Croaky’s Head” is now available to all players in a party."
+                  ]
+                },
+                {
+                  "runs": [
+                    "“Elmpaw’s Head” is now available to all players in a party."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Mistreating Astor Hadren during the quest “The Deathstalkers” should now properly anger him, allowing you to fight him."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed a bug preventing Jom-jom from continuing his escape on “Jom-jom’s Escape”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "The door available after the quest “Ever After” should now correctly teleport players who interact with the door."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed a bug keeping Terry Longdrink alive during the quest “Unwelcome Guests”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed an issue where the quest “Find Bingles” was incorrectly categorized in Ironforge, rather than Loch Modan."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Updated Skonk’s list to be readable by everyone going on “A Quick Grocery Run”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Henrig Lonebrow’s Journal now respawns more quickly, so that more players can get started on “Lonebrow’s Journal”. It has also moved slightly down the road. Look for a similar skeleton to mark the location."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Addressed an issue that could prevent players from looting Berard’s Journal from Berard’s Bookshelf for “A Recipe for Death”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Resolved an issue preventing completion of “Fetch ‘n’ Fletch”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed an issue where restarting the Rogue quest “Mission: Possible not Probable” was much less possible than intended."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Resolved an issue where Jezap Jinglesprocket could fail to provide players a “Bloodmaster’s Ring”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed an issue during the quest “Feathers in Flight” where players below level 60 could not loot the Hyjal Owl Nests."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Races",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Tauren",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Cultivation now correctly only goes on cooldown after completing the cast."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "World",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Lowered the population of players in various zones where there was significant congestion."
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Developers’ notes: We’ve made this an even bigger change on the PvP ruleset, following feedback from players that they felt overcrowded in several places. We will continue to monitor how zones feel and make further adjustments as necessary.",
+                          "i": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    "Resolved an issue where the flight path from Camp Taurajo to Thunder Bluff could unintentionally go through objects."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed an issue with the Quick and the Dead Legacy Talent where it sometimes did not work as intended."
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Cooldown Manager",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "The Cooldown Manager will now correctly display the duration of crowd control spells at all times, even when diminishing returns or mechanic reductions (like orc stun reduction) are factors."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Druid",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Bloom will now correctly heal the target."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed a bug where the tooltip of Bear Form claimed an incorrect health value increase. The functionality was correct, but the wrong value was reported."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "The tooltip for Ravage reported an incorrect value for its damage, and the tooltip has been corrected. There was no change made to damage done."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed the tooltip for Swiftmend to no longer incorrectly mention consuming the effect."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Mage",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where Mages were still learning the Research spell and then losing it upon relogging. This spell should not exist, and you should only have the Study spell after completing the relevant quest."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed an issue with Arcane Blast where its duration was not properly 18 seconds."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Rogue",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Shank will now display Rank 1 and Rank 2 in the tooltips."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "While Boot Knife is talented, Shank will now correctly display the number of Combo Points it grants."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Warlock",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Voidwalker base health increased by about 40 at all levels."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "The Soul Siphon talent no longer incorrectly causes Wrack to increase its own damage."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Warrior",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed the tooltip for Reckless Swings to mention that it activates Gore Drinker."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dungeons",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed an issue that would prevent Zaetar’s Spirit from spawning after defeating Princess Theradras in Maraudon."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed an issue that could cause some creatures inside Blackmaw Hold and The Drowned City to erroneously disengage."
+                  ]
+                },
+                {
+                  "runs": [
+                    "The instance portal should now correctly teleport you inside The Drowned City"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Enemies and NPCs",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Dun Morogh - Fixed an issue where the troggs in Grol’bolar Quarry would respawn too quickly."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Durotar - Ridgeshade Lurkers now correctly have loot."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Riverglades - Krek the Noxious now has correct loot when defeated."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Swamp of Sorrows - Fixed an issue where Pelluk would sometimes not spawn."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Teldrassil - Fixed an issue where Lasher Sproutlings, Blooming Lashers, and Wrathvine were immune to nature damage."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Searing Dagger is now only activated by spells that have a damaging component."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Professions",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Leatherworking",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Tanning Rack skill requirement lowered to 125 (was 140). This prevents it from being an obstacle to crafting various Leatherworking patterns that require 125 skill. Tanning Rack skill-ups lowered by 15 skill points to account for this."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Resolved an issue with the quest “Vorsha the Lasher” rudely lashing everyone in the zone."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Brewed a fresh pot of Darnassus’s finest coffee for Kerlonian Evershade so he falls asleep less often during “The Sleeper Has Awakened”. Players now also start with the Horn of Awakening item to wake him up when needed."
+                  ]
+                },
+                {
+                  "runs": [
+                    "The quest “Rough Wolf Pelts” is now automatically cancelled if you unlearn the Skinning skill."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Resolved an issue with “Rediscovering the Light” where players were sometimes unable to heal NPCs."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Fixed an issue during the quest “Ammo for Rumbleshot” where players could not see loot if interacting immediately following another player."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Resolved an issue where some quest item drops in Riverglades were not shared by players in a party."
+                  ]
+                },
+                {
+                  "runs": [
+                    "“Never Saddle on Quality” spawns and quest item drops should now be more plentiful."
+                  ]
+                },
+                {
+                  "runs": [
+                    "The Abomimable Head dropped from The Baron in the Ruins of Lordaeron dungeon will now properly offer the quest “Unending Torment” for Horde players at level 15 (was level 16)."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Damp Note drop rate increased. Eww."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Races",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Night Elf",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed a bug granting Shadowmelded Druids access to Ravage and Pounce."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Orc",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixes an issue where some Warlock pet abilities were benefitting too much from the Orc Command racial ability."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "World",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Deployed some improvements to the visibility of other players and their targets across relatively large distances."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Thunder Bluff - Fixed an issue where the Barbershop was darker than intended. We moooved the lights around."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Enemies and NPCs",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Durotar - Fixed an issue where Yarrog Baneshadow was respawning more slowly than intended."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Zephras - Lotheluum Starbreeze now offers training to Druids as expected."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Dustwallow Marsh - Fixed an issue where some murlocs in Dustwallow Marsh were respawning too quickly."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Swamp of Sorrows - Fixed an issue where Pelluk would sometimes not spawn."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed an issue where trade supply vendors on Zephras Isle didn’t sell apprentice tradeskill bags."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Mild Spices now sell to vendors for 1 copper each (was 2 copper)."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Player versus Player",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed an issue where Plainsrunning could be stacked in a battleground’s preparation phase."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Plainsrunning can no longer stack and stacks will be cancelled when carrying a flag in a battleground."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed an issue with incorrect text in “The Sisterhood of Elune”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Deathstalker Erland respawns much more quickly for the quest “Escorting Erland”."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "topic_id": 2358655,
+  "title": "Beta Client Update - September 22",
+  "url": "https://us.forums.blizzard.com/en/wow/t/beta-client-update-september-22/2358655",
+  "kind": "announcement",
+  "beta": true,
+  "author": "Kaivax",
+  "created_at": "2026-09-23T00:54:48.293Z",
+  "entries": [
+    {
+      "date": "2026-09-22",
+      "post": 1,
+      "intro": [
+        [
+          "A few moments ago, we made a new client build available to Beta testers: WoW Forever 1.60.1 Build 69977"
+        ],
+        [
+          "Exit the Beta, go to your Battle.net App, and update your client to this new build to test fixes for:"
+        ]
+      ],
+      "sections": [
+        {
+          "title": null,
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed some display issues and stability issues on Macs."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Controller navigation should now work more properly in the character selection screen if you launch with gamepad active."
+                  ]
+                },
+                {
+                  "runs": [
+                    "You can now interact with items that give you quests on gamepad."
+                  ]
+                }
+              ]
+            },
+            {
+              "p": [
+                "This client build also includes other fixes for issues that are not testable in-game."
+              ]
+            },
+            {
+              "p": [
+                "Our next full weekly update is coming on September 24."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

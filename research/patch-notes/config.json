@@ -1,0 +1,9 @@
+{
+  "forum": "https://us.forums.blizzard.com/en/wow",
+  "categories": ["wow-forever", "wow-forever-beta-discussion"],
+  "authors": ["Kaivax"],
+  "include_title": "hotfix|development notes|tuning|adjustment|changes|updates?\\b|increased|decreased|reduced|balance",
+  "exclude_title": "podcast|known issues|guidelines|maintenance|launch time|welcome",
+  "include_topics": [],
+  "exclude_topics": [2360719]
+}
