@@ -5,7 +5,8 @@
 //
 // Only fields that the tooltip API is authoritative for are overwritten. Hand-researched fields
 // (node contents, recipe skill levels, trainers, notes, sources) are left alone.
-//   nodes[]      object tooltip  -> name, required_skill, zone_id, zone, zone_level, spawn_count, coords
+//   nodes[]      object tooltip  -> name, required_skill, zone_id, zone, zone_level, spawn_count, coords, seen;
+//                                   a main zone that changed since the last fetch moves to other_zones[]
 //   materials[]  item tooltip    -> name, quality, icon, item_level, sell_price, max_stack, dropped_by
 //   recipes[]    spell tooltip   -> name, icon, reagents[], creates, tool_note (only recipes not from the client
 //                                   tables: scripts/fetch-recipes.py writes those, with basis "client")
@@ -68,6 +69,9 @@ async function zone(id) {
   return zones.get(id);
 }
 
+const today = new Date().toISOString().slice(0, 10);
+let d0 = null; // the file's previous fetch date, for zones seen before nodes had a date
+
 async function refreshNode(n) {
   const d = await get(API('object', n.object_id));
   if (!d || d.error) return console.warn(`  object ${n.object_id}: not found`);
@@ -76,6 +80,15 @@ async function refreshNode(n) {
   n.required_skill = skill ? Number(skill[2]) : null;
   const zid = d.map?.zone ?? null;
   const z = zid ? await zone(zid) : { name: null, level: null };
+  // Wowhead maps the zone where an object spawns most *so far*, and that changes as data comes in. A zone an
+  // earlier fetch mapped is still a zone the object spawns in: keep it in other_zones, with the date it was seen.
+  const others = (n.other_zones || []).filter((o) => o.zone_id !== zid);
+  if (n.zone_id != null && n.zone_id !== zid && n.coords?.length && !others.some((o) => o.zone_id === n.zone_id)) {
+    others.push({ zone_id: n.zone_id, zone: n.zone, zone_level: n.zone_level, spawn_count: n.spawn_count, seen: n.seen || d0, coords: n.coords });
+  }
+  if (others.length) n.other_zones = others.sort((a, b) => b.spawn_count - a.spawn_count);
+  else delete n.other_zones;
+  n.seen = today;
   n.zone_id = zid;
   n.zone = z.name;
   n.zone_level = z.level;
@@ -146,6 +159,7 @@ async function refreshCamp(c, icons) {
   for (const file of files) {
     const d = JSON.parse(fs.readFileSync(file, 'utf8'));
     console.log(`${path.basename(file)}: ${d.nodes?.length || 0} nodes, ${d.materials?.length || 0} materials, ${d.recipes?.length || 0} recipes, ${d.camp?.length || 0} camp items`);
+    d0 = d.fetched || null;
     await pool(d.nodes || [], refreshNode);
     await pool(d.materials || [], (m) => refreshMaterial(m, icons));
     await pool(d.recipes || [], refreshRecipe);

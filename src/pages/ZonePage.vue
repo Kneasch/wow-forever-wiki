@@ -28,7 +28,7 @@
         </table>
       </div>
       <template v-else-if="s.nodes">
-        <p>Gathering nodes whose main zone is {{ zone.name }}. Wowhead's tooltip data gives each node only the zone where it spawns most, so nodes that spawn here less often are not listed yet. Select a point on the map to open its node.</p>
+        <p>Gathering nodes Wowhead maps in {{ zone.name }}. Its tooltip data gives each node object only the zone where it spawns most, so a node is listed here when one of its objects spawns mostly in this zone, or did when the wiki last read it. Nodes that spawn here less often may be missing. Select a point on the map to open its node.</p>
         <div class="table-scroll">
           <table class="wikitable">
             <thead><tr><th>Node</th><th>Profession</th><th>Requires</th><th>Spawn points</th></tr></thead>

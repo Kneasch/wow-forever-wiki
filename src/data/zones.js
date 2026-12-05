@@ -1,7 +1,7 @@
 // Zone pages: the Zones list and one page per map (zone, city, battleground, continent), from
 // research/maps/zones.json. A zone page also lists, from research already in the repo:
 //   - dungeons whose `zone` names it (research/*.json)
-//   - gathering nodes whose Wowhead main zone it is (research/professions/*.json `nodes[]`), pinned on its map
+//   - gathering nodes Wowhead maps in it (research/professions/*.json `nodes[]`, with `other_zones`), pinned on its map
 const { json, dungeonFiles } = require('./research');
 const { MAPS, zoneMap, zonePageTitle, pinTypeFor } = require('../lib/maps');
 const { pageHref, plural, cap } = require('../lib/wiki');
@@ -36,7 +36,9 @@ function pages() {
   const nodesIn = (z) => profs.flatMap((p) => {
     const groups = new Map();
     // continents have no area ID; never match nodes whose zone is unknown (null) to them
-    for (const o of p.nodes.filter((n) => z.area_id != null && n.zone_id === z.area_id)) {
+    // An object's current main zone and the zones earlier fetches mapped it in (other_zones)
+    const sets = p.nodes.flatMap((n) => [n, ...(n.other_zones || []).map((o) => ({ ...n, ...o }))]);
+    for (const o of sets.filter((n) => z.area_id != null && n.zone_id === z.area_id)) {
       if (!groups.has(o.name)) groups.set(o.name, { name: o.name, profession: p.profession, type: pinTypeFor(p.profession), req: o.required_skill ?? null, coords: [] });
       groups.get(o.name).coords.push(...(o.coords || []));
     }

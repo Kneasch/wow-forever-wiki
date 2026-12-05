@@ -61,7 +61,7 @@ function profession(p, ctx) {
   // "Zephras Isle (339), The Barrens (59)": objects that share a zone are added together, most spawns first
   const zonesOf = (g) => {
     const z = new Map();
-    for (const o of g.objs.filter((x) => x.zone)) {
+    for (const o of spawnSets(g.objs).filter((x) => x.zone)) {
       const e = z.get(o.zone) || { id: o.zone_id, n: 0 };
       e.n += o.spawn_count || 0;
       z.set(o.zone, e);
@@ -73,11 +73,11 @@ function profession(p, ctx) {
   // One map per zone, with every object of the node that spawns there. The pin icon follows the profession.
   const spawnMaps = (g) => {
     const zones = new Map();
-    for (const o of g.objs.filter((x) => x.coords?.length)) {
+    for (const o of spawnSets(g.objs).filter((x) => x.coords?.length)) {
       const key = o.zone_id ?? o.zone;
       if (!zones.has(key)) zones.set(key, { zoneId: o.zone_id, zone: o.zone, ids: [], coords: [] });
       const z = zones.get(key);
-      z.ids.push(o.object_id);
+      if (!z.ids.includes(o.object_id)) z.ids.push(o.object_id);
       z.coords.push(...o.coords);
     }
     return [...zones.values()].flatMap((z) => [
@@ -159,7 +159,7 @@ function profession(p, ctx) {
     if (nodes.length) {
       sections.push(D.section('Gathered_from', self ? 'Also gathered from' : 'Gathered from', [
         { p: [p.nodes_contents_basis] },
-        D.table(['Node', 'Requires', 'Main zones (spawn points)'], nodes.map((g) => [D.cell([D.link(g.name)]), D.cell(D.val(g.req), 'num'), D.cell(zonesOf(g))])),
+        D.table(['Node', 'Requires', 'Zones (spawn points)'], nodes.map((g) => [D.cell([D.link(g.name)]), D.cell(D.val(g.req), 'num'), D.cell(zonesOf(g))])),
       ]));
     }
     if (made.length || plannedMade.length) {
@@ -206,7 +206,9 @@ function profession(p, ctx) {
     ];
     const requiresRow = noSkill ? [] : [{ th: 'Requires', segs: [D.link(P), ' (', ...D.val(g.req), ')'] }];
     const objectIds = { th: `Object ID${g.objs.length > 1 ? 's' : ''}`, segs: [g.objs.map((o) => o.object_id).join(', ')] };
-    const zoneCount = new Set(g.objs.filter((o) => o.zone).map((o) => o.zone)).size;
+    const zoneCount = new Set(spawnSets(g.objs).filter((o) => o.zone).map((o) => o.zone)).size;
+    const sets = spawnSets(g.objs).sort((a, b) => (b.spawn_count || 0) - (a.spawn_count || 0));
+    const anyOld = sets.some((o) => !o.current);
     out.push({
       title: g.name,
       component: Doc(),
@@ -245,9 +247,9 @@ function profession(p, ctx) {
         sections: [
           D.section('Skill', 'Skill', noSkill ? [{ p: [p.node_skill_note] }] : [{ p: [D.skill(g.req)] }, { key: 'skill' }, { p: [p.skill_up_rule] }]),
           D.section('Locations', 'Locations', !mapped && p.node_locations_note ? [{ p: [p.node_locations_note] }, { p: [`Object ID${g.objs.length > 1 ? 's' : ''}: `, ...D.join(g.objs.map((o) => [D.ext(wowhead('object', o.object_id), o.object_id)]))] }] : [
-            { p: [`Each object ID is a separate spawn set. Wowhead's tooltip data lists only the zone where each one spawns most, so ${g.name} may also appear in zones not listed here.`] },
-            D.table(['Zone', 'Zone level', 'Spawn points', 'Object ID'], [...g.objs].sort((a, b) => (b.spawn_count || 0) - (a.spawn_count || 0)).map((o) => [
-              D.cell(zoneSegs(o.zone_id, o.zone)), D.cell(D.val(o.zone_level), 'num'), D.cell(D.val(o.spawn_count), 'num'),
+            { p: [`Each object ID is a separate spawn set. Wowhead's tooltip data maps only the zone where an object spawns most so far. That zone changes as Wowhead collects more data, so zones it mapped in earlier fetches are kept too${anyOld ? ' (marked with the date they were mapped)' : ''}. ${g.name} may also appear in zones not listed here.`] },
+            D.table(['Zone', 'Zone level', 'Spawn points', 'Object ID'], sets.map((o) => [
+              D.cell([...zoneSegs(o.zone_id, o.zone), ...(o.current ? [] : [D.unknown(` (mapped ${o.seen})`)])]), D.cell(D.val(o.zone_level), 'num'), D.cell(D.val(o.spawn_count), 'num'),
               D.cell([D.ext(wowhead('object', o.object_id), o.object_id)], 'num'),
             ])),
             ...spawnMaps(g),
@@ -492,6 +494,13 @@ function groupNodes(p) {
     new_in_forever: objs.some((o) => o.new_in_forever),
   })).sort((a, b) => a.req - b.req || a.name.localeCompare(b.name));
 }
+
+// Every zone a node's objects were mapped in: each object's current main zone, then the zones earlier fetches mapped
+// (other_zones: Wowhead moves an object's main zone as data comes in, and the earlier zone is still a real one)
+const spawnSets = (objs) => objs.flatMap((o) => [
+  { ...o, current: true },
+  ...(o.other_zones || []).map((z) => ({ object_id: o.object_id, ...z, current: false })),
+]);
 
 // What every profession page needs to know about the others: which page each item has, and every recipe
 function context(index, files) {
