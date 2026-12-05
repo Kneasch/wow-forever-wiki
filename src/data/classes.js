@@ -9,6 +9,7 @@ const path = require('path');
 const { json, ROOT } = require('./research');
 const { wowhead, plural } = require('../lib/wiki');
 const D = require('../lib/doc');
+const { patchSection } = require('./patch-notes');
 
 const Doc = () => require('../pages/Doc.vue');
 const iconExists = (name) => !!name && fs.existsSync(path.join(ROOT, 'site', 'assets', 'icons', name + '.jpg'));
@@ -84,6 +85,7 @@ function classPage(c, idx) {
           (c.passive_talents || []).length && { ul: c.passive_talents.map((t) => [...spellSegs(t), ` (${t.tree}, ${ROW_WORD(t.row)}, level ${t.level}): ${t.note}`]) },
         ]),
         changes.length && D.section('Changes', 'Changes in Forever', [{ ul: changes.map((x) => [x]) }]),
+        patchSection(C),
         D.section('Research_notes', 'Research notes', [
           ...(conflicts.length ? [{ p: ['Where sources disagree:'] }, { ul: conflicts.map((x) => [x]) }] : [{ p: ['No sources disagreed.'] }]),
           ...(gaps.length ? [{ p: ['Not researched yet:'] }, { ul: gaps.map((g) => [g]) }] : []),

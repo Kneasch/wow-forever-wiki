@@ -33,6 +33,7 @@ export default {
         { label: 'Main page', href: '/' },
         { label: 'Search', href: '/w/Search' },
         { label: 'Random page', href: '/w/Search?random' },
+        { label: 'Patch notes', href: '/w/Patch_notes' },
         { label: 'Recent changes', why: READ_ONLY },
       ] },
       { title: 'Database', links: [

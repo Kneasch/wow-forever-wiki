@@ -5,7 +5,7 @@ const D = require('../lib/doc');
 function pages() {
   // Counted from the other sources (required here, not at the top: render.js requires this file)
   const { collectPages } = require('../build/render');
-  const count = collectPages({ sources: ['zones', 'professions', 'classes', 'dungeons', 'quests', 'riding'] }).length;
+  const count = collectPages({ sources: ['zones', 'professions', 'classes', 'dungeons', 'quests', 'riding', 'patch-notes'] }).length;
   return [
     { title: 'Search', component: require('../pages/SearchPage.vue'), props: { count: count.toLocaleString('en-GB') }, search: false },
     {
@@ -24,6 +24,7 @@ function pages() {
             { ul: [
               ['Items, objects, quests and class spells: ', D.ext('https://www.wowhead.com/forever', 'Wowhead Forever'), ', read from its tooltip data and pages.'],
               ['Zone maps: the WoW Forever game client\'s own world maps.'],
+              ['Patch notes: Blizzard\'s posts on the ', D.ext('https://us.forums.blizzard.com/en/wow/c/wow-forever/346', 'official WoW Forever forums'), ', read every few hours (see ', D.link('Patch notes'), ').'],
               ['Drop rates are rounded approximations of Wowhead\'s figures.'],
             ] },
           ]),

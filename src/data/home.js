@@ -7,6 +7,7 @@ const path = require('path');
 const { ROOT, json, dungeonFiles } = require('./research');
 const { MAPS } = require('../lib/maps');
 const { plural } = require('../lib/wiki');
+const patchNotes = require('./patch-notes');
 
 const NUMBERS = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve'];
 const word = (n) => NUMBERS[n] || String(n);
@@ -91,7 +92,7 @@ function pages() {
 
   // Every article except the main page and 404 (required here, not at the top: render.js requires this file)
   const { collectPages } = require('../build/render');
-  const pageCount = collectPages({ sources: ['zones', 'professions', 'classes', 'dungeons', 'quests', 'riding', 'special'] }).length;
+  const pageCount = collectPages({ sources: ['zones', 'professions', 'classes', 'dungeons', 'quests', 'riding', 'patch-notes', 'special'] }).length;
 
   const newDungeons = dungeons.filter((d) => d.new_in_forever);
   const stats = [
@@ -153,6 +154,7 @@ function pages() {
         campCount,
         zoneCounts,
         riding,
+        patchNotes: patchNotes.latest(5),
       },
     },
     {

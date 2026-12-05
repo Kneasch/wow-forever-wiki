@@ -78,6 +78,19 @@
         </div>
 
         <div class="mp-col mp-col-side">
+          <section v-if="patchNotes.length" class="mp-box" aria-labelledby="Patch_notes">
+            <h2 id="Patch_notes" class="mp-box-head">Latest patch notes</h2>
+            <div class="mp-box-body">
+              <ul class="mp-dungeon-list">
+                <li v-for="n in patchNotes" :key="n.title">
+                  <WikiLink :to="n.title" />
+                  <span v-if="n.about" class="mp-meta">{{ n.about }}</span>
+                </li>
+              </ul>
+              <p class="mp-more"><WikiLink to="Patch notes">All patch notes…</WikiLink></p>
+            </div>
+          </section>
+
           <section class="mp-box" aria-labelledby="New_in_Forever">
             <h2 id="New_in_Forever" class="mp-box-head">New in Forever</h2>
             <div class="mp-box-body">
@@ -165,6 +178,7 @@ export default {
     campCount: { type: Number, required: true },
     zoneCounts: { type: Object, required: true },
     riding: { type: Object, required: true },
+    patchNotes: { type: Array, default: () => [] },
   },
 };
 </script>

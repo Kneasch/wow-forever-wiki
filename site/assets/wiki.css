@@ -454,6 +454,7 @@ a.q-rare, a.q-epic, a.q-uncommon, a.q-legendary { font-weight: 600; }
 .wikitable th, .wikitable td { border: 1px solid var(--body-border); padding: 0.35rem 0.6rem; text-align: left; }
 .wikitable th { background: var(--body-dark); font-weight: 600; white-space: nowrap; }
 .wikitable tbody tr:nth-child(even) td:not(.rarity) { background: var(--table-alt); }
+.wikitable .nowrap { white-space: nowrap; }
 .wikitable .num { text-align: center; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .item-drops { min-width: 34rem; }
 .item-drops .rarity { text-align: center; font-variant-numeric: tabular-nums; white-space: nowrap; color: #000; min-width: 6rem; }

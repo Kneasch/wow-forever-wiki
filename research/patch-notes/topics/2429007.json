@@ -1,0 +1,96 @@
+{
+  "topic_id": 2429007,
+  "title": "Balance Druid Adjustments - November 25",
+  "url": "https://us.forums.blizzard.com/en/wow/t/balance-druid-adjustments-november-25/2429007",
+  "kind": "announcement",
+  "beta": false,
+  "author": "Kaivax",
+  "created_at": "2026-11-25T18:32:04.179Z",
+  "entries": [
+    {
+      "date": "2026-11-25",
+      "post": 1,
+      "intro": [
+        [
+          "With changes that are now live, we’ve adjusted Druid talents to improve the talent flow and experience for players as they’re leveling up Balance."
+        ]
+      ],
+      "sections": [
+        {
+          "title": "Classes",
+          "blocks": []
+        },
+        {
+          "title": "Druid",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Improved Wrath is now renamed Starlight Wrath."
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Starlight Wrath also reduces the cast time of Starfire by 0.1/0.2/0.3/0.4/0.5 seconds."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    "Improved Moonfire is now renamed Moon and Stars."
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Moon and Stars also grants Starfire a 50/100% chance not lose casting time when the Druid takes damage."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    "Improved Starfire reduced from to 2 points (was 5 points), and now grants 8/15% chance with 1/2 talent points. Druids with 3 or more points spent in this talent will have all their talent points reset and unspent."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Eclipse now also increases the critical strike chance of Wrath by 7/13/20% at all times."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Moonfury talent removed and replaced with Dreamstate."
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Dreamstate grants the Druid 20/40/60/80/100% of the benefit of Innervate when casting Innervate on a target other than self."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    "Moonkin Form now also increases Arcane and Nature damage done by 10% while in that form."
+                  ]
+                }
+              ]
+            },
+            {
+              "p": [
+                "These changes are intended to reduce the number of points Balance Druids need to invest to make Starfire viable, to reduce the reliance on the Nature’s Focus talent in Restoration, improve the flow of abilities by increasing Wrath’s critical strike chance, and improve the feel of Moonkin Form by granting it a damage increase."
+              ]
+            },
+            {
+              "p": [
+                "Overall, Balance Druids should have more talent points free to take optional utility talents."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

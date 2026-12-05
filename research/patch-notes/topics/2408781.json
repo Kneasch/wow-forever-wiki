@@ -1,0 +1,80 @@
+{
+  "topic_id": 2408781,
+  "title": "PvP Faction Balance Updates - November 10",
+  "url": "https://us.forums.blizzard.com/en/wow/t/pvp-faction-balance-updates-november-10/2408781",
+  "kind": "announcement",
+  "beta": false,
+  "author": "Kaivax",
+  "created_at": "2026-11-10T02:05:13.401Z",
+  "entries": [
+    {
+      "date": "2026-11-09",
+      "post": 1,
+      "intro": [
+        [
+          "It’s vitally important that the PvP rulesets in WoW: Forever have balanced factions where both factions vie for supremacy, creating memories of epic victories and stunning defeats that we all remember for years to come. While even the most extreme case in a region is currently at roughly a 55/45 split, that is not as close as we want it to be."
+        ],
+        [
+          "To better set the stage for the neck-and-neck conflicts we all want, we’ve adjusted the character creation system to better recognize the overall state of faction balance in each region’s PvP rulesets, rather than what may feel like snapshots of points in time. Our goal is to bring things as close to a 50/50 faction balance as possible."
+        ],
+        [
+          "In the short term, that means that it will become increasingly difficult to create characters on the more populous faction in each region – currently Horde on North American PvP rulesets or Alliance in EU Roleplay-PvP. As everyone settles and shifts, these may flip to the other side. We recognize that while restrictions are in place, it can be frustrating to not be able to start playing a specific faction in that moment, but this is a necessary trade-off for the long-term health of the ruleset, especially early on when guilds are being established and rivalries developed."
+        ],
+        [
+          "World of Warcraft: Forever’s PvP is at its best when the Alliance and Horde are on equal footing, and we are dedicated to helping maintain that balance so that we can all witness battles at the epic scale that has made WoW Forever PvP so memorable thus far."
+        ],
+        [
+          "Peeknsap:"
+        ],
+        [
+          "when taking into account the trial accounts."
+        ],
+        [
+          "We did significant investigation into that, and there is no evidence that trial characters had any impact at all."
+        ],
+        [
+          "When we say 55/45, we’re looking at the active logged-in population across all levels over a specific period of time."
+        ],
+        [
+          "It’s worth adding that earlier today, we implemented this change:"
+        ]
+      ],
+      "sections": [
+        {
+          "title": null,
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Lowered the population of players in various zones where there was significant congestion."
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Developers’ notes: We’ve made this an even bigger change on the PvP ruleset, following feedback from players that they felt overcrowded in several places. We will continue to monitor how zones feel and make further adjustments as necessary.",
+                          "i": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "p": [
+                "You’ll see it also posted in our ",
+                {
+                  "text": "Hotfixes Update",
+                  "href": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-6-2026/2403040/"
+                },
+                " shortly."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

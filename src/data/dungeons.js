@@ -4,6 +4,7 @@
 const { json, dungeonFiles } = require('./research');
 const { cap, article, slug } = require('../lib/wiki');
 const D = require('../lib/doc');
+const { patchSection } = require('./patch-notes');
 
 // Research JSON is hand-collected and inconsistent. Clean it up before rendering:
 // - strip "(rare, optional)" style suffixes from boss names, keep them as flags
@@ -255,7 +256,8 @@ function pages() {
             unknownQuest.length && { p: ['These items are probably quest rewards, but their quests are not known yet:'] },
             unknownQuest.length && { ul: unknownQuest.map((i) => [i.name]) },
           ]),
-        ],
+          patchSection(d.dungeon),
+        ].filter(Boolean),
       },
     };
   }
