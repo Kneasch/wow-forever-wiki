@@ -5,14 +5,15 @@
     "140000-145000",
     "175000-185000",
     "600000-720000",
-    "145000-175000"
+    "145000-175000",
+    "5000-140000"
   ],
-  "scanned": "2026-11-27",
+  "scanned": "2026-12-05",
   "counts": {
     "Herb": 58,
-    "Mining Node": 32,
+    "Mining Node": 40,
     "Fishing Pool": 24,
-    "Chest": 26,
+    "Chest": 41,
     "other": 0
   },
   "objects": [
@@ -351,6 +352,190 @@
       "requires": null,
       "zone_id": 33,
       "spawn_count": 3
+    },
+    {
+      "object_id": 73940,
+      "name": "Ooze Covered Silver Vein",
+      "type": "Mining Node",
+      "requires": "Mining 75",
+      "zone_id": 400,
+      "spawn_count": 10
+    },
+    {
+      "object_id": 73941,
+      "name": "Ooze Covered Gold Vein",
+      "type": "Mining Node",
+      "requires": "Mining 155",
+      "zone_id": 357,
+      "spawn_count": 11
+    },
+    {
+      "object_id": 74447,
+      "name": "Large Iron Bound Chest",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": 721,
+      "spawn_count": null
+    },
+    {
+      "object_id": 75295,
+      "name": "Large Iron Bound Chest",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": 719,
+      "spawn_count": null
+    },
+    {
+      "object_id": 75296,
+      "name": "Large Iron Bound Chest",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": 796,
+      "spawn_count": null
+    },
+    {
+      "object_id": 75297,
+      "name": "Large Iron Bound Chest",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": 722,
+      "spawn_count": null
+    },
+    {
+      "object_id": 103711,
+      "name": "Tin Vein",
+      "type": "Mining Node",
+      "requires": "Mining 65",
+      "zone_id": 267,
+      "spawn_count": 24
+    },
+    {
+      "object_id": 103713,
+      "name": "Copper Vein",
+      "type": "Mining Node",
+      "requires": "Mining 1",
+      "zone_id": 17,
+      "spawn_count": 6
+    },
+    {
+      "object_id": 103815,
+      "name": "Ambermill Strongbox",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": 130,
+      "spawn_count": 1
+    },
+    {
+      "object_id": 105176,
+      "name": "Venture Co. Strongbox",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": null,
+      "spawn_count": null
+    },
+    {
+      "object_id": 105569,
+      "name": "Silver Vein",
+      "type": "Mining Node",
+      "requires": "Mining 75",
+      "zone_id": 267,
+      "spawn_count": 20
+    },
+    {
+      "object_id": 105570,
+      "name": "Alliance Strongbox",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": 36,
+      "spawn_count": 5
+    },
+    {
+      "object_id": 121264,
+      "name": "Lucius's Lockbox",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": 44,
+      "spawn_count": 4
+    },
+    {
+      "object_id": 123214,
+      "name": "Duskwood Chest",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": 40,
+      "spawn_count": 3
+    },
+    {
+      "object_id": 123309,
+      "name": "Ooze Covered Truesilver Deposit",
+      "type": "Mining Node",
+      "requires": "Mining 230",
+      "zone_id": 1377,
+      "spawn_count": 87
+    },
+    {
+      "object_id": 123310,
+      "name": "Ooze Covered Mithril Deposit",
+      "type": "Mining Node",
+      "requires": "Mining 175",
+      "zone_id": 357,
+      "spawn_count": 14
+    },
+    {
+      "object_id": 123330,
+      "name": "Buccaneer's Strongbox",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": 17,
+      "spawn_count": 2
+    },
+    {
+      "object_id": 123331,
+      "name": "Buccaneer's Strongbox",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": 17,
+      "spawn_count": 2
+    },
+    {
+      "object_id": 123332,
+      "name": "Buccaneer's Strongbox",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": 17,
+      "spawn_count": 2
+    },
+    {
+      "object_id": 123333,
+      "name": "Buccaneer's Strongbox",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": 17,
+      "spawn_count": 2
+    },
+    {
+      "object_id": 123848,
+      "name": "Ooze Covered Thorium Vein",
+      "type": "Mining Node",
+      "requires": "Mining 245",
+      "zone_id": 490,
+      "spawn_count": 14
+    },
+    {
+      "object_id": 129127,
+      "name": "Gallywix's Lockbox",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": 17,
+      "spawn_count": 1
+    },
+    {
+      "object_id": 131978,
+      "name": "Large Mithril Bound Chest",
+      "type": "Chest",
+      "requires": null,
+      "zone_id": 1337,
+      "spawn_count": null
     },
     {
       "object_id": 141853,

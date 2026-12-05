@@ -6348,6 +6348,13 @@
       "required_skill": 1,
       "zone_id": 85,
       "spawn_count": 33
+    },
+    {
+      "object_id": 13891,
+      "name": "Serpentbloom",
+      "required_skill": 1,
+      "zone_id": 17,
+      "spawn_count": 12
     }
   ],
   "quest_objects_basis": "Objects that need Herbalism but are not herb nodes: Classic quest objects, found by the same scan. Recorded for reference; they have no pages.",
