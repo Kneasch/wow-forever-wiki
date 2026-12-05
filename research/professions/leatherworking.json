@@ -336,12 +336,7 @@
       "name": "Handstitched Leather Boots",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        40,
-        55,
-        70
-      ],
+      "skill_levels": [1, 40, 55, 70],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -373,12 +368,7 @@
       "name": "Handstitched Leather Bracers",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        40,
-        55,
-        70
-      ],
+      "skill_levels": [1, 40, 55, 70],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -410,12 +400,7 @@
       "name": "Handstitched Leather Cloak",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        40,
-        55,
-        70
-      ],
+      "skill_levels": [1, 40, 55, 70],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -447,12 +432,7 @@
       "name": "Handstitched Leather Vest",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        40,
-        55,
-        70
-      ],
+      "skill_levels": [1, 40, 55, 70],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -484,12 +464,7 @@
       "name": "Light Armor Kit",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        30,
-        45,
-        60
-      ],
+      "skill_levels": [1, 30, 45, 60],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -516,12 +491,7 @@
       "name": "Light Leather",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        20,
-        30,
-        40
-      ],
+      "skill_levels": [1, 20, 30, 40],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -548,12 +518,7 @@
       "name": "Light Leather Reagent Bag",
       "required_skill": 30,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        30,
-        40,
-        45,
-        50
-      ],
+      "skill_levels": [30, 40, 45, 50],
       "learned": "item",
       "recipe_items": [
         {
@@ -598,12 +563,7 @@
       "name": "Rugged Leather Pants",
       "required_skill": 30,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        30,
-        60,
-        75,
-        90
-      ],
+      "skill_levels": [30, 60, 75, 90],
       "learned": "item",
       "recipe_items": [
         {
@@ -643,12 +603,7 @@
       "name": "Black Whelp Slippers",
       "required_skill": 35,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        35,
-        40,
-        40,
-        40
-      ],
+      "skill_levels": [35, 40, 40, 40],
       "learned": "item",
       "recipe_items": [
         {
@@ -693,12 +648,7 @@
       "name": "Dark Leather Boots",
       "required_skill": 35,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        35,
-        40,
-        40,
-        40
-      ],
+      "skill_levels": [35, 40, 40, 40],
       "learned": "item",
       "recipe_items": [
         {
@@ -743,12 +693,7 @@
       "name": "Kodo Hide Bag",
       "required_skill": 35,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        35,
-        65,
-        80,
-        95
-      ],
+      "skill_levels": [35, 65, 80, 95],
       "learned": "item",
       "recipe_items": [
         {
@@ -793,12 +738,7 @@
       "name": "Moonglow Boots",
       "required_skill": 35,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        35,
-        40,
-        40,
-        40
-      ],
+      "skill_levels": [35, 40, 40, 40],
       "learned": "item",
       "recipe_items": [
         {
@@ -843,12 +783,7 @@
       "name": "Murloc Scale Shoes",
       "required_skill": 35,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        35,
-        40,
-        40,
-        40
-      ],
+      "skill_levels": [35, 40, 40, 40],
       "learned": "item",
       "recipe_items": [
         {
@@ -893,12 +828,7 @@
       "name": "White Leather Jerkin",
       "required_skill": 40,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        40,
-        70,
-        85,
-        100
-      ],
+      "skill_levels": [40, 70, 85, 100],
       "learned": "item",
       "recipe_items": [
         {
@@ -943,12 +873,7 @@
       "name": "Handstitched Leather Pants",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        45,
-        60,
-        75
-      ],
+      "skill_levels": [null, 45, 60, 75],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -980,12 +905,7 @@
       "name": "Azure Gustwoven Belt",
       "required_skill": 50,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        50,
-        55,
-        57,
-        60
-      ],
+      "skill_levels": [50, 55, 57, 60],
       "learned": "item",
       "recipe_items": [
         {
@@ -1025,12 +945,7 @@
       "name": "Azure Gustwoven Bracers",
       "required_skill": 50,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        50,
-        55,
-        57,
-        60
-      ],
+      "skill_levels": [50, 55, 57, 60],
       "learned": "item",
       "recipe_items": [
         {
@@ -1070,12 +985,7 @@
       "name": "Azure Windraveled Armguards",
       "required_skill": 50,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        50,
-        55,
-        57,
-        60
-      ],
+      "skill_levels": [50, 55, 57, 60],
       "learned": "item",
       "recipe_items": [
         {
@@ -1115,12 +1025,7 @@
       "name": "Azure Windraveled Strap",
       "required_skill": 50,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        50,
-        55,
-        57,
-        60
-      ],
+      "skill_levels": [50, 55, 57, 60],
       "learned": "item",
       "recipe_items": [
         {
@@ -1160,12 +1065,7 @@
       "name": "Cloudy Gustwoven Belt",
       "required_skill": 50,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        50,
-        55,
-        57,
-        60
-      ],
+      "skill_levels": [50, 55, 57, 60],
       "learned": "item",
       "recipe_items": [
         {
@@ -1205,12 +1105,7 @@
       "name": "Cloudy Gustwoven Bracers",
       "required_skill": 50,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        50,
-        55,
-        57,
-        60
-      ],
+      "skill_levels": [50, 55, 57, 60],
       "learned": "item",
       "recipe_items": [
         {
@@ -1250,12 +1145,7 @@
       "name": "Cloudy Windraveled Armguards",
       "required_skill": 50,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        50,
-        55,
-        57,
-        60
-      ],
+      "skill_levels": [50, 55, 57, 60],
       "learned": "item",
       "recipe_items": [
         {
@@ -1295,12 +1185,7 @@
       "name": "Cloudy Windraveled Strap",
       "required_skill": 50,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        50,
-        55,
-        57,
-        60
-      ],
+      "skill_levels": [50, 55, 57, 60],
       "learned": "item",
       "recipe_items": [
         {
@@ -1340,12 +1225,7 @@
       "name": "Cured Light Hide",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        50,
-        60,
-        70
-      ],
+      "skill_levels": [null, 50, 60, 70],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1377,12 +1257,7 @@
       "name": "Fine Leather Gloves",
       "required_skill": 50,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        50,
-        80,
-        95,
-        110
-      ],
+      "skill_levels": [50, 80, 95, 110],
       "learned": "item",
       "recipe_items": [
         {
@@ -1427,12 +1302,7 @@
       "name": "Azure Gustwoven Boots",
       "required_skill": 55,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        55,
-        60,
-        62,
-        65
-      ],
+      "skill_levels": [55, 60, 62, 65],
       "learned": "item",
       "recipe_items": [
         {
@@ -1472,12 +1342,7 @@
       "name": "Azure Gustwoven Gloves",
       "required_skill": 55,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        55,
-        60,
-        62,
-        65
-      ],
+      "skill_levels": [55, 60, 62, 65],
       "learned": "item",
       "recipe_items": [
         {
@@ -1517,12 +1382,7 @@
       "name": "Azure Windraveled Footwraps",
       "required_skill": 55,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        55,
-        60,
-        62,
-        65
-      ],
+      "skill_levels": [55, 60, 62, 65],
       "learned": "item",
       "recipe_items": [
         {
@@ -1562,12 +1422,7 @@
       "name": "Azure Windraveled Mitts",
       "required_skill": 55,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        55,
-        60,
-        62,
-        65
-      ],
+      "skill_levels": [55, 60, 62, 65],
       "learned": "item",
       "recipe_items": [
         {
@@ -1607,12 +1462,7 @@
       "name": "Cloudy Gustwoven Boots",
       "required_skill": 55,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        55,
-        60,
-        62,
-        65
-      ],
+      "skill_levels": [55, 60, 62, 65],
       "learned": "item",
       "recipe_items": [
         {
@@ -1652,12 +1502,7 @@
       "name": "Cloudy Gustwoven Gloves",
       "required_skill": 55,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        55,
-        60,
-        62,
-        65
-      ],
+      "skill_levels": [55, 60, 62, 65],
       "learned": "item",
       "recipe_items": [
         {
@@ -1697,12 +1542,7 @@
       "name": "Cloudy Windraveled Footwraps",
       "required_skill": 55,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        55,
-        60,
-        62,
-        65
-      ],
+      "skill_levels": [55, 60, 62, 65],
       "learned": "item",
       "recipe_items": [
         {
@@ -1742,12 +1582,7 @@
       "name": "Cloudy Windraveled Mitts",
       "required_skill": 55,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        55,
-        60,
-        62,
-        65
-      ],
+      "skill_levels": [55, 60, 62, 65],
       "learned": "item",
       "recipe_items": [
         {
@@ -1787,12 +1622,7 @@
       "name": "Handstitched Leather Belt",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        55,
-        70,
-        85
-      ],
+      "skill_levels": [null, 55, 70, 85],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1824,12 +1654,7 @@
       "name": "Light Leather Quiver",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        55,
-        70,
-        85
-      ],
+      "skill_levels": [null, 55, 70, 85],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1861,12 +1686,7 @@
       "name": "Small Leather Ammo Pouch",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        55,
-        70,
-        85
-      ],
+      "skill_levels": [null, 55, 70, 85],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1898,12 +1718,7 @@
       "name": "Azure Gustwoven Harness",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        65,
-        67,
-        70
-      ],
+      "skill_levels": [60, 65, 67, 70],
       "learned": "item",
       "recipe_items": [
         {
@@ -1948,12 +1763,7 @@
       "name": "Azure Gustwoven Trousers",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        65,
-        67,
-        70
-      ],
+      "skill_levels": [60, 65, 67, 70],
       "learned": "item",
       "recipe_items": [
         {
@@ -1993,12 +1803,7 @@
       "name": "Azure Windraveled Jerkin",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        65,
-        67,
-        70
-      ],
+      "skill_levels": [60, 65, 67, 70],
       "learned": "item",
       "recipe_items": [
         {
@@ -2043,12 +1848,7 @@
       "name": "Azure Windraveled Pants",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        65,
-        67,
-        70
-      ],
+      "skill_levels": [60, 65, 67, 70],
       "learned": "item",
       "recipe_items": [
         {
@@ -2088,12 +1888,7 @@
       "name": "Brawler's Leather Belt",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        90,
-        105,
-        120
-      ],
+      "skill_levels": [60, 90, 105, 120],
       "learned": "item",
       "recipe_items": [
         {
@@ -2148,12 +1943,7 @@
       "name": "Cloudy Gustwoven Harness",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        65,
-        67,
-        70
-      ],
+      "skill_levels": [60, 65, 67, 70],
       "learned": "item",
       "recipe_items": [
         {
@@ -2198,12 +1988,7 @@
       "name": "Cloudy Gustwoven Trousers",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        65,
-        67,
-        70
-      ],
+      "skill_levels": [60, 65, 67, 70],
       "learned": "item",
       "recipe_items": [
         {
@@ -2243,12 +2028,7 @@
       "name": "Cloudy Windraveled Jerkin",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        65,
-        67,
-        70
-      ],
+      "skill_levels": [60, 65, 67, 70],
       "learned": "item",
       "recipe_items": [
         {
@@ -2293,12 +2073,7 @@
       "name": "Cloudy Windraveled Pants",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        65,
-        67,
-        70
-      ],
+      "skill_levels": [60, 65, 67, 70],
       "learned": "item",
       "recipe_items": [
         {
@@ -2338,12 +2113,7 @@
       "name": "Defender's Leather Belt",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        90,
-        105,
-        120
-      ],
+      "skill_levels": [60, 90, 105, 120],
       "learned": "item",
       "recipe_items": [
         {
@@ -2398,12 +2168,7 @@
       "name": "Stormrider's Leather Belt",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        90,
-        105,
-        120
-      ],
+      "skill_levels": [60, 90, 105, 120],
       "learned": "item",
       "recipe_items": [
         {
@@ -2458,12 +2223,7 @@
       "name": "Totemic Leather Belt",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        90,
-        105,
-        120
-      ],
+      "skill_levels": [60, 90, 105, 120],
       "learned": "item",
       "recipe_items": [
         {
@@ -2518,12 +2278,7 @@
       "name": "Trapper's Leather Belt",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        90,
-        105,
-        120
-      ],
+      "skill_levels": [60, 90, 105, 120],
       "learned": "item",
       "recipe_items": [
         {
@@ -2578,12 +2333,7 @@
       "name": "Wisdom's Leather Belt",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        90,
-        105,
-        120
-      ],
+      "skill_levels": [60, 90, 105, 120],
       "learned": "item",
       "recipe_items": [
         {
@@ -2638,12 +2388,7 @@
       "name": "Deviate Scale Cloak",
       "required_skill": 65,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        65,
-        95,
-        110,
-        125
-      ],
+      "skill_levels": [65, 95, 110, 125],
       "learned": "item",
       "recipe_items": [
         {
@@ -2688,12 +2433,7 @@
       "name": "Embossed Leather Vest",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        65,
-        80,
-        95
-      ],
+      "skill_levels": [null, 65, 80, 95],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2725,12 +2465,7 @@
       "name": "Fine Leather Boots",
       "required_skill": 65,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        65,
-        95,
-        110,
-        125
-      ],
+      "skill_levels": [65, 95, 110, 125],
       "learned": "item",
       "recipe_items": [
         {
@@ -2770,12 +2505,7 @@
       "name": "Moonglow Vest",
       "required_skill": 65,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        65,
-        90,
-        105,
-        120
-      ],
+      "skill_levels": [65, 90, 105, 120],
       "learned": "item",
       "recipe_items": [
         {
@@ -2825,12 +2555,7 @@
       "name": "Murloc Scale Belt",
       "required_skill": 65,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        65,
-        95,
-        110,
-        125
-      ],
+      "skill_levels": [65, 95, 110, 125],
       "learned": "item",
       "recipe_items": [
         {
@@ -2875,12 +2600,7 @@
       "name": "Embossed Leather Cloak",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        70,
-        85,
-        100
-      ],
+      "skill_levels": [null, 70, 85, 100],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2912,12 +2632,7 @@
       "name": "Embossed Leather Gloves",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        70,
-        85,
-        100
-      ],
+      "skill_levels": [null, 70, 85, 100],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2949,12 +2664,7 @@
       "name": "Fine Leather Cloak",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        70,
-        85,
-        100
-      ],
+      "skill_levels": [null, 70, 85, 100],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2986,12 +2696,7 @@
       "name": "Murloc Scale Breastplate",
       "required_skill": 70,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        70,
-        100,
-        115,
-        130
-      ],
+      "skill_levels": [70, 100, 115, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -3041,12 +2746,7 @@
       "name": "Black Whelp Cloak",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        100,
-        112,
-        125
-      ],
+      "skill_levels": [75, 100, 112, 125],
       "learned": "item",
       "recipe_items": [
         {
@@ -3055,7 +2755,7 @@
           "quality": "common",
           "dropped_by": {
             "npc": "Redridge Mongrel",
-            "drop_chance_pct": 1
+            "drop_chance_pct": 1.0
           },
           "reputation": null
         }
@@ -3094,12 +2794,7 @@
       "name": "Black Whelp Tunic",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        100,
-        112,
-        125
-      ],
+      "skill_levels": [75, 100, 112, 125],
       "learned": "item",
       "recipe_items": [
         {
@@ -3108,7 +2803,7 @@
           "quality": "common",
           "dropped_by": {
             "npc": "Black Dragon Whelp",
-            "drop_chance_pct": 1
+            "drop_chance_pct": 1.0
           },
           "reputation": null
         }
@@ -3152,12 +2847,7 @@
       "name": "Brawler's Leather Armor",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        80,
-        80,
-        80
-      ],
+      "skill_levels": [75, 80, 80, 80],
       "learned": "item",
       "recipe_items": [
         {
@@ -3202,12 +2892,7 @@
       "name": "Brawler's Leather Gloves",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        100,
-        112,
-        125
-      ],
+      "skill_levels": [75, 100, 112, 125],
       "learned": "item",
       "recipe_items": [
         {
@@ -3262,12 +2947,7 @@
       "name": "Dark Leather Tunic",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        100,
-        112,
-        125
-      ],
+      "skill_levels": [75, 100, 112, 125],
       "learned": "item",
       "recipe_items": [
         {
@@ -3312,12 +2992,7 @@
       "name": "Defender's Leather Armor",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        80,
-        80,
-        80
-      ],
+      "skill_levels": [75, 80, 80, 80],
       "learned": "item",
       "recipe_items": [
         {
@@ -3362,12 +3037,7 @@
       "name": "Defender's Leather Gloves",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        100,
-        112,
-        125
-      ],
+      "skill_levels": [75, 100, 112, 125],
       "learned": "item",
       "recipe_items": [
         {
@@ -3422,12 +3092,7 @@
       "name": "Hillman's Leather Vest",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        100,
-        112,
-        125
-      ],
+      "skill_levels": [75, 100, 112, 125],
       "learned": "item",
       "recipe_items": [
         {
@@ -3472,12 +3137,7 @@
       "name": "Light Leather Bracers",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        75,
-        90,
-        105
-      ],
+      "skill_levels": [null, 75, 90, 105],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3509,12 +3169,7 @@
       "name": "Medium Leather",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        75,
-        80,
-        85
-      ],
+      "skill_levels": [null, 75, 80, 85],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3541,12 +3196,7 @@
       "name": "Stormrider's Leather Armor",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        80,
-        80,
-        80
-      ],
+      "skill_levels": [75, 80, 80, 80],
       "learned": "item",
       "recipe_items": [
         {
@@ -3591,12 +3241,7 @@
       "name": "Stormrider's Leather Gloves",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        100,
-        112,
-        125
-      ],
+      "skill_levels": [75, 100, 112, 125],
       "learned": "item",
       "recipe_items": [
         {
@@ -3651,12 +3296,7 @@
       "name": "Totemic Leather Armor",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        80,
-        80,
-        80
-      ],
+      "skill_levels": [75, 80, 80, 80],
       "learned": "item",
       "recipe_items": [
         {
@@ -3701,12 +3341,7 @@
       "name": "Totemic Leather Gloves",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        100,
-        112,
-        125
-      ],
+      "skill_levels": [75, 100, 112, 125],
       "learned": "item",
       "recipe_items": [
         {
@@ -3761,12 +3396,7 @@
       "name": "Trapper's Leather Armor",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        80,
-        80,
-        80
-      ],
+      "skill_levels": [75, 80, 80, 80],
       "learned": "item",
       "recipe_items": [
         {
@@ -3811,12 +3441,7 @@
       "name": "Trapper's Leather Gloves",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        100,
-        112,
-        125
-      ],
+      "skill_levels": [75, 100, 112, 125],
       "learned": "item",
       "recipe_items": [
         {
@@ -3871,12 +3496,7 @@
       "name": "Wisdom's Leather Armor",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        80,
-        80,
-        80
-      ],
+      "skill_levels": [75, 80, 80, 80],
       "learned": "item",
       "recipe_items": [
         {
@@ -3921,12 +3541,7 @@
       "name": "Wisdom's Leather Gloves",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        100,
-        112,
-        125
-      ],
+      "skill_levels": [75, 100, 112, 125],
       "learned": "item",
       "recipe_items": [
         {
@@ -3981,12 +3596,7 @@
       "name": "Deviate Scale Gloves",
       "required_skill": 80,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        80,
-        105,
-        117,
-        130
-      ],
+      "skill_levels": [80, 105, 117, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -4031,12 +3641,7 @@
       "name": "Embossed Leather Boots",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        80,
-        95,
-        110
-      ],
+      "skill_levels": [null, 80, 95, 110],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4068,12 +3673,7 @@
       "name": "Embossed Leather Pants",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        80,
-        95,
-        110
-      ],
+      "skill_levels": [null, 80, 95, 110],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4110,12 +3710,7 @@
       "name": "Fine Leather Pants",
       "required_skill": 80,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        80,
-        105,
-        117,
-        130
-      ],
+      "skill_levels": [80, 105, 117, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -4160,12 +3755,7 @@
       "name": "Forceful Medium Armor Kit",
       "required_skill": 80,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        80,
-        95,
-        102,
-        110
-      ],
+      "skill_levels": [80, 95, 102, 110],
       "learned": "item",
       "recipe_items": [
         {
@@ -4210,12 +3800,7 @@
       "name": "Mystic Medium Armor Kit",
       "required_skill": 80,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        80,
-        95,
-        102,
-        110
-      ],
+      "skill_levels": [80, 95, 102, 110],
       "learned": "item",
       "recipe_items": [
         {
@@ -4260,12 +3845,7 @@
       "name": "Brawler's Leather Boots",
       "required_skill": 85,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        85,
-        110,
-        122,
-        135
-      ],
+      "skill_levels": [85, 110, 122, 135],
       "learned": "item",
       "recipe_items": [
         {
@@ -4320,12 +3900,7 @@
       "name": "Defender's Leather Boots",
       "required_skill": 85,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        85,
-        110,
-        122,
-        135
-      ],
+      "skill_levels": [85, 110, 122, 135],
       "learned": "item",
       "recipe_items": [
         {
@@ -4380,12 +3955,7 @@
       "name": "Fine Leather Belt",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        85,
-        100,
-        115
-      ],
+      "skill_levels": [null, 85, 100, 115],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4417,12 +3987,7 @@
       "name": "Stormrider's Leather Boots",
       "required_skill": 85,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        85,
-        110,
-        122,
-        135
-      ],
+      "skill_levels": [85, 110, 122, 135],
       "learned": "item",
       "recipe_items": [
         {
@@ -4477,12 +4042,7 @@
       "name": "Totemic Leather Boots",
       "required_skill": 85,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        85,
-        110,
-        122,
-        135
-      ],
+      "skill_levels": [85, 110, 122, 135],
       "learned": "item",
       "recipe_items": [
         {
@@ -4537,12 +4097,7 @@
       "name": "Trapper's Leather Boots",
       "required_skill": 85,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        85,
-        110,
-        122,
-        135
-      ],
+      "skill_levels": [85, 110, 122, 135],
       "learned": "item",
       "recipe_items": [
         {
@@ -4597,12 +4152,7 @@
       "name": "Wisdom's Leather Boots",
       "required_skill": 85,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        85,
-        110,
-        122,
-        135
-      ],
+      "skill_levels": [85, 110, 122, 135],
       "learned": "item",
       "recipe_items": [
         {
@@ -4657,12 +4207,7 @@
       "name": "Cured Medium Hide",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        90,
-        97,
-        105
-      ],
+      "skill_levels": [null, 90, 97, 105],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4694,12 +4239,7 @@
       "name": "Deviate Scale Belt",
       "required_skill": 90,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        90,
-        115,
-        127,
-        140
-      ],
+      "skill_levels": [90, 115, 127, 140],
       "learned": "item",
       "recipe_items": [
         {
@@ -4744,12 +4284,7 @@
       "name": "Fine Leather Tunic",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        90,
-        105,
-        120
-      ],
+      "skill_levels": [null, 90, 105, 120],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4786,12 +4321,7 @@
       "name": "Medium Armor Kit",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        90,
-        97,
-        105
-      ],
+      "skill_levels": [null, 90, 97, 105],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4823,12 +4353,7 @@
       "name": "Dark Leather Gloves",
       "required_skill": 95,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        95,
-        140,
-        152,
-        165
-      ],
+      "skill_levels": [95, 140, 152, 165],
       "learned": "item",
       "recipe_items": [
         {
@@ -4878,12 +4403,7 @@
       "name": "Hillman's Belt",
       "required_skill": 95,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        95,
-        125,
-        137,
-        150
-      ],
+      "skill_levels": [95, 125, 137, 150],
       "learned": "item",
       "recipe_items": [
         {
@@ -4928,12 +4448,7 @@
       "name": "Red Whelp Gloves",
       "required_skill": 95,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        95,
-        120,
-        132,
-        145
-      ],
+      "skill_levels": [95, 120, 132, 145],
       "learned": "item",
       "recipe_items": [
         {
@@ -4981,12 +4496,7 @@
       "name": "Brawler's Leather Hood",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        125,
-        137,
-        150
-      ],
+      "skill_levels": [100, 125, 137, 150],
       "learned": "item",
       "recipe_items": [
         {
@@ -5041,12 +4551,7 @@
       "name": "Brawler's Leather Pants",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        105,
-        105,
-        105
-      ],
+      "skill_levels": [100, 105, 105, 105],
       "learned": "item",
       "recipe_items": [
         {
@@ -5091,12 +4596,7 @@
       "name": "Defender's Leather Hood",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        125,
-        137,
-        150
-      ],
+      "skill_levels": [100, 125, 137, 150],
       "learned": "item",
       "recipe_items": [
         {
@@ -5151,12 +4651,7 @@
       "name": "Defender's Leather Pants",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        105,
-        105,
-        105
-      ],
+      "skill_levels": [100, 105, 105, 105],
       "learned": "item",
       "recipe_items": [
         {
@@ -5201,12 +4696,7 @@
       "name": "Gray Leather Boots",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        100,
-        112,
-        125
-      ],
+      "skill_levels": [null, 100, 112, 125],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5243,12 +4733,7 @@
       "name": "Light Leather Pants",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        100,
-        115,
-        130
-      ],
+      "skill_levels": [null, 100, 115, 130],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5285,12 +4770,7 @@
       "name": "Stormrider's Leather Hood",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        125,
-        137,
-        150
-      ],
+      "skill_levels": [100, 125, 137, 150],
       "learned": "item",
       "recipe_items": [
         {
@@ -5345,12 +4825,7 @@
       "name": "Stormrider's Leather Pants",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        105,
-        105,
-        105
-      ],
+      "skill_levels": [100, 105, 105, 105],
       "learned": "item",
       "recipe_items": [
         {
@@ -5395,12 +4870,7 @@
       "name": "Totemic Leather Hood",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        125,
-        137,
-        150
-      ],
+      "skill_levels": [100, 125, 137, 150],
       "learned": "item",
       "recipe_items": [
         {
@@ -5455,12 +4925,7 @@
       "name": "Totemic Leather Pants",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        105,
-        105,
-        105
-      ],
+      "skill_levels": [100, 105, 105, 105],
       "learned": "item",
       "recipe_items": [
         {
@@ -5505,12 +4970,7 @@
       "name": "Trapper's Leather Hood",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        125,
-        137,
-        150
-      ],
+      "skill_levels": [100, 125, 137, 150],
       "learned": "item",
       "recipe_items": [
         {
@@ -5565,12 +5025,7 @@
       "name": "Trapper's Leather Pants",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        105,
-        105,
-        105
-      ],
+      "skill_levels": [100, 105, 105, 105],
       "learned": "item",
       "recipe_items": [
         {
@@ -5615,12 +5070,7 @@
       "name": "Wisdom's Leather Hood",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        125,
-        137,
-        150
-      ],
+      "skill_levels": [100, 125, 137, 150],
       "learned": "item",
       "recipe_items": [
         {
@@ -5675,12 +5125,7 @@
       "name": "Wisdom's Leather Pants",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        105,
-        105,
-        105
-      ],
+      "skill_levels": [100, 105, 105, 105],
       "learned": "item",
       "recipe_items": [
         {
@@ -5725,12 +5170,7 @@
       "name": "Brawler's Leather Tunic",
       "required_skill": 110,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        110,
-        135,
-        147,
-        160
-      ],
+      "skill_levels": [110, 135, 147, 160],
       "learned": "item",
       "recipe_items": [
         {
@@ -5785,12 +5225,7 @@
       "name": "Dark Leather Cloak",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        110,
-        122,
-        135
-      ],
+      "skill_levels": [null, 110, 122, 135],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5827,12 +5262,7 @@
       "name": "Defender's Leather Tunic",
       "required_skill": 110,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        110,
-        135,
-        147,
-        160
-      ],
+      "skill_levels": [110, 135, 147, 160],
       "learned": "item",
       "recipe_items": [
         {
@@ -5887,12 +5317,7 @@
       "name": "Earthen Leather Shoulders",
       "required_skill": 110,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        110,
-        135,
-        147,
-        160
-      ],
+      "skill_levels": [110, 135, 147, 160],
       "learned": "item",
       "recipe_items": [
         {
@@ -5937,12 +5362,7 @@
       "name": "Herbalist's Gloves",
       "required_skill": 110,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        110,
-        135,
-        147,
-        160
-      ],
+      "skill_levels": [110, 135, 147, 160],
       "learned": "item",
       "recipe_items": [
         {
@@ -5990,12 +5410,7 @@
       "name": "Hillman's Leather Boots",
       "required_skill": 110,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        110,
-        135,
-        147,
-        160
-      ],
+      "skill_levels": [110, 135, 147, 160],
       "learned": "item",
       "recipe_items": [
         {
@@ -6043,12 +5458,7 @@
       "name": "Stormrider's Leather Tunic",
       "required_skill": 110,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        110,
-        135,
-        147,
-        160
-      ],
+      "skill_levels": [110, 135, 147, 160],
       "learned": "item",
       "recipe_items": [
         {
@@ -6103,12 +5513,7 @@
       "name": "Totemic Leather Tunic",
       "required_skill": 110,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        110,
-        135,
-        147,
-        160
-      ],
+      "skill_levels": [110, 135, 147, 160],
       "learned": "item",
       "recipe_items": [
         {
@@ -6163,12 +5568,7 @@
       "name": "Trapper's Leather Tunic",
       "required_skill": 110,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        110,
-        135,
-        147,
-        160
-      ],
+      "skill_levels": [110, 135, 147, 160],
       "learned": "item",
       "recipe_items": [
         {
@@ -6223,12 +5623,7 @@
       "name": "Wisdom's Leather Tunic",
       "required_skill": 110,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        110,
-        135,
-        147,
-        160
-      ],
+      "skill_levels": [110, 135, 147, 160],
       "learned": "item",
       "recipe_items": [
         {
@@ -6283,12 +5678,7 @@
       "name": "Dark Leather Pants",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        115,
-        127,
-        140
-      ],
+      "skill_levels": [null, 115, 127, 140],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -6325,12 +5715,7 @@
       "name": "Dark Leather Shoulders",
       "required_skill": 115,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        115,
-        140,
-        152,
-        165
-      ],
+      "skill_levels": [115, 140, 152, 165],
       "learned": "item",
       "recipe_items": [
         {
@@ -6380,12 +5765,7 @@
       "name": "Pilferer's Gloves",
       "required_skill": 115,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        115,
-        140,
-        152,
-        165
-      ],
+      "skill_levels": [115, 140, 152, 165],
       "learned": "item",
       "recipe_items": [
         {
@@ -6430,12 +5810,7 @@
       "name": "Heavy Earthen Gloves",
       "required_skill": 120,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        120,
-        145,
-        157,
-        170
-      ],
+      "skill_levels": [120, 145, 157, 170],
       "learned": "item",
       "recipe_items": [
         {
@@ -6485,12 +5860,7 @@
       "name": "Nimble Leather Gloves",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        120,
-        132,
-        145
-      ],
+      "skill_levels": [null, 120, 132, 145],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -6527,12 +5897,7 @@
       "name": "Toughened Leather Armor",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        120,
-        132,
-        145
-      ],
+      "skill_levels": [null, 120, 132, 145],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -6569,12 +5934,7 @@
       "name": "Barbaric Gloves",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        150,
-        160,
-        170
-      ],
+      "skill_levels": [125, 150, 160, 170],
       "learned": "item",
       "recipe_items": [
         {
@@ -6619,12 +5979,7 @@
       "name": "Brawler's Leather Helm",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        130,
-        130,
-        130
-      ],
+      "skill_levels": [125, 130, 130, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -6669,12 +6024,7 @@
       "name": "Brawler's Leather Legguards",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        150,
-        160,
-        170
-      ],
+      "skill_levels": [125, 150, 160, 170],
       "learned": "item",
       "recipe_items": [
         {
@@ -6729,12 +6079,7 @@
       "name": "Dark Leather Belt",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        125,
-        137,
-        150
-      ],
+      "skill_levels": [null, 125, 137, 150],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -6776,12 +6121,7 @@
       "name": "Defender's Leather Helm",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        130,
-        130,
-        130
-      ],
+      "skill_levels": [125, 130, 130, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -6826,12 +6166,7 @@
       "name": "Defender's Leather Kilt",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        150,
-        160,
-        170
-      ],
+      "skill_levels": [125, 150, 160, 170],
       "learned": "item",
       "recipe_items": [
         {
@@ -6886,12 +6221,7 @@
       "name": "Fletcher's Gloves",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        125,
-        137,
-        150
-      ],
+      "skill_levels": [null, 125, 137, 150],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -6928,12 +6258,7 @@
       "name": "Guardian Cloak",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        180,
-        190,
-        200
-      ],
+      "skill_levels": [125, 180, 190, 200],
       "learned": "item",
       "recipe_items": [
         {
@@ -6985,12 +6310,7 @@
       "name": "Heavy Leather",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        125,
-        130,
-        135
-      ],
+      "skill_levels": [null, 125, 130, 135],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -7017,12 +6337,7 @@
       "name": "Heavy Leather Ball",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        125,
-        130,
-        135
-      ],
+      "skill_levels": [125, 125, 130, 135],
       "learned": "item",
       "recipe_items": [
         {
@@ -7062,12 +6377,7 @@
       "name": "Stormrider's Leather Helm",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        130,
-        130,
-        130
-      ],
+      "skill_levels": [125, 130, 130, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -7112,12 +6422,7 @@
       "name": "Stormrider's Leather Kilt",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        150,
-        160,
-        170
-      ],
+      "skill_levels": [125, 150, 160, 170],
       "learned": "item",
       "recipe_items": [
         {
@@ -7172,12 +6477,7 @@
       "name": "Totemic Leather Helm",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        130,
-        130,
-        130
-      ],
+      "skill_levels": [125, 130, 130, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -7222,12 +6522,7 @@
       "name": "Totemic Leather Leggings",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        150,
-        160,
-        170
-      ],
+      "skill_levels": [125, 150, 160, 170],
       "learned": "item",
       "recipe_items": [
         {
@@ -7282,12 +6577,7 @@
       "name": "Trapper's Leather Helm",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        130,
-        130,
-        130
-      ],
+      "skill_levels": [125, 130, 130, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -7332,12 +6622,7 @@
       "name": "Trapper's Leather Legguards",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        150,
-        160,
-        170
-      ],
+      "skill_levels": [125, 150, 160, 170],
       "learned": "item",
       "recipe_items": [
         {
@@ -7392,12 +6677,7 @@
       "name": "Wisdom's Leather Helm",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        130,
-        130,
-        130
-      ],
+      "skill_levels": [125, 130, 130, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -7442,12 +6722,7 @@
       "name": "Wisdom's Leather Leggings",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        150,
-        160,
-        170
-      ],
+      "skill_levels": [125, 150, 160, 170],
       "learned": "item",
       "recipe_items": [
         {
@@ -7502,12 +6777,7 @@
       "name": "Barbaric Bracers",
       "required_skill": 130,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        130,
-        155,
-        165,
-        175
-      ],
+      "skill_levels": [130, 155, 165, 175],
       "learned": "item",
       "recipe_items": [
         {
@@ -7565,12 +6835,7 @@
       "name": "Green Leather Armor",
       "required_skill": 130,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        130,
-        150,
-        160,
-        170
-      ],
+      "skill_levels": [130, 150, 160, 170],
       "learned": "item",
       "recipe_items": [
         {
@@ -7615,12 +6880,7 @@
       "name": "Hillman's Shoulders",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        130,
-        142,
-        155
-      ],
+      "skill_levels": [null, 130, 142, 155],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -7657,12 +6917,7 @@
       "name": "Cured Heavy Hide",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        135,
-        140,
-        145
-      ],
+      "skill_levels": [null, 135, 140, 145],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -7694,12 +6949,7 @@
       "name": "Forceful Heavy Armor Kit",
       "required_skill": 135,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        135,
-        155,
-        165,
-        175
-      ],
+      "skill_levels": [135, 155, 165, 175],
       "learned": "item",
       "recipe_items": [
         {
@@ -7744,12 +6994,7 @@
       "name": "Mystic Heavy Armor Kit",
       "required_skill": 135,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        135,
-        155,
-        165,
-        175
-      ],
+      "skill_levels": [135, 155, 165, 175],
       "learned": "item",
       "recipe_items": [
         {
@@ -7794,12 +7039,7 @@
       "name": "Toughened Leather Gloves",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        135,
-        147,
-        160
-      ],
+      "skill_levels": [null, 135, 147, 160],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -7846,12 +7086,7 @@
       "name": "Dusky Leather Leggings",
       "required_skill": 140,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        140,
-        160,
-        170,
-        180
-      ],
+      "skill_levels": [140, 160, 170, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -7896,12 +7131,7 @@
       "name": "Raptor Hide Belt",
       "required_skill": 140,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        140,
-        160,
-        170,
-        180
-      ],
+      "skill_levels": [140, 160, 170, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -7949,12 +7179,7 @@
       "name": "Raptor Hide Harness",
       "required_skill": 140,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        140,
-        160,
-        170,
-        180
-      ],
+      "skill_levels": [140, 160, 170, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -8002,12 +7227,7 @@
       "name": "Barbaric Leggings",
       "required_skill": 145,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        145,
-        165,
-        175,
-        185
-      ],
+      "skill_levels": [145, 165, 175, 185],
       "learned": "item",
       "recipe_items": [
         {
@@ -8052,12 +7272,7 @@
       "name": "Guardian Belt",
       "required_skill": 145,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        145,
-        165,
-        175,
-        185
-      ],
+      "skill_levels": [145, 165, 175, 185],
       "learned": "item",
       "recipe_items": [
         {
@@ -8107,12 +7322,7 @@
       "name": "Heavy Armor Kit",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        145,
-        155,
-        165
-      ],
+      "skill_levels": [null, 145, 155, 165],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -8144,12 +7354,7 @@
       "name": "Heavy Leather Ammo Pouch",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        145,
-        155,
-        165
-      ],
+      "skill_levels": [null, 145, 155, 165],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -8181,12 +7386,7 @@
       "name": "Heavy Quiver",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        145,
-        155,
-        165
-      ],
+      "skill_levels": [null, 145, 155, 165],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -8218,12 +7418,7 @@
       "name": "Hillman's Cloak",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        145,
-        155,
-        165
-      ],
+      "skill_levels": [null, 145, 155, 165],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -8255,12 +7450,7 @@
       "name": "Hillman's Leather Gloves",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        145,
-        157,
-        170
-      ],
+      "skill_levels": [null, 145, 157, 170],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -8292,12 +7482,7 @@
       "name": "Thick Murloc Armor",
       "required_skill": 145,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        145,
-        165,
-        175,
-        185
-      ],
+      "skill_levels": [145, 165, 175, 185],
       "learned": "item",
       "recipe_items": [
         {
@@ -8347,12 +7532,7 @@
       "name": "Green Whelp Armor",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        170,
-        180,
-        190
-      ],
+      "skill_levels": [150, 170, 180, 190],
       "learned": "item",
       "recipe_items": [
         {
@@ -8397,12 +7577,7 @@
       "name": "Guardian Armor",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        170,
-        180,
-        190
-      ],
+      "skill_levels": [150, 170, 180, 190],
       "learned": "item",
       "recipe_items": [
         {
@@ -8452,12 +7627,7 @@
       "name": "Mender's Leather Belt",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        155,
-        155,
-        155
-      ],
+      "skill_levels": [150, 155, 155, 155],
       "learned": "item",
       "recipe_items": [
         {
@@ -8502,12 +7672,7 @@
       "name": "Prowler's Leather Belt",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        155,
-        155,
-        155
-      ],
+      "skill_levels": [150, 155, 155, 155],
       "learned": "item",
       "recipe_items": [
         {
@@ -8552,12 +7717,7 @@
       "name": "Skirmisher's Leather Belt",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        155,
-        155,
-        155
-      ],
+      "skill_levels": [150, 155, 155, 155],
       "learned": "item",
       "recipe_items": [
         {
@@ -8602,12 +7762,7 @@
       "name": "Skulker's Leather Belt",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        155,
-        155,
-        155
-      ],
+      "skill_levels": [150, 155, 155, 155],
       "learned": "item",
       "recipe_items": [
         {
@@ -8652,12 +7807,7 @@
       "name": "Skycaller's Leather Belt",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        155,
-        155,
-        155
-      ],
+      "skill_levels": [150, 155, 155, 155],
       "learned": "item",
       "recipe_items": [
         {
@@ -8702,12 +7852,7 @@
       "name": "Stalker's Leather Belt",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        155,
-        155,
-        155
-      ],
+      "skill_levels": [150, 155, 155, 155],
       "learned": "item",
       "recipe_items": [
         {
@@ -8752,12 +7897,7 @@
       "name": "Warden's Leather Belt",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        155,
-        155,
-        155
-      ],
+      "skill_levels": [150, 155, 155, 155],
       "learned": "item",
       "recipe_items": [
         {
@@ -8802,12 +7942,7 @@
       "name": "Green Leather Belt",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        155,
-        165,
-        175
-      ],
+      "skill_levels": [null, 155, 165, 175],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -8854,12 +7989,7 @@
       "name": "Guardian Pants",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        155,
-        165,
-        175
-      ],
+      "skill_levels": [null, 155, 165, 175],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -8896,12 +8026,7 @@
       "name": "Gem-studded Leather Belt",
       "required_skill": 160,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        160,
-        180,
-        190,
-        200
-      ],
+      "skill_levels": [160, 180, 190, 200],
       "learned": "item",
       "recipe_items": [
         {
@@ -8959,12 +8084,7 @@
       "name": "Centaur Hoofwarmers",
       "required_skill": 165,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        165,
-        170,
-        175,
-        180
-      ],
+      "skill_levels": [165, 170, 175, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -9004,12 +8124,7 @@
       "name": "Gloves of the Greatfather",
       "required_skill": 165,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        165,
-        185,
-        195,
-        205
-      ],
+      "skill_levels": [165, 185, 195, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -9054,12 +8169,7 @@
       "name": "Green Whelp Bracers",
       "required_skill": 165,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        165,
-        185,
-        195,
-        205
-      ],
+      "skill_levels": [165, 185, 195, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -9104,12 +8214,7 @@
       "name": "Murloc Scale Bracers",
       "required_skill": 165,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        165,
-        185,
-        195,
-        205
-      ],
+      "skill_levels": [165, 185, 195, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -9159,12 +8264,7 @@
       "name": "Barbaric Shoulders",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        170,
-        180,
-        190
-      ],
+      "skill_levels": [null, 170, 180, 190],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -9201,12 +8301,7 @@
       "name": "Dusky Leather Armor",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        170,
-        180,
-        190
-      ],
+      "skill_levels": [null, 170, 180, 190],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -9243,12 +8338,7 @@
       "name": "Guardian Leather Bracers",
       "required_skill": 170,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        170,
-        190,
-        200,
-        210
-      ],
+      "skill_levels": [170, 190, 200, 210],
       "learned": "item",
       "recipe_items": [
         {
@@ -9293,12 +8383,7 @@
       "name": "Azure Gustwoven Hood",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        185,
-        187,
-        190
-      ],
+      "skill_levels": [175, 185, 187, 190],
       "learned": "item",
       "recipe_items": [
         {
@@ -9348,12 +8433,7 @@
       "name": "Azure Gustwoven Spaulders",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        185,
-        187,
-        190
-      ],
+      "skill_levels": [175, 185, 187, 190],
       "learned": "item",
       "recipe_items": [
         {
@@ -9403,12 +8483,7 @@
       "name": "Azure Windraveled Cover",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        185,
-        187,
-        190
-      ],
+      "skill_levels": [175, 185, 187, 190],
       "learned": "item",
       "recipe_items": [
         {
@@ -9458,12 +8533,7 @@
       "name": "Azure Windraveled Drapes",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        185,
-        187,
-        190
-      ],
+      "skill_levels": [175, 185, 187, 190],
       "learned": "item",
       "recipe_items": [
         {
@@ -9513,12 +8583,7 @@
       "name": "Barbaric Belt",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        195,
-        205,
-        215
-      ],
+      "skill_levels": [175, 195, 205, 215],
       "learned": "item",
       "recipe_items": [
         {
@@ -9578,12 +8643,7 @@
       "name": "Cloudy Gustwoven Hood",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        185,
-        187,
-        190
-      ],
+      "skill_levels": [175, 185, 187, 190],
       "learned": "item",
       "recipe_items": [
         {
@@ -9633,12 +8693,7 @@
       "name": "Cloudy Gustwoven Spaulders",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        185,
-        187,
-        190
-      ],
+      "skill_levels": [175, 185, 187, 190],
       "learned": "item",
       "recipe_items": [
         {
@@ -9688,12 +8743,7 @@
       "name": "Cloudy Windraveled Cover",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        185,
-        187,
-        190
-      ],
+      "skill_levels": [175, 185, 187, 190],
       "learned": "item",
       "recipe_items": [
         {
@@ -9743,12 +8793,7 @@
       "name": "Cloudy Windraveled Drapes",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        185,
-        187,
-        190
-      ],
+      "skill_levels": [175, 185, 187, 190],
       "learned": "item",
       "recipe_items": [
         {
@@ -9798,12 +8843,7 @@
       "name": "Comfortable Leather Hat",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        195,
-        205,
-        215
-      ],
+      "skill_levels": [175, 195, 205, 215],
       "learned": "item",
       "recipe_items": [
         {
@@ -9848,12 +8888,7 @@
       "name": "Cured Thick Hide",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        175,
-        175,
-        175
-      ],
+      "skill_levels": [null, 175, 175, 175],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -9885,12 +8920,7 @@
       "name": "Dusky Boots",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        195,
-        205,
-        215
-      ],
+      "skill_levels": [175, 195, 205, 215],
       "learned": "item",
       "recipe_items": [
         {
@@ -9940,12 +8970,7 @@
       "name": "Frost Leather Cloak",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        175,
-        185,
-        195
-      ],
+      "skill_levels": [null, 175, 185, 195],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -9987,12 +9012,7 @@
       "name": "Green Leather Bracers",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        175,
-        185,
-        195
-      ],
+      "skill_levels": [null, 175, 185, 195],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -10034,12 +9054,7 @@
       "name": "Mender's Leather Gloves",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        195,
-        205,
-        215
-      ],
+      "skill_levels": [175, 195, 205, 215],
       "learned": "item",
       "recipe_items": [
         {
@@ -10099,12 +9114,7 @@
       "name": "Prowler's Leather Gloves",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        195,
-        205,
-        215
-      ],
+      "skill_levels": [175, 195, 205, 215],
       "learned": "item",
       "recipe_items": [
         {
@@ -10164,12 +9174,7 @@
       "name": "Shadowskin Gloves",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        185,
-        195,
-        205
-      ],
+      "skill_levels": [175, 185, 195, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -10232,12 +9237,7 @@
       "name": "Skirmisher's Leather Gloves",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        195,
-        205,
-        215
-      ],
+      "skill_levels": [175, 195, 205, 215],
       "learned": "item",
       "recipe_items": [
         {
@@ -10297,12 +9297,7 @@
       "name": "Skulker's Leather Gloves",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        195,
-        205,
-        215
-      ],
+      "skill_levels": [175, 195, 205, 215],
       "learned": "item",
       "recipe_items": [
         {
@@ -10362,12 +9357,7 @@
       "name": "Skycaller's Leather Gloves",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        195,
-        205,
-        215
-      ],
+      "skill_levels": [175, 195, 205, 215],
       "learned": "item",
       "recipe_items": [
         {
@@ -10427,12 +9417,7 @@
       "name": "Stalker's Leather Gloves",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        195,
-        205,
-        215
-      ],
+      "skill_levels": [175, 195, 205, 215],
       "learned": "item",
       "recipe_items": [
         {
@@ -10492,12 +9477,7 @@
       "name": "Swift Boots",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        195,
-        205,
-        215
-      ],
+      "skill_levels": [175, 195, 205, 215],
       "learned": "item",
       "recipe_items": [
         {
@@ -10547,12 +9527,7 @@
       "name": "Thick Leather",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        175,
-        177,
-        180
-      ],
+      "skill_levels": [null, 175, 177, 180],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -10579,12 +9554,7 @@
       "name": "Warden's Leather Gloves",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        195,
-        205,
-        215
-      ],
+      "skill_levels": [175, 195, 205, 215],
       "learned": "item",
       "recipe_items": [
         {
@@ -10644,12 +9614,7 @@
       "name": "Dusky Bracers",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        180,
-        190,
-        200
-      ],
+      "skill_levels": [null, 180, 190, 200],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -10686,12 +9651,7 @@
       "name": "Turtle Scale Gloves",
       "required_skill": 180,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        180,
-        200,
-        210,
-        220
-      ],
+      "skill_levels": [180, 200, 210, 220],
       "learned": "item",
       "recipe_items": [
         {
@@ -10736,12 +9696,7 @@
       "name": "Barbaric Harness",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        185,
-        195,
-        205
-      ],
+      "skill_levels": [null, 185, 195, 205],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -10778,12 +9733,7 @@
       "name": "Forceful Thick Armor Kit",
       "required_skill": 185,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        185,
-        205,
-        215,
-        225
-      ],
+      "skill_levels": [185, 205, 215, 225],
       "learned": "item",
       "recipe_items": [
         {
@@ -10828,12 +9778,7 @@
       "name": "Guardian Gloves",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        185,
-        195,
-        205
-      ],
+      "skill_levels": [null, 185, 195, 205],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -10870,12 +9815,7 @@
       "name": "Mystic Thick Armor Kit",
       "required_skill": 185,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        185,
-        205,
-        215,
-        225
-      ],
+      "skill_levels": [185, 205, 215, 225],
       "learned": "item",
       "recipe_items": [
         {
@@ -10920,12 +9860,7 @@
       "name": "Nightscape Shoulders",
       "required_skill": 185,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        185,
-        205,
-        215,
-        225
-      ],
+      "skill_levels": [185, 205, 215, 225],
       "learned": "item",
       "recipe_items": [
         {
@@ -10970,12 +9905,7 @@
       "name": "Big Voodoo Robe",
       "required_skill": 190,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        190,
-        210,
-        220,
-        230
-      ],
+      "skill_levels": [190, 210, 220, 230],
       "learned": "item",
       "recipe_items": [
         {
@@ -11020,12 +9950,7 @@
       "name": "Dusky Belt",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        190,
-        200,
-        210
-      ],
+      "skill_levels": [null, 190, 200, 210],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -11067,12 +9992,7 @@
       "name": "Big Voodoo Mask",
       "required_skill": 195,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        195,
-        215,
-        225,
-        235
-      ],
+      "skill_levels": [195, 215, 225, 235],
       "learned": "item",
       "recipe_items": [
         {
@@ -11117,12 +10037,7 @@
       "name": "Thick Armor Kit",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        195,
-        205,
-        215
-      ],
+      "skill_levels": [null, 195, 205, 215],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -11154,12 +10069,7 @@
       "name": "Tough Scorpid Bracers",
       "required_skill": 195,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        195,
-        215,
-        225,
-        235
-      ],
+      "skill_levels": [195, 215, 225, 235],
       "learned": "item",
       "recipe_items": [
         {
@@ -11207,12 +10117,7 @@
       "name": "Tough Scorpid Breastplate",
       "required_skill": 195,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        195,
-        215,
-        225,
-        235
-      ],
+      "skill_levels": [195, 215, 225, 235],
       "learned": "item",
       "recipe_items": [
         {
@@ -11221,7 +10126,7 @@
           "quality": "uncommon",
           "dropped_by": {
             "npc": "Wastewander Bandit",
-            "drop_chance_pct": 4
+            "drop_chance_pct": 4.0
           },
           "reputation": null
         }
@@ -11260,12 +10165,7 @@
       "name": "Wild Leather Shoulders",
       "required_skill": 195,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        195,
-        215,
-        225,
-        235
-      ],
+      "skill_levels": [195, 215, 225, 235],
       "learned": "item",
       "recipe_items": [
         {
@@ -11310,12 +10210,7 @@
       "name": "Mender's Leather Shoes",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        205,
-        205,
-        205
-      ],
+      "skill_levels": [200, 205, 205, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -11360,12 +10255,7 @@
       "name": "Mender's Mail Boots",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        205,
-        205,
-        205
-      ],
+      "skill_levels": [200, 205, 205, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -11410,12 +10300,7 @@
       "name": "Nightscape Headband",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        200,
-        210,
-        220
-      ],
+      "skill_levels": [null, 200, 210, 220],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -11447,12 +10332,7 @@
       "name": "Nightscape Tunic",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        200,
-        210,
-        220
-      ],
+      "skill_levels": [null, 200, 210, 220],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -11484,12 +10364,7 @@
       "name": "Prowler's Leather Shoes",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        205,
-        205,
-        205
-      ],
+      "skill_levels": [200, 205, 205, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -11534,12 +10409,7 @@
       "name": "Skirmisher's Mail Boots",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        205,
-        205,
-        205
-      ],
+      "skill_levels": [200, 205, 205, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -11584,12 +10454,7 @@
       "name": "Skulker's Leather Shoes",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        205,
-        205,
-        205
-      ],
+      "skill_levels": [200, 205, 205, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -11634,12 +10499,7 @@
       "name": "Skycaller's Leather Shoes",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        205,
-        205,
-        205
-      ],
+      "skill_levels": [200, 205, 205, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -11684,12 +10544,7 @@
       "name": "Skycaller's Mail Boots",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        205,
-        205,
-        205
-      ],
+      "skill_levels": [200, 205, 205, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -11734,12 +10589,7 @@
       "name": "Stalker's Mail Boots",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        205,
-        205,
-        205
-      ],
+      "skill_levels": [200, 205, 205, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -11784,12 +10634,7 @@
       "name": "Tough Scorpid Gloves",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        220,
-        230,
-        240
-      ],
+      "skill_levels": [200, 220, 230, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -11837,12 +10682,7 @@
       "name": "Warden's Leather Shoes",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        205,
-        205,
-        205
-      ],
+      "skill_levels": [200, 205, 205, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -11887,12 +10727,7 @@
       "name": "Wild Leather Helmet",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        220,
-        230,
-        240
-      ],
+      "skill_levels": [200, 220, 230, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -11937,12 +10772,7 @@
       "name": "Wild Leather Vest",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        220,
-        230,
-        240
-      ],
+      "skill_levels": [200, 220, 230, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -11987,12 +10817,7 @@
       "name": "Nightscape Cloak",
       "required_skill": 205,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        205,
-        225,
-        235,
-        245
-      ],
+      "skill_levels": [205, 225, 235, 245],
       "learned": "item",
       "recipe_items": [
         {
@@ -12032,12 +10857,7 @@
       "name": "Turtle Scale Bracers",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        205,
-        215,
-        225
-      ],
+      "skill_levels": [null, 205, 215, 225],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -12074,12 +10894,7 @@
       "name": "Turtle Scale Breastplate",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        205,
-        215,
-        225
-      ],
+      "skill_levels": [null, 205, 215, 225],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -12116,12 +10931,7 @@
       "name": "Mender's Leather Shoulders",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        230,
-        240,
-        250
-      ],
+      "skill_levels": [210, 230, 240, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -12181,12 +10991,7 @@
       "name": "Mender's Mail Shoulders",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        220,
-        230,
-        240
-      ],
+      "skill_levels": [210, 220, 230, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -12246,12 +11051,7 @@
       "name": "Prowler's Leather Shoulders",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        230,
-        240,
-        250
-      ],
+      "skill_levels": [210, 230, 240, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -12311,12 +11111,7 @@
       "name": "Skirmisher's Mail Shoulders",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        220,
-        230,
-        240
-      ],
+      "skill_levels": [210, 220, 230, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -12376,12 +11171,7 @@
       "name": "Skulker's Leather Shoulders",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        230,
-        240,
-        250
-      ],
+      "skill_levels": [210, 230, 240, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -12441,12 +11231,7 @@
       "name": "Skycaller's Leather Shoulders",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        230,
-        240,
-        250
-      ],
+      "skill_levels": [210, 230, 240, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -12506,12 +11291,7 @@
       "name": "Skycaller's Mail Shoulders",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        220,
-        230,
-        240
-      ],
+      "skill_levels": [210, 220, 230, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -12571,12 +11351,7 @@
       "name": "Stalker's Mail Shoulders",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        220,
-        230,
-        240
-      ],
+      "skill_levels": [210, 220, 230, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -12636,12 +11411,7 @@
       "name": "Tough Scorpid Boots",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        230,
-        240,
-        250
-      ],
+      "skill_levels": [210, 230, 240, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -12689,12 +11459,7 @@
       "name": "Warden's Leather Shoulders",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        230,
-        240,
-        250
-      ],
+      "skill_levels": [210, 230, 240, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -12754,12 +11519,7 @@
       "name": "Big Voodoo Cloak",
       "required_skill": 215,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        215,
-        235,
-        245,
-        255
-      ],
+      "skill_levels": [215, 235, 245, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -12804,12 +11564,7 @@
       "name": "Big Voodoo Pants",
       "required_skill": 215,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        215,
-        230,
-        240,
-        250
-      ],
+      "skill_levels": [215, 230, 240, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -12854,12 +11609,7 @@
       "name": "Tough Scorpid Shoulders",
       "required_skill": 215,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        215,
-        235,
-        245,
-        255
-      ],
+      "skill_levels": [215, 235, 245, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -12904,12 +11654,7 @@
       "name": "Dragonscale Gauntlets",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        220,
-        230,
-        240
-      ],
+      "skill_levels": [null, 220, 230, 240],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -12951,12 +11696,7 @@
       "name": "Quickdraw Quiver",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        220,
-        230,
-        240
-      ],
+      "skill_levels": [null, 220, 230, 240],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -12998,12 +11738,7 @@
       "name": "Thick Leather Ammo Pouch",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        220,
-        230,
-        240
-      ],
+      "skill_levels": [null, 220, 230, 240],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -13045,12 +11780,7 @@
       "name": "Tough Scorpid Leggings",
       "required_skill": 220,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        220,
-        240,
-        250,
-        260
-      ],
+      "skill_levels": [220, 240, 250, 260],
       "learned": "item",
       "recipe_items": [
         {
@@ -13098,12 +11828,7 @@
       "name": "Wild Leather Boots",
       "required_skill": 220,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        220,
-        240,
-        250,
-        260
-      ],
+      "skill_levels": [220, 240, 250, 260],
       "learned": "item",
       "recipe_items": [
         {
@@ -13148,12 +11873,7 @@
       "name": "Wolfshead Helm",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        220,
-        230,
-        240
-      ],
+      "skill_levels": [null, 220, 230, 240],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -13200,12 +11920,7 @@
       "name": "Cured Rugged Hide",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        225,
-        230,
-        235
-      ],
+      "skill_levels": [null, 225, 230, 235],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -13237,12 +11952,7 @@
       "name": "Gauntlets of the Sea",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        225,
-        235,
-        245
-      ],
+      "skill_levels": [null, 225, 235, 245],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -13289,12 +11999,7 @@
       "name": "Mender's Leather Bracers",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        245,
-        255,
-        265
-      ],
+      "skill_levels": [225, 245, 255, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -13354,12 +12059,7 @@
       "name": "Mender's Mail Bracers",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        225,
-        232,
-        240
-      ],
+      "skill_levels": [225, 225, 232, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -13419,12 +12119,7 @@
       "name": "Nightscape Pants",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        225,
-        235,
-        245
-      ],
+      "skill_levels": [null, 225, 235, 245],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -13456,12 +12151,7 @@
       "name": "Prowler's Leather Bracers",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        245,
-        255,
-        265
-      ],
+      "skill_levels": [225, 245, 255, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -13521,12 +12211,7 @@
       "name": "Rugged Armor Kit",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        225,
-        235,
-        245
-      ],
+      "skill_levels": [null, 225, 235, 245],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -13553,12 +12238,7 @@
       "name": "Rugged Leather",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        225,
-        225,
-        225
-      ],
+      "skill_levels": [null, 225, 225, 225],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -13585,12 +12265,7 @@
       "name": "Skirmisher's Mail Bracers",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        225,
-        232,
-        240
-      ],
+      "skill_levels": [225, 225, 232, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -13650,12 +12325,7 @@
       "name": "Skulker's Leather Bracers",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        245,
-        255,
-        265
-      ],
+      "skill_levels": [225, 245, 255, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -13715,12 +12385,7 @@
       "name": "Skycaller's Leather Bracers",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        245,
-        255,
-        265
-      ],
+      "skill_levels": [225, 245, 255, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -13780,12 +12445,7 @@
       "name": "Skycaller's Mail Bracers",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        225,
-        232,
-        240
-      ],
+      "skill_levels": [225, 225, 232, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -13845,12 +12505,7 @@
       "name": "Stalker's Mail Bracers",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        225,
-        232,
-        240
-      ],
+      "skill_levels": [225, 225, 232, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -13910,12 +12565,7 @@
       "name": "Tough Scorpid Helm",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        245,
-        255,
-        265
-      ],
+      "skill_levels": [225, 245, 255, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -13960,12 +12610,7 @@
       "name": "Turtle Scale Helm",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        225,
-        235,
-        245
-      ],
+      "skill_levels": [null, 225, 235, 245],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -14002,12 +12647,7 @@
       "name": "Warden's Leather Bracers",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        245,
-        255,
-        265
-      ],
+      "skill_levels": [225, 245, 255, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -14067,12 +12707,7 @@
       "name": "Wild Leather Cloak",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        245,
-        255,
-        265
-      ],
+      "skill_levels": [225, 245, 255, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -14117,12 +12752,7 @@
       "name": "Wild Leather Leggings",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        245,
-        255,
-        265
-      ],
+      "skill_levels": [225, 245, 255, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -14167,12 +12797,7 @@
       "name": "Charged Scorpid Belt",
       "required_skill": 230,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        230,
-        250,
-        260,
-        270
-      ],
+      "skill_levels": [230, 250, 260, 270],
       "learned": "item",
       "recipe_items": [
         {
@@ -14220,12 +12845,7 @@
       "name": "Nightscape Boots",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        230,
-        240,
-        250
-      ],
+      "skill_levels": [null, 230, 240, 250],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -14257,12 +12877,7 @@
       "name": "Supple Scorpid Boots",
       "required_skill": 230,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        230,
-        250,
-        260,
-        270
-      ],
+      "skill_levels": [230, 250, 260, 270],
       "learned": "item",
       "recipe_items": [
         {
@@ -14310,12 +12925,7 @@
       "name": "Turtle Scale Leggings",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        230,
-        240,
-        250
-      ],
+      "skill_levels": [null, 230, 240, 250],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -14352,12 +12962,7 @@
       "name": "Blue Suede Shoes",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        255,
-        265,
-        275
-      ],
+      "skill_levels": [235, 255, 265, 275],
       "learned": "item",
       "recipe_items": [
         {
@@ -14405,12 +13010,7 @@
       "name": "Forceful Rugged Armor Kit",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        235,
-        245,
-        255
-      ],
+      "skill_levels": [235, 235, 245, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -14465,12 +13065,7 @@
       "name": "Green Dragonscale Breastplate",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        255,
-        265,
-        275
-      ],
+      "skill_levels": [235, 255, 265, 275],
       "learned": "item",
       "recipe_items": [
         {
@@ -14518,12 +13113,7 @@
       "name": "Mender's Leather Boots",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        255,
-        265,
-        275
-      ],
+      "skill_levels": [235, 255, 265, 275],
       "learned": "item",
       "recipe_items": [
         {
@@ -14583,12 +13173,7 @@
       "name": "Mender's Mail Sabatons",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        255,
-        265,
-        275
-      ],
+      "skill_levels": [235, 255, 265, 275],
       "learned": "item",
       "recipe_items": [
         {
@@ -14648,12 +13233,7 @@
       "name": "Mystic Rugged Armor Kit",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        235,
-        245,
-        255
-      ],
+      "skill_levels": [235, 235, 245, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -14708,12 +13288,7 @@
       "name": "Prowler's Leather Boots",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        255,
-        265,
-        275
-      ],
+      "skill_levels": [235, 255, 265, 275],
       "learned": "item",
       "recipe_items": [
         {
@@ -14773,12 +13348,7 @@
       "name": "Skirmisher's Mail Sabatons",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        255,
-        265,
-        275
-      ],
+      "skill_levels": [235, 255, 265, 275],
       "learned": "item",
       "recipe_items": [
         {
@@ -14838,12 +13408,7 @@
       "name": "Skulker's Leather Boots",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        255,
-        265,
-        275
-      ],
+      "skill_levels": [235, 255, 265, 275],
       "learned": "item",
       "recipe_items": [
         {
@@ -14903,12 +13468,7 @@
       "name": "Skycaller's Leather Boots",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        255,
-        265,
-        275
-      ],
+      "skill_levels": [235, 255, 265, 275],
       "learned": "item",
       "recipe_items": [
         {
@@ -14968,12 +13528,7 @@
       "name": "Skycaller's Mail Sabatons",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        255,
-        265,
-        275
-      ],
+      "skill_levels": [235, 255, 265, 275],
       "learned": "item",
       "recipe_items": [
         {
@@ -15033,12 +13588,7 @@
       "name": "Stalker's Mail Sabatons",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        255,
-        265,
-        275
-      ],
+      "skill_levels": [235, 255, 265, 275],
       "learned": "item",
       "recipe_items": [
         {
@@ -15098,12 +13648,7 @@
       "name": "Tooled Leather Belt",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        255,
-        265,
-        275
-      ],
+      "skill_levels": [235, 255, 265, 275],
       "learned": "item",
       "recipe_items": [
         {
@@ -15151,12 +13696,7 @@
       "name": "Warden's Leather Boots",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        255,
-        265,
-        275
-      ],
+      "skill_levels": [235, 255, 265, 275],
       "learned": "item",
       "recipe_items": [
         {
@@ -15216,12 +13756,7 @@
       "name": "Wicked Leather Gauntlets",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        255,
-        265,
-        275
-      ],
+      "skill_levels": [235, 255, 265, 275],
       "learned": "item",
       "recipe_items": [
         {
@@ -15266,12 +13801,7 @@
       "name": "Blue Suede Gloves",
       "required_skill": 240,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        240,
-        260,
-        270,
-        280
-      ],
+      "skill_levels": [240, 260, 270, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -15319,12 +13849,7 @@
       "name": "Charged Scorpid Helm",
       "required_skill": 240,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        240,
-        260,
-        270,
-        280
-      ],
+      "skill_levels": [240, 260, 270, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -15377,12 +13902,7 @@
       "name": "Chimeric Gloves",
       "required_skill": 240,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        240,
-        260,
-        270,
-        280
-      ],
+      "skill_levels": [240, 260, 270, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -15427,12 +13947,7 @@
       "name": "Heavy Scorpid Vest",
       "required_skill": 240,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        240,
-        260,
-        270,
-        280
-      ],
+      "skill_levels": [240, 260, 270, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -15480,12 +13995,7 @@
       "name": "Supple Scorpid Leggings",
       "required_skill": 240,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        240,
-        260,
-        270,
-        280
-      ],
+      "skill_levels": [240, 260, 270, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -15533,12 +14043,7 @@
       "name": "Tooled Leather Boots",
       "required_skill": 240,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        240,
-        260,
-        270,
-        280
-      ],
+      "skill_levels": [240, 260, 270, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -15586,12 +14091,7 @@
       "name": "Wicked Leather Bracers",
       "required_skill": 240,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        240,
-        260,
-        270,
-        280
-      ],
+      "skill_levels": [240, 260, 270, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -15636,12 +14136,7 @@
       "name": "Feathered Breastplate",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        245,
-        255,
-        265
-      ],
+      "skill_levels": [null, 245, 255, 265],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -15688,12 +14183,7 @@
       "name": "Green Dragonscale Leggings",
       "required_skill": 245,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        245,
-        265,
-        275,
-        285
-      ],
+      "skill_levels": [245, 265, 275, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -15741,12 +14231,7 @@
       "name": "Helm of Fire",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        245,
-        255,
-        265
-      ],
+      "skill_levels": [null, 245, 255, 265],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -15793,12 +14278,7 @@
       "name": "Ironfeather Shoulders",
       "required_skill": 245,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        245,
-        265,
-        275,
-        285
-      ],
+      "skill_levels": [245, 265, 275, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -15851,12 +14331,7 @@
       "name": "Living Shoulders",
       "required_skill": 245,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        245,
-        265,
-        275,
-        285
-      ],
+      "skill_levels": [245, 265, 275, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -15901,12 +14376,7 @@
       "name": "Runic Leather Gauntlets",
       "required_skill": 245,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        245,
-        265,
-        275,
-        285
-      ],
+      "skill_levels": [245, 265, 275, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -15951,12 +14421,7 @@
       "name": "Volcanic Leggings",
       "required_skill": 245,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        245,
-        265,
-        275,
-        285
-      ],
+      "skill_levels": [245, 265, 275, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -16009,12 +14474,7 @@
       "name": "Wildthorn Mail",
       "required_skill": 245,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        245,
-        265,
-        275,
-        285
-      ],
+      "skill_levels": [245, 265, 275, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -16074,12 +14534,7 @@
       "name": "Charged Scorpid Shoulders",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -16132,12 +14587,7 @@
       "name": "Chimeric Boots",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -16182,12 +14632,7 @@
       "name": "Dragonscale Breastplate",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        250,
-        260,
-        270
-      ],
+      "skill_levels": [null, 250, 260, 270],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -16229,12 +14674,7 @@
       "name": "Frostsaber Boots",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -16279,12 +14719,7 @@
       "name": "Heavy Scorpid Gauntlets",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -16332,12 +14767,7 @@
       "name": "Mender's Leather Gauntlets",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        255,
-        255,
-        255
-      ],
+      "skill_levels": [250, 255, 255, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -16382,12 +14812,7 @@
       "name": "Mender's Leather Waistguard",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -16447,12 +14872,7 @@
       "name": "Mender's Mail Belt",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -16512,12 +14932,7 @@
       "name": "Mender's Mail Gauntlets",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        255,
-        255,
-        255
-      ],
+      "skill_levels": [250, 255, 255, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -16562,12 +14977,7 @@
       "name": "Prowler's Leather Gauntlets",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        255,
-        255,
-        255
-      ],
+      "skill_levels": [250, 255, 255, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -16612,12 +15022,7 @@
       "name": "Prowler's Leather Waistguard",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -16677,12 +15082,7 @@
       "name": "Runic Leather Bracers",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -16735,12 +15135,7 @@
       "name": "Skirmisher's Mail Belt",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -16800,12 +15195,7 @@
       "name": "Skirmisher's Mail Gauntlets",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        255,
-        255,
-        255
-      ],
+      "skill_levels": [250, 255, 255, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -16850,12 +15240,7 @@
       "name": "Skulker's Leather Gauntlets",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        255,
-        255,
-        255
-      ],
+      "skill_levels": [250, 255, 255, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -16900,12 +15285,7 @@
       "name": "Skulker's Leather Waistguard",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -16965,12 +15345,7 @@
       "name": "Skycaller's Leather Gauntlets",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        255,
-        255,
-        255
-      ],
+      "skill_levels": [250, 255, 255, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -17015,12 +15390,7 @@
       "name": "Skycaller's Leather Waistguard",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -17080,12 +15450,7 @@
       "name": "Skycaller's Mail Belt",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -17145,12 +15510,7 @@
       "name": "Skycaller's Mail Gauntlets",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        255,
-        255,
-        255
-      ],
+      "skill_levels": [250, 255, 255, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -17195,12 +15555,7 @@
       "name": "Stalker's Mail Belt",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -17260,12 +15615,7 @@
       "name": "Stalker's Mail Gauntlets",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        255,
-        255,
-        255
-      ],
+      "skill_levels": [250, 255, 255, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -17310,12 +15660,7 @@
       "name": "Stormshroud Pants",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -17365,12 +15710,7 @@
       "name": "Supple Scorpid Bracers",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -17418,12 +15758,7 @@
       "name": "Warbear Harness",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -17475,12 +15810,7 @@
       "name": "Warden's Leather Gauntlets",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        255,
-        255,
-        255
-      ],
+      "skill_levels": [250, 255, 255, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -17525,12 +15855,7 @@
       "name": "Warden's Leather Waistguard",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -17590,12 +15915,7 @@
       "name": "Blue Suede Pants",
       "required_skill": 255,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        255,
-        275,
-        285,
-        295
-      ],
+      "skill_levels": [255, 275, 285, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -17648,12 +15968,7 @@
       "name": "Charged Scorpid Bracers",
       "required_skill": 255,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        255,
-        275,
-        285,
-        295
-      ],
+      "skill_levels": [255, 275, 285, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -17706,12 +16021,7 @@
       "name": "Charged Scorpid Gauntlets",
       "required_skill": 255,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        255,
-        275,
-        285,
-        295
-      ],
+      "skill_levels": [255, 275, 285, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -17764,12 +16074,7 @@
       "name": "Chimeric Leggings",
       "required_skill": 255,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        255,
-        275,
-        285,
-        295
-      ],
+      "skill_levels": [255, 275, 285, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -17814,12 +16119,7 @@
       "name": "Heavy Scorpid Belt",
       "required_skill": 255,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        255,
-        275,
-        285,
-        295
-      ],
+      "skill_levels": [255, 275, 285, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -17864,12 +16164,7 @@
       "name": "Heavy Scorpid Boots",
       "required_skill": 255,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        255,
-        275,
-        285,
-        295
-      ],
+      "skill_levels": [255, 275, 285, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -17917,12 +16212,7 @@
       "name": "Heavy Scorpid Bracers",
       "required_skill": 255,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        255,
-        255,
-        262,
-        270
-      ],
+      "skill_levels": [255, 255, 262, 270],
       "learned": "item",
       "recipe_items": [
         {
@@ -17967,12 +16257,7 @@
       "name": "Runic Leather Belt",
       "required_skill": 255,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        255,
-        275,
-        285,
-        295
-      ],
+      "skill_levels": [255, 275, 285, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -18017,12 +16302,7 @@
       "name": "Supple Scorpid Belt",
       "required_skill": 255,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        255,
-        275,
-        285,
-        295
-      ],
+      "skill_levels": [255, 275, 285, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -18067,12 +16347,7 @@
       "name": "Supple Scorpid Shoulders",
       "required_skill": 255,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        255,
-        275,
-        285,
-        295
-      ],
+      "skill_levels": [255, 275, 285, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -18120,12 +16395,7 @@
       "name": "Tooled Leather Armor",
       "required_skill": 255,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        255,
-        275,
-        285,
-        295
-      ],
+      "skill_levels": [255, 275, 285, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -18180,12 +16450,7 @@
       "name": "Wicked Leather Headband",
       "required_skill": 255,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        255,
-        275,
-        285,
-        295
-      ],
+      "skill_levels": [255, 275, 285, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -18233,12 +16498,7 @@
       "name": "Blue Dragonscale Breastplate",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        280,
-        290,
-        300
-      ],
+      "skill_levels": [260, 280, 290, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -18291,12 +16551,7 @@
       "name": "Blue Suede Shoulders",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        280,
-        290,
-        300
-      ],
+      "skill_levels": [260, 280, 290, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -18344,12 +16599,7 @@
       "name": "Charged Scorpid Vest",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        280,
-        290,
-        300
-      ],
+      "skill_levels": [260, 280, 290, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -18402,12 +16652,7 @@
       "name": "Frostsaber Leggings",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        280,
-        290,
-        300
-      ],
+      "skill_levels": [260, 280, 290, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -18455,12 +16700,7 @@
       "name": "Heavy Scorpid Leggings",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        280,
-        290,
-        300
-      ],
+      "skill_levels": [260, 280, 290, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -18508,12 +16748,7 @@
       "name": "Living Leggings",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        280,
-        290,
-        300
-      ],
+      "skill_levels": [260, 280, 290, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -18566,12 +16801,7 @@
       "name": "Stormshroud Armor",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        280,
-        290,
-        300
-      ],
+      "skill_levels": [260, 280, 290, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -18629,12 +16859,7 @@
       "name": "Supple Scorpid Helm",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        280,
-        290,
-        300
-      ],
+      "skill_levels": [260, 280, 290, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -18682,12 +16907,7 @@
       "name": "Tooled Leather Gauntlets",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        280,
-        290,
-        300
-      ],
+      "skill_levels": [260, 280, 290, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -18735,12 +16955,7 @@
       "name": "Volcanic Breastplate",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        280,
-        290,
-        300
-      ],
+      "skill_levels": [260, 280, 290, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -18793,12 +17008,7 @@
       "name": "Warbear Woolies",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        280,
-        290,
-        300
-      ],
+      "skill_levels": [260, 280, 290, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -18843,12 +17053,7 @@
       "name": "Wicked Leather Boots",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        280,
-        290,
-        300
-      ],
+      "skill_levels": [260, 280, 290, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -18896,12 +17101,7 @@
       "name": "Black Dragonscale Breastplate",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        295,
-        305
-      ],
+      "skill_levels": [265, 285, 295, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -18951,12 +17151,7 @@
       "name": "Blue Suede Armor",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        295,
-        305
-      ],
+      "skill_levels": [265, 285, 295, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -19014,12 +17209,7 @@
       "name": "Chimeric Vest",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        295,
-        305
-      ],
+      "skill_levels": [265, 285, 295, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -19064,12 +17254,7 @@
       "name": "Dawn Treaders",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        295,
-        305
-      ],
+      "skill_levels": [265, 285, 295, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -19124,12 +17309,7 @@
       "name": "Devilsaur Gauntlets",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        295,
-        305
-      ],
+      "skill_levels": [265, 285, 295, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -19177,12 +17357,7 @@
       "name": "Heavy Timbermaw Belt",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        295,
-        305
-      ],
+      "skill_levels": [265, 285, 295, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -19232,12 +17407,7 @@
       "name": "Ironfeather Breastplate",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        295,
-        305
-      ],
+      "skill_levels": [265, 285, 295, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -19295,12 +17465,7 @@
       "name": "Might of the Timbermaw",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        295,
-        305
-      ],
+      "skill_levels": [265, 285, 295, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -19355,12 +17520,7 @@
       "name": "Runic Leather Headband",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        295,
-        305
-      ],
+      "skill_levels": [265, 285, 295, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -19405,12 +17565,7 @@
       "name": "Tooled Leather Crown",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        295,
-        305
-      ],
+      "skill_levels": [265, 285, 295, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -19455,12 +17610,7 @@
       "name": "Wicked Leather Pants",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        295,
-        305
-      ],
+      "skill_levels": [265, 285, 295, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -19510,12 +17660,7 @@
       "name": "Black Dragonscale Shoulders",
       "required_skill": 270,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        270,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [270, 310, 320, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -19573,12 +17718,7 @@
       "name": "Blue Dragonscale Shoulders",
       "required_skill": 270,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        270,
-        290,
-        300,
-        310
-      ],
+      "skill_levels": [270, 290, 300, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -19636,12 +17776,7 @@
       "name": "Blue Suede Belt",
       "required_skill": 270,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        270,
-        290,
-        300,
-        310
-      ],
+      "skill_levels": [270, 290, 300, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -19689,12 +17824,7 @@
       "name": "Charged Scorpid Leggings",
       "required_skill": 270,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        270,
-        290,
-        300,
-        310
-      ],
+      "skill_levels": [270, 290, 300, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -19747,12 +17877,7 @@
       "name": "Frostsaber Gloves",
       "required_skill": 270,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        270,
-        290,
-        300,
-        310
-      ],
+      "skill_levels": [270, 290, 300, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -19800,12 +17925,7 @@
       "name": "Heavy Scorpid Helm",
       "required_skill": 270,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        270,
-        290,
-        300,
-        310
-      ],
+      "skill_levels": [270, 290, 300, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -19855,12 +17975,7 @@
       "name": "Storm Gauntlets",
       "required_skill": 270,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        270,
-        290,
-        300,
-        310
-      ],
+      "skill_levels": [270, 290, 300, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -19915,12 +18030,7 @@
       "name": "Stormshroud Shoulders",
       "required_skill": 270,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        270,
-        290,
-        300,
-        310
-      ],
+      "skill_levels": [270, 290, 300, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -19978,12 +18088,7 @@
       "name": "Supple Scorpid Vest",
       "required_skill": 270,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        270,
-        290,
-        300,
-        310
-      ],
+      "skill_levels": [270, 290, 300, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -20028,12 +18133,7 @@
       "name": "Tooled Leather Bracers",
       "required_skill": 270,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        270,
-        290,
-        300,
-        310
-      ],
+      "skill_levels": [270, 290, 300, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -20081,12 +18181,7 @@
       "name": "Wicked Leather Shoulders",
       "required_skill": 270,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        270,
-        290,
-        300,
-        310
-      ],
+      "skill_levels": [270, 290, 300, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -20139,12 +18234,7 @@
       "name": "Blue Suede Bracers",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        295,
-        305,
-        315
-      ],
+      "skill_levels": [275, 295, 305, 315],
       "learned": "item",
       "recipe_items": [
         {
@@ -20192,12 +18282,7 @@
       "name": "Green Dragonscale Gauntlets",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        275,
-        285,
-        295
-      ],
+      "skill_levels": [null, 275, 285, 295],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -20239,12 +18324,7 @@
       "name": "Runic Leather Pants",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        295,
-        305,
-        315
-      ],
+      "skill_levels": [275, 295, 305, 315],
       "learned": "item",
       "recipe_items": [
         {
@@ -20294,12 +18374,7 @@
       "name": "Tooled Leather Epaulets",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        295,
-        305,
-        315
-      ],
+      "skill_levels": [275, 295, 305, 315],
       "learned": "item",
       "recipe_items": [
         {
@@ -20352,12 +18427,7 @@
       "name": "Wicked Leather Belt",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        295,
-        305,
-        315
-      ],
+      "skill_levels": [275, 295, 305, 315],
       "learned": "item",
       "recipe_items": [
         {
@@ -20405,12 +18475,7 @@
       "name": "Blue Suede Hat",
       "required_skill": 280,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        280,
-        300,
-        310,
-        320
-      ],
+      "skill_levels": [280, 300, 310, 320],
       "learned": "item",
       "recipe_items": [
         {
@@ -20458,12 +18523,7 @@
       "name": "Charged Scorpid Boots",
       "required_skill": 280,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        280,
-        300,
-        310,
-        320
-      ],
+      "skill_levels": [280, 300, 310, 320],
       "learned": "item",
       "recipe_items": [
         {
@@ -20516,12 +18576,7 @@
       "name": "Heavy Scorpid Shoulders",
       "required_skill": 280,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        280,
-        300,
-        310,
-        320
-      ],
+      "skill_levels": [280, 300, 310, 320],
       "learned": "item",
       "recipe_items": [
         {
@@ -20574,12 +18629,7 @@
       "name": "Supple Scorpid Sabatons",
       "required_skill": 280,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        280,
-        300,
-        310,
-        320
-      ],
+      "skill_levels": [280, 300, 310, 320],
       "learned": "item",
       "recipe_items": [
         {
@@ -20627,12 +18677,7 @@
       "name": "Tooled Leather Pants",
       "required_skill": 280,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        280,
-        300,
-        310,
-        320
-      ],
+      "skill_levels": [280, 300, 310, 320],
       "learned": "item",
       "recipe_items": [
         {
@@ -20685,12 +18730,7 @@
       "name": "Volcanic Shoulders",
       "required_skill": 280,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        280,
-        300,
-        310,
-        320
-      ],
+      "skill_levels": [280, 300, 310, 320],
       "learned": "item",
       "recipe_items": [
         {
@@ -20743,12 +18783,7 @@
       "name": "Wicked Leather Armor",
       "required_skill": 280,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        280,
-        300,
-        310,
-        320
-      ],
+      "skill_levels": [280, 300, 310, 320],
       "learned": "item",
       "recipe_items": [
         {
@@ -20806,12 +18841,7 @@
       "name": "Bileblister Claws",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        290,
-        292,
-        295
-      ],
+      "skill_levels": [285, 290, 292, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -20861,12 +18891,7 @@
       "name": "Broodwatcher's Clenchers",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        290,
-        292,
-        295
-      ],
+      "skill_levels": [285, 290, 292, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -20916,12 +18941,7 @@
       "name": "Gordok Ogre Suit",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        285,
-        290,
-        295
-      ],
+      "skill_levels": [null, 285, 290, 295],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -20963,12 +18983,7 @@
       "name": "Hivethrasher's Claws",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        290,
-        292,
-        295
-      ],
+      "skill_levels": [285, 290, 292, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -21018,12 +19033,7 @@
       "name": "Runic Leather Armor",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        305,
-        315,
-        325
-      ],
+      "skill_levels": [285, 305, 315, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -21081,12 +19091,7 @@
       "name": "Runic Leather Shoulders",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        305,
-        315,
-        325
-      ],
+      "skill_levels": [285, 305, 315, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -21144,12 +19149,7 @@
       "name": "Scalegut Clenchers",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        290,
-        292,
-        295
-      ],
+      "skill_levels": [285, 290, 292, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -21249,12 +19249,7 @@
       "name": "Bileblister Girdle",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        295,
-        297,
-        300
-      ],
+      "skill_levels": [290, 295, 297, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -21304,12 +19299,7 @@
       "name": "Black Dragonscale Leggings",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [290, 310, 320, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -21367,12 +19357,7 @@
       "name": "Broodwatcher's Belt",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        295,
-        297,
-        300
-      ],
+      "skill_levels": [290, 295, 297, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -21422,12 +19407,7 @@
       "name": "Devilsaur Leggings",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [290, 310, 320, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -21477,12 +19457,7 @@
       "name": "Frostsaber Tunic",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [290, 310, 320, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -21535,12 +19510,7 @@
       "name": "Girdle of Insight",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [290, 310, 320, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -21590,12 +19560,7 @@
       "name": "Helm of the Great Chief",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        290,
-        300,
-        310
-      ],
+      "skill_levels": [290, 290, 300, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -21655,12 +19620,7 @@
       "name": "Hivethrasher's Girdle",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        295,
-        297,
-        300
-      ],
+      "skill_levels": [290, 295, 297, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -21710,12 +19670,7 @@
       "name": "Living Breastplate",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [290, 310, 320, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -21773,12 +19728,7 @@
       "name": "Mongoose Boots",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [290, 310, 320, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -21833,12 +19783,7 @@
       "name": "Red Dragonscale Breastplate",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [290, 310, 320, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -21886,12 +19831,7 @@
       "name": "Scalegut Belt",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        295,
-        297,
-        300
-      ],
+      "skill_levels": [290, 295, 297, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -21941,12 +19881,7 @@
       "name": "Stormshroud Gloves",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [290, 310, 320, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -22001,12 +19936,7 @@
       "name": "Swift Flight Bracers",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [290, 310, 320, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -22061,12 +19991,7 @@
       "name": "Bileblister Boots",
       "required_skill": 295,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        295,
-        295,
-        297,
-        300
-      ],
+      "skill_levels": [295, 295, 297, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -22116,12 +20041,7 @@
       "name": "Broodwatcher's Treaders",
       "required_skill": 295,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        295,
-        295,
-        297,
-        300
-      ],
+      "skill_levels": [295, 295, 297, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -22171,12 +20091,7 @@
       "name": "Corehound Boots",
       "required_skill": 295,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        295,
-        315,
-        325,
-        335
-      ],
+      "skill_levels": [295, 315, 325, 335],
       "learned": "item",
       "recipe_items": [
         {
@@ -22226,12 +20141,7 @@
       "name": "Golden Mantle of the Dawn",
       "required_skill": 295,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        295,
-        315,
-        325,
-        335
-      ],
+      "skill_levels": [295, 315, 325, 335],
       "learned": "item",
       "recipe_items": [
         {
@@ -22293,12 +20203,7 @@
       "name": "Heavy Timbermaw Boots",
       "required_skill": 295,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        295,
-        300,
-        310,
-        320
-      ],
+      "skill_levels": [295, 300, 310, 320],
       "learned": "item",
       "recipe_items": [
         {
@@ -22348,12 +20253,7 @@
       "name": "Hivethrasher's Boots",
       "required_skill": 295,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        295,
-        295,
-        297,
-        300
-      ],
+      "skill_levels": [295, 295, 297, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -22403,12 +20303,7 @@
       "name": "Invulnerable Mail",
       "required_skill": 295,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        295,
-        295,
-        302,
-        310
-      ],
+      "skill_levels": [295, 295, 302, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -22468,12 +20363,7 @@
       "name": "Scalegut Treaders",
       "required_skill": 295,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        295,
-        295,
-        297,
-        300
-      ],
+      "skill_levels": [295, 295, 297, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -22523,12 +20413,7 @@
       "name": "Timbermaw Brawlers",
       "required_skill": 295,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        295,
-        315,
-        325,
-        335
-      ],
+      "skill_levels": [295, 315, 325, 335],
       "learned": "item",
       "recipe_items": [
         {
@@ -22583,12 +20468,7 @@
       "name": "Black Dragonscale Boots",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -22643,12 +20523,7 @@
       "name": "Black Dragonscale Helm",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -22716,12 +20591,7 @@
       "name": "Blood Tiger Breastplate",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -22771,12 +20641,7 @@
       "name": "Blood Tiger Shoulders",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -22826,12 +20691,7 @@
       "name": "Blue Dragonscale Helm",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -22896,12 +20756,7 @@
       "name": "Chromatic Cloak",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -22961,12 +20816,7 @@
       "name": "Chromatic Gauntlets",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -23026,12 +20876,7 @@
       "name": "Core Armor Kit",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -23071,12 +20916,7 @@
       "name": "Corehound Belt",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -23131,12 +20971,7 @@
       "name": "Dawn Armor",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -23204,12 +21039,7 @@
       "name": "Elderwild Pants",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        317,
-        325
-      ],
+      "skill_levels": [300, 310, 317, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -23254,12 +21084,7 @@
       "name": "Elderwild Waistcord",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        317,
-        325
-      ],
+      "skill_levels": [300, 310, 317, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -23304,12 +21129,7 @@
       "name": "Eternity Pauldrons",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        317,
-        325
-      ],
+      "skill_levels": [300, 310, 317, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -23354,12 +21174,7 @@
       "name": "Hide of the Wild",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -23419,12 +21234,7 @@
       "name": "Ironfeather Leggings",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -23492,12 +21302,7 @@
       "name": "Lava Belt",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -23542,12 +21347,7 @@
       "name": "Living Crown",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -23615,12 +21415,7 @@
       "name": "Molten Belt",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -23675,12 +21470,7 @@
       "name": "Molten Helm",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -23730,12 +21520,7 @@
       "name": "Mourning Handguards",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        317,
-        325
-      ],
+      "skill_levels": [300, 310, 317, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -23780,12 +21565,7 @@
       "name": "Outlaw's Collar",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        317,
-        325
-      ],
+      "skill_levels": [300, 310, 317, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -23830,12 +21610,7 @@
       "name": "Primal Batskin Bracers",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -23885,12 +21660,7 @@
       "name": "Primal Batskin Gloves",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -23940,12 +21710,7 @@
       "name": "Primal Batskin Jerkin",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -23995,12 +21760,7 @@
       "name": "Pristine Scorpid Leggings",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -24068,12 +21828,7 @@
       "name": "Red Dragonscale Leggings",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -24141,12 +21896,7 @@
       "name": "Shifting Cloak",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -24206,12 +21956,7 @@
       "name": "Spiritcaller Boots",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        325,
-        330
-      ],
+      "skill_levels": [300, 320, 325, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -24261,12 +22006,7 @@
       "name": "Spiritcaller Gloves",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        325,
-        330
-      ],
+      "skill_levels": [300, 320, 325, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -24316,12 +22056,7 @@
       "name": "Spiritcaller Kilt",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        325,
-        330
-      ],
+      "skill_levels": [300, 320, 325, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -24371,12 +22106,7 @@
       "name": "Spiritcaller Mantle",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        325,
-        330
-      ],
+      "skill_levels": [300, 320, 325, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -24426,12 +22156,7 @@
       "name": "Timbermaw Tunic",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -24499,12 +22224,7 @@
       "name": "Tranquil Wristguards",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        317,
-        325
-      ],
+      "skill_levels": [300, 310, 317, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -24549,12 +22269,7 @@
       "name": "Warbear Helm",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -24617,12 +22332,7 @@
       "name": "Wild Leather Armor Kit",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        317,
-        325
-      ],
+      "skill_levels": [300, 310, 317, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -24662,12 +22372,7 @@
       "name": "Spitfire Gauntlets",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        305,
-        315,
-        325
-      ],
+      "skill_levels": [null, 305, 315, 325],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -24709,12 +22414,7 @@
       "name": "Blue Dragonscale Leggings",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [null, 310, 320, 330],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -24756,12 +22456,7 @@
       "name": "Sandstalker Bracers",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [null, 310, 320, 330],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -24798,12 +22493,7 @@
       "name": "Sandstalker Breastplate",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [null, 310, 320, 330],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -24845,12 +22535,7 @@
       "name": "Sandstalker Gauntlets",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [null, 310, 320, 330],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -24892,12 +22577,7 @@
       "name": "Spitfire Bracers",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [null, 310, 320, 330],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -24934,12 +22614,7 @@
       "name": "Spitfire Breastplate",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [null, 310, 320, 330],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -24981,12 +22656,7 @@
       "name": "Bramblewood Belt",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [null, 320, 330, 340],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -25023,12 +22693,7 @@
       "name": "Bramblewood Boots",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [null, 320, 330, 340],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -25070,12 +22735,7 @@
       "name": "Bramblewood Helm",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [null, 320, 330, 340],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -25117,12 +22777,7 @@
       "name": "Dreamscale Breastplate",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [null, 320, 330, 340],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -25169,12 +22824,7 @@
       "name": "Icy Scale Bracers",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [null, 320, 330, 340],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -25221,12 +22871,7 @@
       "name": "Icy Scale Breastplate",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [null, 320, 330, 340],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -25273,12 +22918,7 @@
       "name": "Icy Scale Gauntlets",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [null, 320, 330, 340],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -25325,12 +22965,7 @@
       "name": "Onyxia Scale Breastplate",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [null, 320, 330, 340],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -25372,12 +23007,7 @@
       "name": "Onyxia Scale Cloak",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [null, 320, 330, 340],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -25414,12 +23044,7 @@
       "name": "Polar Bracers",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [null, 320, 330, 340],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -25466,12 +23091,7 @@
       "name": "Polar Gloves",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [null, 320, 330, 340],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -25518,12 +23138,7 @@
       "name": "Polar Tunic",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [null, 320, 330, 340],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -25659,7 +23274,9 @@
     "The client does not record the skill a trainer recipe needs, so trainer recipes show \"?\" for their orange threshold. Recipes taught by an item show the item's required skill.",
     "Trainers, their locations and training costs are not researched.",
     "Which recipe items are sold by vendors (and for how much) is not on the tooltip API. Drop sources are listed where Wowhead gives one.",
-    "A few recipes without a recipe item are taught by quests, not trainers; the client does not say which."
+    "A few recipes without a recipe item are taught by quests, not trainers; the client does not say which.",
+    "Whether the Dragonscale, Elemental and Tribal specialisations still exist in Forever, and which patterns they gate, is not known.",
+    "Which reputation each new reputation pattern needs is shown only where the recipe item tooltip states it."
   ],
   "fetched": "2026-12-05",
   "recipes_build": "1.60.1.71309"

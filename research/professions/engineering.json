@@ -610,12 +610,7 @@
       "name": "Crafted Light Shot",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        30,
-        45,
-        60
-      ],
+      "skill_levels": [1, 30, 45, 60],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -647,12 +642,7 @@
       "name": "Rough Blasting Powder",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        20,
-        30,
-        40
-      ],
+      "skill_levels": [1, 20, 30, 40],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -679,12 +669,7 @@
       "name": "Rough Dynamite",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        30,
-        45,
-        60
-      ],
+      "skill_levels": [1, 30, 45, 60],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -716,12 +701,7 @@
       "name": "SAF-T Dynamite",
       "required_skill": 25,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        25,
-        25,
-        30,
-        35
-      ],
+      "skill_levels": [25, 25, 30, 35],
       "learned": "item",
       "recipe_items": [
         {
@@ -761,12 +741,7 @@
       "name": "SAF-T Tabs",
       "required_skill": 25,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        25,
-        25,
-        27,
-        30
-      ],
+      "skill_levels": [25, 25, 27, 30],
       "learned": "item",
       "recipe_items": [
         {
@@ -806,12 +781,7 @@
       "name": "Handful of Copper Bolts",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        45,
-        52,
-        60
-      ],
+      "skill_levels": [null, 45, 52, 60],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -838,12 +808,7 @@
       "name": "SAF-T Copper Bomb",
       "required_skill": 55,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        55,
-        55,
-        60,
-        65
-      ],
+      "skill_levels": [55, 55, 60, 65],
       "learned": "item",
       "recipe_items": [
         {
@@ -898,12 +863,7 @@
       "name": "Rough Copper Bomb",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        60,
-        75,
-        90
-      ],
+      "skill_levels": [null, 60, 75, 90],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -945,12 +905,7 @@
       "name": "Harvester Override Signalcaster",
       "required_skill": 65,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        65,
-        65,
-        72,
-        80
-      ],
+      "skill_levels": [65, 65, 72, 80],
       "learned": "item",
       "recipe_items": [
         {
@@ -998,12 +953,7 @@
       "name": "Arclight Spanner",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        70,
-        80,
-        90
-      ],
+      "skill_levels": [null, 70, 80, 90],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1030,12 +980,7 @@
       "name": "Mechanical Squirrel",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        105,
-        120,
-        135
-      ],
+      "skill_levels": [75, 105, 120, 135],
       "learned": "item",
       "recipe_items": [
         {
@@ -1085,12 +1030,7 @@
       "name": "Copper Tube",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        80,
-        95,
-        110
-      ],
+      "skill_levels": [null, 80, 95, 110],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1122,12 +1062,7 @@
       "name": "Rough Boomstick",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        80,
-        95,
-        110
-      ],
+      "skill_levels": [null, 80, 95, 110],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1164,12 +1099,7 @@
       "name": "Coarse Blasting Powder",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        85,
-        90,
-        95
-      ],
+      "skill_levels": [null, 85, 90, 95],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1196,12 +1126,7 @@
       "name": "Crafted Heavy Shot",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        85,
-        90,
-        95
-      ],
+      "skill_levels": [null, 85, 90, 95],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1233,12 +1158,7 @@
       "name": "Satchel of Copper Bombs",
       "required_skill": 85,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        85,
-        90,
-        92,
-        95
-      ],
+      "skill_levels": [85, 90, 92, 95],
       "learned": "item",
       "recipe_items": [
         {
@@ -1283,12 +1203,7 @@
       "name": "Coarse Dynamite",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        90,
-        97,
-        105
-      ],
+      "skill_levels": [null, 90, 97, 105],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1320,12 +1235,7 @@
       "name": "Crude Scope",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        90,
-        105,
-        120
-      ],
+      "skill_levels": [null, 90, 105, 120],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1362,12 +1272,7 @@
       "name": "Copper Modulator",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        95,
-        110,
-        125
-      ],
+      "skill_levels": [null, 95, 110, 125],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1404,12 +1309,7 @@
       "name": "EZ-Thro Dynamite",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        115,
-        122,
-        130
-      ],
+      "skill_levels": [100, 115, 122, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -1454,12 +1354,7 @@
       "name": "EZ-Thro Wrap",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        100,
-        102,
-        105
-      ],
+      "skill_levels": [100, 100, 102, 105],
       "learned": "item",
       "recipe_items": [
         {
@@ -1499,12 +1394,7 @@
       "name": "Small Seaforium Charge",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        130,
-        145,
-        160
-      ],
+      "skill_levels": [100, 130, 145, 160],
       "learned": "item",
       "recipe_items": [
         {
@@ -1554,12 +1444,7 @@
       "name": "Bronze Tube",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        105,
-        130,
-        155
-      ],
+      "skill_levels": [null, 105, 130, 155],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1591,12 +1476,7 @@
       "name": "Large Copper Bomb",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        105,
-        130,
-        155
-      ],
+      "skill_levels": [null, 105, 130, 155],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1633,12 +1513,7 @@
       "name": "Silver Contact",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        110,
-        125,
-        140
-      ],
+      "skill_levels": [null, 110, 125, 140],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1665,12 +1540,7 @@
       "name": "Practice Lock",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        115,
-        122,
-        130
-      ],
+      "skill_levels": [null, 115, 122, 130],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1707,12 +1577,7 @@
       "name": "Target Dummy",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        115,
-        130,
-        145
-      ],
+      "skill_levels": [null, 115, 130, 145],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1754,12 +1619,7 @@
       "name": "Lovingly Crafted Boomstick",
       "required_skill": 120,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        120,
-        145,
-        157,
-        170
-      ],
+      "skill_levels": [120, 145, 157, 170],
       "learned": "item",
       "recipe_items": [
         {
@@ -1809,12 +1669,7 @@
       "name": "Shadow Goggles",
       "required_skill": 120,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        120,
-        145,
-        157,
-        170
-      ],
+      "skill_levels": [120, 145, 157, 170],
       "learned": "item",
       "recipe_items": [
         {
@@ -1854,12 +1709,7 @@
       "name": "Small Bronze Bomb",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        120,
-        145,
-        170
-      ],
+      "skill_levels": [null, 120, 145, 170],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1901,12 +1751,7 @@
       "name": "Crafted Solid Shot",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        125,
-        135,
-        145
-      ],
+      "skill_levels": [null, 125, 135, 145],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1938,12 +1783,7 @@
       "name": "Flame Deflector",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        125,
-        150,
-        175
-      ],
+      "skill_levels": [125, 125, 150, 175],
       "learned": "item",
       "recipe_items": [
         {
@@ -1986,12 +1826,7 @@
       "name": "Gnomish Universal Remote",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        150,
-        162,
-        175
-      ],
+      "skill_levels": [125, 150, 162, 175],
       "learned": "item",
       "recipe_items": [
         {
@@ -2046,12 +1881,7 @@
       "name": "Heavy Blasting Powder",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        125,
-        135,
-        145
-      ],
+      "skill_levels": [null, 125, 135, 145],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2078,12 +1908,7 @@
       "name": "Heavy Dynamite",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        125,
-        135,
-        145
-      ],
+      "skill_levels": [null, 125, 135, 145],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2115,12 +1940,7 @@
       "name": "Small Blue Rocket",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        125,
-        137,
-        150
-      ],
+      "skill_levels": [125, 125, 137, 150],
       "learned": "item",
       "recipe_items": [
         {
@@ -2160,12 +1980,7 @@
       "name": "Small Green Rocket",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        125,
-        137,
-        150
-      ],
+      "skill_levels": [125, 125, 137, 150],
       "learned": "item",
       "recipe_items": [
         {
@@ -2205,12 +2020,7 @@
       "name": "Small Purple Rocket",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        125,
-        137,
-        150
-      ],
+      "skill_levels": [125, 125, 137, 150],
       "learned": "item",
       "recipe_items": [
         {
@@ -2250,12 +2060,7 @@
       "name": "Small Red Rocket",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        125,
-        137,
-        150
-      ],
+      "skill_levels": [125, 125, 137, 150],
       "learned": "item",
       "recipe_items": [
         {
@@ -2295,12 +2100,7 @@
       "name": "Small White Rocket",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        125,
-        137,
-        150
-      ],
+      "skill_levels": [125, 125, 137, 150],
       "learned": "item",
       "recipe_items": [
         {
@@ -2340,12 +2140,7 @@
       "name": "Small Yellow Rocket",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        125,
-        137,
-        150
-      ],
+      "skill_levels": [125, 125, 137, 150],
       "learned": "item",
       "recipe_items": [
         {
@@ -2385,12 +2180,7 @@
       "name": "Whirring Bronze Gizmo",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        125,
-        150,
-        175
-      ],
+      "skill_levels": [null, 125, 150, 175],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2422,12 +2212,7 @@
       "name": "Deadly Blunderbuss",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        130,
-        142,
-        155
-      ],
+      "skill_levels": [null, 130, 142, 155],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2469,12 +2254,7 @@
       "name": "EZ-Thro Copper Bomb XL",
       "required_skill": 130,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        130,
-        130,
-        155,
-        180
-      ],
+      "skill_levels": [130, 130, 155, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -2524,12 +2304,7 @@
       "name": "Flying Tiger Goggles",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        130,
-        145,
-        160
-      ],
+      "skill_levels": [null, 130, 145, 160],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2561,12 +2336,7 @@
       "name": "Goblin Rocket Boots",
       "required_skill": 130,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        130,
-        245,
-        255,
-        265
-      ],
+      "skill_levels": [130, 245, 255, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -2624,12 +2394,7 @@
       "name": "Sandpaper",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        130,
-        142,
-        155
-      ],
+      "skill_levels": [null, 130, 142, 155],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2661,12 +2426,7 @@
       "name": "Standard Scope",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        135,
-        147,
-        160
-      ],
+      "skill_levels": [null, 135, 147, 160],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2698,12 +2458,7 @@
       "name": "Big Bronze Bomb",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        140,
-        165,
-        190
-      ],
+      "skill_levels": [null, 140, 165, 190],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2740,12 +2495,7 @@
       "name": "Hoof-Shaped Foot Pedal",
       "required_skill": 140,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        140,
-        150,
-        155,
-        160
-      ],
+      "skill_levels": [140, 150, 155, 160],
       "learned": "item",
       "recipe_items": [
         {
@@ -2800,12 +2550,7 @@
       "name": "Minor Recombobulator",
       "required_skill": 140,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        140,
-        165,
-        177,
-        190
-      ],
+      "skill_levels": [140, 165, 177, 190],
       "learned": "item",
       "recipe_items": [
         {
@@ -2855,12 +2600,7 @@
       "name": "Bronze Framework",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        145,
-        170,
-        195
-      ],
+      "skill_levels": [null, 145, 170, 195],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2897,12 +2637,7 @@
       "name": "Moonsight Rifle",
       "required_skill": 145,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        145,
-        170,
-        182,
-        195
-      ],
+      "skill_levels": [145, 170, 182, 195],
       "learned": "item",
       "recipe_items": [
         {
@@ -2952,12 +2687,7 @@
       "name": "No Slip SAF-T Padding",
       "required_skill": 145,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        145,
-        145,
-        147,
-        150
-      ],
+      "skill_levels": [145, 145, 147, 150],
       "learned": "item",
       "recipe_items": [
         {
@@ -2997,12 +2727,7 @@
       "name": "SAF-T Bronze Bomb",
       "required_skill": 145,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        145,
-        145,
-        170,
-        195
-      ],
+      "skill_levels": [145, 145, 170, 195],
       "learned": "item",
       "recipe_items": [
         {
@@ -3060,12 +2785,7 @@
       "name": "Aquadynamic Fish Attractor",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        150,
-        160,
-        170
-      ],
+      "skill_levels": [null, 150, 160, 170],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3102,12 +2822,7 @@
       "name": "Blue Firework",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        150,
-        162,
-        175
-      ],
+      "skill_levels": [150, 150, 162, 175],
       "learned": "item",
       "recipe_items": [
         {
@@ -3147,12 +2862,7 @@
       "name": "Gold Power Core",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        150,
-        170,
-        190
-      ],
+      "skill_levels": [null, 150, 170, 190],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3179,12 +2889,7 @@
       "name": "Green Firework",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        150,
-        162,
-        175
-      ],
+      "skill_levels": [150, 150, 162, 175],
       "learned": "item",
       "recipe_items": [
         {
@@ -3224,12 +2929,7 @@
       "name": "Red Firework",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        150,
-        162,
-        175
-      ],
+      "skill_levels": [150, 150, 162, 175],
       "learned": "item",
       "recipe_items": [
         {
@@ -3269,12 +2969,7 @@
       "name": "SAF-T Jumbo Dynamite",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        150,
-        160,
-        170
-      ],
+      "skill_levels": [150, 150, 160, 170],
       "learned": "item",
       "recipe_items": [
         {
@@ -3319,12 +3014,7 @@
       "name": "Ice Deflector",
       "required_skill": 155,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        155,
-        175,
-        185,
-        195
-      ],
+      "skill_levels": [155, 175, 185, 195],
       "learned": "item",
       "recipe_items": [
         {
@@ -3364,12 +3054,7 @@
       "name": "Silver-plated Shotgun",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        155,
-        167,
-        180
-      ],
+      "skill_levels": [null, 155, 167, 180],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3411,12 +3096,7 @@
       "name": "Discombobulator Ray",
       "required_skill": 160,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        160,
-        180,
-        190,
-        200
-      ],
+      "skill_levels": [160, 180, 190, 200],
       "learned": "item",
       "recipe_items": [
         {
@@ -3469,12 +3149,7 @@
       "name": "Iron Strut",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        160,
-        170,
-        180
-      ],
+      "skill_levels": [null, 160, 170, 180],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3501,12 +3176,7 @@
       "name": "Ornate Spyglass",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        160,
-        172,
-        185
-      ],
+      "skill_levels": [null, 160, 172, 185],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3548,12 +3218,7 @@
       "name": "Goblin Jumper Cables",
       "required_skill": 165,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        165,
-        165,
-        182,
-        200
-      ],
+      "skill_levels": [165, 165, 182, 200],
       "learned": "item",
       "recipe_items": [
         {
@@ -3616,12 +3281,7 @@
       "name": "Portable Bronze Mortar",
       "required_skill": 165,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        165,
-        185,
-        195,
-        205
-      ],
+      "skill_levels": [165, 185, 195, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -3671,12 +3331,7 @@
       "name": "Satchel of Bronze Bombs",
       "required_skill": 165,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        165,
-        170,
-        172,
-        175
-      ],
+      "skill_levels": [165, 170, 172, 175],
       "learned": "item",
       "recipe_items": [
         {
@@ -3721,12 +3376,7 @@
       "name": "Gyrochronatom",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        170,
-        190,
-        210
-      ],
+      "skill_levels": [null, 170, 190, 210],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3758,12 +3408,7 @@
       "name": "Bright-Eye Goggles",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        195,
-        205,
-        215
-      ],
+      "skill_levels": [175, 195, 205, 215],
       "learned": "item",
       "recipe_items": [
         {
@@ -3803,12 +3448,7 @@
       "name": "Clanking Cord",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        180,
-        182,
-        185
-      ],
+      "skill_levels": [175, 180, 182, 185],
       "learned": "item",
       "recipe_items": [
         {
@@ -3853,12 +3493,7 @@
       "name": "Compact Harvest Reaper Kit",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        175,
-        195,
-        215
-      ],
+      "skill_levels": [null, 175, 195, 215],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3900,12 +3535,7 @@
       "name": "Explosive Sheep",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        175,
-        187,
-        200
-      ],
+      "skill_levels": [null, 175, 187, 200],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3947,12 +3577,7 @@
       "name": "Gizmo Girdle",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        180,
-        182,
-        185
-      ],
+      "skill_levels": [175, 180, 182, 185],
       "learned": "item",
       "recipe_items": [
         {
@@ -3997,12 +3622,7 @@
       "name": "Green Tinted Goggles",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        175,
-        187,
-        200
-      ],
+      "skill_levels": [null, 175, 187, 200],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4039,12 +3659,7 @@
       "name": "Gyromatic Micro-Adjustor",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        175,
-        195,
-        215
-      ],
+      "skill_levels": [null, 175, 195, 215],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4071,12 +3686,7 @@
       "name": "Iron Grenade",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        175,
-        195,
-        215
-      ],
+      "skill_levels": [null, 175, 195, 215],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4113,12 +3723,7 @@
       "name": "Large Blue Rocket",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        175,
-        187,
-        200
-      ],
+      "skill_levels": [175, 175, 187, 200],
       "learned": "item",
       "recipe_items": [
         {
@@ -4158,12 +3763,7 @@
       "name": "Large Green Rocket",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        175,
-        187,
-        200
-      ],
+      "skill_levels": [175, 175, 187, 200],
       "learned": "item",
       "recipe_items": [
         {
@@ -4203,12 +3803,7 @@
       "name": "Large Purple Rocket",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        175,
-        187,
-        200
-      ],
+      "skill_levels": [175, 175, 187, 200],
       "learned": "item",
       "recipe_items": [
         {
@@ -4248,12 +3843,7 @@
       "name": "Large Red Rocket",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        175,
-        187,
-        200
-      ],
+      "skill_levels": [175, 175, 187, 200],
       "learned": "item",
       "recipe_items": [
         {
@@ -4293,12 +3883,7 @@
       "name": "Large White Rocket",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        175,
-        187,
-        200
-      ],
+      "skill_levels": [175, 175, 187, 200],
       "learned": "item",
       "recipe_items": [
         {
@@ -4338,12 +3923,7 @@
       "name": "Large Yellow Rocket",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        175,
-        187,
-        200
-      ],
+      "skill_levels": [175, 175, 187, 200],
       "learned": "item",
       "recipe_items": [
         {
@@ -4383,12 +3963,7 @@
       "name": "SAF-T Bell",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        175,
-        177,
-        180
-      ],
+      "skill_levels": [175, 175, 177, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -4428,12 +4003,7 @@
       "name": "Shafety Sheep",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        200,
-        212,
-        225
-      ],
+      "skill_levels": [175, 200, 212, 225],
       "learned": "item",
       "recipe_items": [
         {
@@ -4491,12 +4061,7 @@
       "name": "Solid Blasting Powder",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        175,
-        185,
-        195
-      ],
+      "skill_levels": [null, 175, 185, 195],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4523,12 +4088,7 @@
       "name": "Solid Dynamite",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        175,
-        185,
-        195
-      ],
+      "skill_levels": [null, 175, 185, 195],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4560,12 +4120,7 @@
       "name": "Whimsical Waistwrap",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        180,
-        182,
-        185
-      ],
+      "skill_levels": [175, 180, 182, 185],
       "learned": "item",
       "recipe_items": [
         {
@@ -4610,12 +4165,7 @@
       "name": "Accurate Scope",
       "required_skill": 180,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        180,
-        200,
-        210,
-        220
-      ],
+      "skill_levels": [180, 200, 210, 220],
       "learned": "item",
       "recipe_items": [
         {
@@ -4660,12 +4210,7 @@
       "name": "Advanced Target Dummy",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        185,
-        205,
-        225
-      ],
+      "skill_levels": [null, 185, 205, 225],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4707,12 +4252,7 @@
       "name": "Craftsman's Monocle",
       "required_skill": 185,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        185,
-        205,
-        215,
-        225
-      ],
+      "skill_levels": [185, 205, 215, 225],
       "learned": "item",
       "recipe_items": [
         {
@@ -4752,12 +4292,7 @@
       "name": "Flash Bomb",
       "required_skill": 185,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        185,
-        185,
-        205,
-        225
-      ],
+      "skill_levels": [185, 185, 205, 225],
       "learned": "item",
       "recipe_items": [
         {
@@ -4805,12 +4340,7 @@
       "name": "Big Iron Bomb",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        190,
-        210,
-        230
-      ],
+      "skill_levels": [null, 190, 210, 230],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4847,12 +4377,7 @@
       "name": "Centaur Banner Deployment Device",
       "required_skill": 190,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        190,
-        190,
-        197,
-        205
-      ],
+      "skill_levels": [190, 190, 197, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -4902,12 +4427,7 @@
       "name": "EZ-Thro Bronze Mortar",
       "required_skill": 190,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        190,
-        210,
-        220,
-        230
-      ],
+      "skill_levels": [190, 210, 220, 230],
       "learned": "item",
       "recipe_items": [
         {
@@ -4965,12 +4485,7 @@
       "name": "EZ-Thro Fireproof Fuse",
       "required_skill": 190,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        190,
-        190,
-        192,
-        195
-      ],
+      "skill_levels": [190, 190, 192, 195],
       "learned": "item",
       "recipe_items": [
         {
@@ -5010,12 +4525,7 @@
       "name": "Snowmaster 9000",
       "required_skill": 190,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        190,
-        190,
-        210,
-        230
-      ],
+      "skill_levels": [190, 190, 210, 230],
       "learned": "item",
       "recipe_items": [
         {
@@ -5065,12 +4575,7 @@
       "name": "Goblin Land Mine",
       "required_skill": 195,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        195,
-        215,
-        225,
-        235
-      ],
+      "skill_levels": [195, 215, 225, 235],
       "learned": "item",
       "recipe_items": [
         {
@@ -5115,12 +4620,7 @@
       "name": "Mithril Tube",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        195,
-        215,
-        235
-      ],
+      "skill_levels": [null, 195, 215, 235],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5147,12 +4647,7 @@
       "name": "Bent Goggles",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        205,
-        207,
-        210
-      ],
+      "skill_levels": [200, 205, 207, 210],
       "learned": "item",
       "recipe_items": [
         {
@@ -5197,12 +4692,7 @@
       "name": "Dented Goggles",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        205,
-        207,
-        210
-      ],
+      "skill_levels": [200, 205, 207, 210],
       "learned": "item",
       "recipe_items": [
         {
@@ -5247,12 +4737,7 @@
       "name": "EZ-Thro Dynamite II",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        200,
-        210,
-        220
-      ],
+      "skill_levels": [200, 200, 210, 220],
       "learned": "item",
       "recipe_items": [
         {
@@ -5297,12 +4782,7 @@
       "name": "EZ-Thro Grenade",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        200,
-        220,
-        240
-      ],
+      "skill_levels": [200, 200, 220, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -5355,12 +4835,7 @@
       "name": "Floppy Goggles",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        205,
-        207,
-        210
-      ],
+      "skill_levels": [200, 205, 207, 210],
       "learned": "item",
       "recipe_items": [
         {
@@ -5405,12 +4880,7 @@
       "name": "Gnomish Cloaking Device",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        220,
-        230,
-        240
-      ],
+      "skill_levels": [200, 220, 230, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -5465,12 +4935,7 @@
       "name": "Large Seaforium Charge",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        200,
-        220,
-        240
-      ],
+      "skill_levels": [200, 200, 220, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -5515,12 +4980,7 @@
       "name": "Mechanical Dragonling",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        220,
-        230,
-        240
-      ],
+      "skill_levels": [200, 220, 230, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -5578,12 +5038,7 @@
       "name": "Mechanical Repair Kit",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        200,
-        220,
-        240
-      ],
+      "skill_levels": [null, 200, 220, 240],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5620,12 +5075,7 @@
       "name": "Stuckbutton Goggles",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        205,
-        207,
-        210
-      ],
+      "skill_levels": [200, 205, 207, 210],
       "learned": "item",
       "recipe_items": [
         {
@@ -5670,12 +5120,7 @@
       "name": "Unstable Trigger",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        200,
-        220,
-        240
-      ],
+      "skill_levels": [null, 200, 220, 240],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5712,12 +5157,7 @@
       "name": "Goblin Mining Helmet",
       "required_skill": 205,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        205,
-        225,
-        235,
-        245
-      ],
+      "skill_levels": [205, 225, 235, 245],
       "learned": "item",
       "recipe_items": [
         {
@@ -5762,12 +5202,7 @@
       "name": "Goblin Rocket Fuel Recipe",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        205,
-        205,
-        205
-      ],
+      "skill_levels": [null, 205, 205, 205],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5799,12 +5234,7 @@
       "name": "Goblin Sapper Charge",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        205,
-        225,
-        245
-      ],
+      "skill_levels": [null, 205, 225, 245],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5841,12 +5271,7 @@
       "name": "Inlaid Mithril Cylinder Plans",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        205,
-        205,
-        205
-      ],
+      "skill_levels": [null, 205, 205, 205],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5878,12 +5303,7 @@
       "name": "Lil' Smoky",
       "required_skill": 205,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        205,
-        205,
-        205,
-        205
-      ],
+      "skill_levels": [205, 205, 205, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -5938,12 +5358,7 @@
       "name": "Mobile Alarm",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        205,
-        225,
-        245
-      ],
+      "skill_levels": [null, 205, 225, 245],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5980,12 +5395,7 @@
       "name": "Pet Bombling",
       "required_skill": 205,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        205,
-        205,
-        207,
-        210
-      ],
+      "skill_levels": [205, 205, 207, 210],
       "learned": "item",
       "recipe_items": [
         {
@@ -6035,12 +5445,7 @@
       "name": "Deadly Scope",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        230,
-        240,
-        250
-      ],
+      "skill_levels": [210, 230, 240, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -6085,12 +5490,7 @@
       "name": "Explosive Arrow",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        210,
-        230,
-        250
-      ],
+      "skill_levels": [null, 210, 230, 250],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -6127,12 +5527,7 @@
       "name": "Hi-Impact Mithril Slugs",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        210,
-        230,
-        250
-      ],
+      "skill_levels": [null, 210, 230, 250],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -6164,12 +5559,7 @@
       "name": "Mithril Casing",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        215,
-        235,
-        255
-      ],
+      "skill_levels": [null, 215, 235, 255],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -6196,12 +5586,7 @@
       "name": "Mithril Frag Bomb",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        215,
-        235,
-        255
-      ],
+      "skill_levels": [null, 215, 235, 255],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -6238,12 +5623,7 @@
       "name": "SAF-T Bomb",
       "required_skill": 215,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        215,
-        215,
-        230,
-        245
-      ],
+      "skill_levels": [215, 215, 230, 245],
       "learned": "item",
       "recipe_items": [
         {
@@ -6296,12 +5676,7 @@
       "name": "SAF-T Casing",
       "required_skill": 215,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        215,
-        215,
-        217,
-        220
-      ],
+      "skill_levels": [215, 215, 217, 220],
       "learned": "item",
       "recipe_items": [
         {
@@ -6344,12 +5719,7 @@
       "name": "Catseye Ultra Goggles",
       "required_skill": 220,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        220,
-        240,
-        250,
-        260
-      ],
+      "skill_levels": [220, 240, 250, 260],
       "learned": "item",
       "recipe_items": [
         {
@@ -6394,12 +5764,7 @@
       "name": "Mithril Heavy-bore Rifle",
       "required_skill": 220,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        220,
-        240,
-        250,
-        260
-      ],
+      "skill_levels": [220, 240, 250, 260],
       "learned": "item",
       "recipe_items": [
         {
@@ -6454,12 +5819,7 @@
       "name": "Blue Rocket Cluster",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        225,
-        237,
-        250
-      ],
+      "skill_levels": [225, 225, 237, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -6499,12 +5859,7 @@
       "name": "Compact Critter Carrier",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        230,
-        232,
-        235
-      ],
+      "skill_levels": [225, 230, 232, 235],
       "learned": "item",
       "recipe_items": [
         {
@@ -6554,12 +5909,7 @@
       "name": "Emergency Field Cloak",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        245,
-        255,
-        265
-      ],
+      "skill_levels": [225, 245, 255, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -6599,12 +5949,7 @@
       "name": "Fire Goggles",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        225,
-        235,
-        245
-      ],
+      "skill_levels": [null, 225, 235, 245],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -6646,12 +5991,7 @@
       "name": "Firework Launcher",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        245,
-        255,
-        265
-      ],
+      "skill_levels": [225, 245, 255, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -6701,12 +6041,7 @@
       "name": "Gnomish Shrink Ray",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        225,
-        235,
-        245
-      ],
+      "skill_levels": [null, 225, 235, 245],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -6753,12 +6088,7 @@
       "name": "Goblin Construction Helmet",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        225,
-        235,
-        245
-      ],
+      "skill_levels": [null, 225, 235, 245],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -6795,12 +6125,7 @@
       "name": "Goblin Mortar",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        225,
-        235,
-        245
-      ],
+      "skill_levels": [null, 225, 235, 245],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -6847,12 +6172,7 @@
       "name": "Green Rocket Cluster",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        225,
-        237,
-        250
-      ],
+      "skill_levels": [225, 225, 237, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -6892,12 +6212,7 @@
       "name": "Mithril Blunderbuss",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        225,
-        235,
-        245
-      ],
+      "skill_levels": [null, 225, 235, 245],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -6944,12 +6259,7 @@
       "name": "Parachute Cloak",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        245,
-        255,
-        265
-      ],
+      "skill_levels": [225, 245, 255, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -6999,12 +6309,7 @@
       "name": "Purple Rocket Cluster",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        225,
-        237,
-        250
-      ],
+      "skill_levels": [225, 225, 237, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -7044,12 +6349,7 @@
       "name": "Red Rocket Cluster",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        225,
-        237,
-        250
-      ],
+      "skill_levels": [225, 225, 237, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -7089,12 +6389,7 @@
       "name": "Spellpower Goggles Xtreme",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        245,
-        255,
-        265
-      ],
+      "skill_levels": [225, 245, 255, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -7134,12 +6429,7 @@
       "name": "White Rocket Cluster",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        225,
-        237,
-        250
-      ],
+      "skill_levels": [225, 225, 237, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -7179,12 +6469,7 @@
       "name": "Yellow Rocket Cluster",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        225,
-        237,
-        250
-      ],
+      "skill_levels": [225, 225, 237, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -7224,12 +6509,7 @@
       "name": "Deepdive Helmet",
       "required_skill": 230,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        230,
-        250,
-        260,
-        270
-      ],
+      "skill_levels": [230, 250, 260, 270],
       "learned": "item",
       "recipe_items": [
         {
@@ -7284,12 +6564,7 @@
       "name": "Gnomish Goggles",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        230,
-        240,
-        250
-      ],
+      "skill_levels": [null, 230, 240, 250],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -7336,12 +6611,7 @@
       "name": "Gnomish Net-o-Matic Projector",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        230,
-        240,
-        250
-      ],
+      "skill_levels": [null, 230, 240, 250],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -7388,12 +6658,7 @@
       "name": "Goblin Bomb Dispenser",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        230,
-        250,
-        270
-      ],
+      "skill_levels": [null, 230, 250, 270],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -7440,12 +6705,7 @@
       "name": "Satchel of Iron Bombs",
       "required_skill": 230,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        230,
-        235,
-        237,
-        240
-      ],
+      "skill_levels": [230, 235, 237, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -7490,12 +6750,7 @@
       "name": "Gnomish Harm Prevention Belt",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        235,
-        245,
-        255
-      ],
+      "skill_levels": [null, 235, 245, 255],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -7542,12 +6797,7 @@
       "name": "Hi-Explosive Bomb",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        235,
-        255,
-        275
-      ],
+      "skill_levels": [null, 235, 255, 275],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -7584,12 +6834,7 @@
       "name": "The Big One",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        235,
-        255,
-        275
-      ],
+      "skill_levels": [null, 235, 255, 275],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -7631,12 +6876,7 @@
       "name": "EZ-Thro Tru-Trigger",
       "required_skill": 240,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        240,
-        240,
-        242,
-        245
-      ],
+      "skill_levels": [240, 240, 242, 245],
       "learned": "item",
       "recipe_items": [
         {
@@ -7679,12 +6919,7 @@
       "name": "Sniper Scope",
       "required_skill": 240,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        240,
-        260,
-        270,
-        280
-      ],
+      "skill_levels": [240, 260, 270, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -7729,12 +6964,7 @@
       "name": "Tru-Trigger Frag Bomb",
       "required_skill": 240,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        240,
-        240,
-        260,
-        280
-      ],
+      "skill_levels": [240, 240, 260, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -7743,7 +6973,7 @@
           "quality": "common",
           "dropped_by": {
             "npc": "Dunemaul Brute",
-            "drop_chance_pct": 1
+            "drop_chance_pct": 1.0
           },
           "reputation": null
         }
@@ -7787,12 +7017,7 @@
       "name": "Gnomish Rocket Boots",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        245,
-        255,
-        265
-      ],
+      "skill_levels": [null, 245, 255, 265],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -7839,12 +7064,7 @@
       "name": "Mithril Gyro-Shot",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        245,
-        265,
-        285
-      ],
+      "skill_levels": [null, 245, 265, 285],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -7876,12 +7096,7 @@
       "name": "Dense Blasting Powder",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        250,
-        255,
-        260
-      ],
+      "skill_levels": [null, 250, 255, 260],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -7908,12 +7123,7 @@
       "name": "Dense Dynamite",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        250,
-        260,
-        270
-      ],
+      "skill_levels": [null, 250, 260, 270],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -7945,12 +7155,7 @@
       "name": "Gnomish Army Knife",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        250,
-        252,
-        255
-      ],
+      "skill_levels": [250, 250, 252, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -7995,12 +7200,7 @@
       "name": "Gnomish Battle Chicken",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        250,
-        260,
-        270
-      ],
+      "skill_levels": [null, 250, 260, 270],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -8052,12 +7252,7 @@
       "name": "Mithril Mechanical Dragonling",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -8120,12 +7315,7 @@
       "name": "Rose Colored Goggles",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        250,
-        260,
-        270
-      ],
+      "skill_levels": [null, 250, 260, 270],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -8157,12 +7347,7 @@
       "name": "SAF-T Disposable Parachute",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [250, 270, 280, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -8202,12 +7387,7 @@
       "name": "Snake Burst Firework",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        250,
-        260,
-        270
-      ],
+      "skill_levels": [250, 250, 260, 270],
       "learned": "item",
       "recipe_items": [
         {
@@ -8252,12 +7432,7 @@
       "name": "Gnomish Mind Control Cap",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        255,
-        265,
-        275
-      ],
+      "skill_levels": [null, 255, 265, 275],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -8304,12 +7479,7 @@
       "name": "Gnomish Death Ray",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        260,
-        270,
-        280
-      ],
+      "skill_levels": [null, 260, 270, 280],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -8356,12 +7526,7 @@
       "name": "Goblin Dragon Gun",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        260,
-        270,
-        280
-      ],
+      "skill_levels": [null, 260, 270, 280],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -8408,12 +7573,7 @@
       "name": "Gyrofreeze Ice Reflector",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        280,
-        290,
-        300
-      ],
+      "skill_levels": [260, 280, 290, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -8473,12 +7633,7 @@
       "name": "Thorium Grenade",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        280,
-        290,
-        300
-      ],
+      "skill_levels": [260, 280, 290, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -8528,12 +7683,7 @@
       "name": "Thorium Rifle",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        280,
-        290,
-        300
-      ],
+      "skill_levels": [260, 280, 290, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -8588,12 +7738,7 @@
       "name": "Thorium Widget",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        280,
-        290,
-        300
-      ],
+      "skill_levels": [260, 280, 290, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -8633,12 +7778,7 @@
       "name": "Truesilver Transformer",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        270,
-        275,
-        280
-      ],
+      "skill_levels": [260, 270, 275, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -8683,12 +7823,7 @@
       "name": "Unsanctified Grenade",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        280,
-        290,
-        300
-      ],
+      "skill_levels": [260, 280, 290, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -8741,12 +7876,7 @@
       "name": "World Enlarger",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        260,
-        265,
-        270
-      ],
+      "skill_levels": [260, 260, 265, 270],
       "learned": "item",
       "recipe_items": [
         {
@@ -8804,12 +7934,7 @@
       "name": "Alarm-O-Bot",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        275,
-        280,
-        285
-      ],
+      "skill_levels": [265, 275, 280, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -8867,12 +7992,7 @@
       "name": "Goblin Jumper Cables XL",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        295,
-        305
-      ],
+      "skill_levels": [265, 285, 295, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -8930,12 +8050,7 @@
       "name": "Goblin Rocket Helmet",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        265,
-        275,
-        285
-      ],
+      "skill_levels": [null, 265, 275, 285],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -8977,12 +8092,7 @@
       "name": "Green Lens",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        265,
-        275,
-        285
-      ],
+      "skill_levels": [null, 265, 275, 285],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -9029,12 +8139,7 @@
       "name": "Lifelike Mechanical Toad",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        295,
-        305
-      ],
+      "skill_levels": [265, 285, 295, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -9084,12 +8189,7 @@
       "name": "Salt Shaker",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        270,
-        280,
-        290
-      ],
+      "skill_levels": [null, 270, 280, 290],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -9131,12 +8231,7 @@
       "name": "Spellpower Goggles Xtreme Plus",
       "required_skill": 270,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        270,
-        290,
-        300,
-        310
-      ],
+      "skill_levels": [270, 290, 300, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -9189,12 +8284,7 @@
       "name": "Dark Iron Rifle",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        295,
-        305,
-        315
-      ],
+      "skill_levels": [275, 295, 305, 315],
       "learned": "item",
       "recipe_items": [
         {
@@ -9257,12 +8347,7 @@
       "name": "Firework Cluster Launcher",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        295,
-        305,
-        315
-      ],
+      "skill_levels": [275, 295, 305, 315],
       "learned": "item",
       "recipe_items": [
         {
@@ -9312,12 +8397,7 @@
       "name": "Large Blue Rocket Cluster",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        280,
-        285
-      ],
+      "skill_levels": [275, 275, 280, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -9357,12 +8437,7 @@
       "name": "Large Green Rocket Cluster",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        280,
-        285
-      ],
+      "skill_levels": [275, 275, 280, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -9402,12 +8477,7 @@
       "name": "Large Purple Rocket Cluster",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        280,
-        285
-      ],
+      "skill_levels": [275, 275, 280, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -9447,12 +8517,7 @@
       "name": "Large Red Rocket Cluster",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        280,
-        285
-      ],
+      "skill_levels": [275, 275, 280, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -9492,12 +8557,7 @@
       "name": "Large White Rocket Cluster",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        280,
-        285
-      ],
+      "skill_levels": [275, 275, 280, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -9537,12 +8597,7 @@
       "name": "Large Yellow Rocket Cluster",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        280,
-        285
-      ],
+      "skill_levels": [275, 275, 280, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -9582,12 +8637,7 @@
       "name": "Loot-A-Rang",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        277,
-        280
-      ],
+      "skill_levels": [275, 275, 277, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -9627,12 +8677,7 @@
       "name": "Major Recombobulator",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        285,
-        290,
-        295
-      ],
+      "skill_levels": [275, 285, 290, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -9677,12 +8722,7 @@
       "name": "Masterwork Target Dummy",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        295,
-        305,
-        315
-      ],
+      "skill_levels": [275, 295, 305, 315],
       "learned": "item",
       "recipe_items": [
         {
@@ -9742,12 +8782,7 @@
       "name": "Powerful Seaforium Charge",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        285,
-        295
-      ],
+      "skill_levels": [275, 275, 285, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -9800,12 +8835,7 @@
       "name": "SAF-T Clever Dynamite",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        285,
-        295
-      ],
+      "skill_levels": [275, 275, 285, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -9853,12 +8883,7 @@
       "name": "SAF-T Tube",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        277,
-        280
-      ],
+      "skill_levels": [275, 275, 277, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -9901,12 +8926,7 @@
       "name": "Steam Tonk Controller",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        295,
-        305,
-        315
-      ],
+      "skill_levels": [275, 295, 305, 315],
       "learned": "item",
       "recipe_items": [
         {
@@ -9951,12 +8971,7 @@
       "name": "Thorium Tube",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        295,
-        305,
-        315
-      ],
+      "skill_levels": [275, 295, 305, 315],
       "learned": "item",
       "recipe_items": [
         {
@@ -9991,12 +9006,7 @@
       "name": "Dark Iron Bomb",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        305,
-        315,
-        325
-      ],
+      "skill_levels": [285, 305, 315, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -10049,12 +9059,7 @@
       "name": "Delicate Arcanite Converter",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        305,
-        315,
-        325
-      ],
+      "skill_levels": [285, 305, 315, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -10094,12 +9099,7 @@
       "name": "Dimensional Ripper - Everlook",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        285,
-        295,
-        305
-      ],
+      "skill_levels": [null, 285, 295, 305],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -10146,12 +9146,7 @@
       "name": "EZ-Thro Shell",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        285,
-        287,
-        290
-      ],
+      "skill_levels": [285, 285, 287, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -10194,12 +9189,7 @@
       "name": "EZ-Thro Thorium Grenade",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        285,
-        295,
-        305
-      ],
+      "skill_levels": [285, 285, 295, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -10257,12 +9247,7 @@
       "name": "Satchel of Dark Iron Bombs",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        290,
-        292,
-        295
-      ],
+      "skill_levels": [285, 290, 292, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -10307,12 +9292,7 @@
       "name": "Thorium Shells",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        305,
-        315,
-        325
-      ],
+      "skill_levels": [285, 305, 315, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -10352,12 +9332,7 @@
       "name": "Ultrasafe Transporter - Gadgetzan",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        285,
-        295,
-        305
-      ],
+      "skill_levels": [null, 285, 295, 305],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -10409,12 +9384,7 @@
       "name": "Hyper-Radiant Flame Reflector",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [290, 310, 320, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -10472,12 +9442,7 @@
       "name": "Master Engineer's Goggles",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [290, 310, 320, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -10525,12 +9490,7 @@
       "name": "Voice Amplification Modulator",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [290, 310, 320, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -10583,12 +9543,7 @@
       "name": "Arcane Bomb",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -10633,12 +9588,7 @@
       "name": "Arcanite Dragonling",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -10701,12 +9651,7 @@
       "name": "Biznicks 247x128 Accurascope",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -10761,12 +9706,7 @@
       "name": "Bloodvine Goggles",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -10821,12 +9761,7 @@
       "name": "Bloodvine Lens",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -10881,12 +9816,7 @@
       "name": "Core Marksman Rifle",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -10941,12 +9871,7 @@
       "name": "Dimensional Transporter - Mt. Hyjal",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -11001,12 +9926,7 @@
       "name": "EZ and SAF Field Transporter: Mt. Hyjal",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -11054,12 +9974,7 @@
       "name": "EZ-Thro Dark Bomb",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -11117,12 +10032,7 @@
       "name": "EZ-Thro Field Transporter: Gadgetzan",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -11165,12 +10075,7 @@
       "name": "EZ-Thro Magnetic Displacer",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -11210,12 +10115,7 @@
       "name": "EZ-Thro Mana Bomb",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -11268,12 +10168,7 @@
       "name": "Field Repair Bot 74A",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -11328,12 +10223,7 @@
       "name": "Flawless Arcanite Rifle",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -11396,12 +10286,7 @@
       "name": "Force Reactive Disk",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -11456,12 +10341,7 @@
       "name": "Gnomish Poultryizer",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -11511,12 +10391,7 @@
       "name": "Gnomish Weather Machine",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -11571,12 +10446,7 @@
       "name": "Hyper Deluxe Sniper Rifle Mk XVII",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        317,
-        325
-      ],
+      "skill_levels": [300, 310, 317, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -11626,12 +10496,7 @@
       "name": "SAF-T Emergency Ripper: Everlook",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -11674,12 +10539,7 @@
       "name": "SAF-T Nitro Boosts",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -11719,12 +10579,7 @@
       "name": "SAF-T Teleport",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -11764,12 +10619,7 @@
       "name": "SAF-T Ultra Precision Scope",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        317,
-        325
-      ],
+      "skill_levels": [300, 310, 317, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -11809,12 +10659,7 @@
       "name": "Stealthman 52",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -11869,12 +10714,7 @@
       "name": "Swiftfeather Arrow",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        315,
-        320
-      ],
+      "skill_levels": [300, 310, 315, 320],
       "learned": "item",
       "recipe_items": [
         {
@@ -11919,12 +10759,7 @@
       "name": "Swiftstrike Shot",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        315,
-        320
-      ],
+      "skill_levels": [300, 310, 315, 320],
       "learned": "item",
       "recipe_items": [
         {
@@ -11969,12 +10804,7 @@
       "name": "Ultra-Flash Shadow Reflector",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -12037,12 +10867,7 @@
       "name": "Ultralight Goblin Glider",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -12092,12 +10917,7 @@
       "name": "Ultrasafe Rechargeable Battery",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [300, 320, 330, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -12157,12 +10977,7 @@
       "name": "Tranquil Mechanical Yeti",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        320,
-        330,
-        340
-      ],
+      "skill_levels": [null, 320, 330, 340],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -12293,7 +11108,8 @@
     "The client does not record the skill a trainer recipe needs, so trainer recipes show \"?\" for their orange threshold. Recipes taught by an item show the item's required skill.",
     "Trainers, their locations and training costs are not researched.",
     "Which recipe items are sold by vendors (and for how much) is not on the tooltip API. Drop sources are listed where Wowhead gives one.",
-    "A few recipes without a recipe item are taught by quests, not trainers; the client does not say which."
+    "A few recipes without a recipe item are taught by quests, not trainers; the client does not say which.",
+    "Whether the Gnomish and Goblin Engineering specialisations still exist in Forever, and which schematics they gate, is not known."
   ],
   "fetched": "2026-12-05",
   "recipes_build": "1.60.1.71309"

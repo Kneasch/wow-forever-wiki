@@ -171,12 +171,7 @@
       "name": "Elixir of Minor Defense",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        55,
-        75,
-        95
-      ],
+      "skill_levels": [1, 55, 75, 95],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -213,12 +208,7 @@
       "name": "Elixir of Minor Force",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        10,
-        12,
-        15
-      ],
+      "skill_levels": [1, 10, 12, 15],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -250,12 +240,7 @@
       "name": "Minor Arcane Elixir",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        10,
-        12,
-        15
-      ],
+      "skill_levels": [1, 10, 12, 15],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -287,12 +272,7 @@
       "name": "Elixir of Minor Spirit",
       "required_skill": 15,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        15,
-        20,
-        22,
-        25
-      ],
+      "skill_levels": [15, 20, 22, 25],
       "learned": "item",
       "recipe_items": [
         {
@@ -337,12 +317,7 @@
       "name": "Minor Mageblood Elixir",
       "required_skill": 25,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        25,
-        30,
-        32,
-        35
-      ],
+      "skill_levels": [25, 30, 32, 35],
       "learned": "item",
       "recipe_items": [
         {
@@ -382,12 +357,7 @@
       "name": "Minor Mender's Potion",
       "required_skill": 30,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        30,
-        35,
-        37,
-        40
-      ],
+      "skill_levels": [30, 35, 37, 40],
       "learned": "item",
       "recipe_items": [
         {
@@ -432,12 +402,7 @@
       "name": "Minor Spellblasting Potion",
       "required_skill": 35,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        35,
-        40,
-        42,
-        45
-      ],
+      "skill_levels": [35, 40, 42, 45],
       "learned": "item",
       "recipe_items": [
         {
@@ -482,12 +447,7 @@
       "name": "Minor Frenzy Potion",
       "required_skill": 40,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        40,
-        45,
-        47,
-        50
-      ],
+      "skill_levels": [40, 45, 47, 50],
       "learned": "item",
       "recipe_items": [
         {
@@ -532,12 +492,7 @@
       "name": "Minor Rejuvenation Potion",
       "required_skill": 40,
       "skill_basis": "client",
-      "skill_levels": [
-        40,
-        70,
-        90,
-        110
-      ],
+      "skill_levels": [40, 70, 90, 110],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -574,12 +529,7 @@
       "name": "Minor Cleric's Elixir",
       "required_skill": 45,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        45,
-        50,
-        52,
-        55
-      ],
+      "skill_levels": [45, 50, 52, 55],
       "learned": "item",
       "recipe_items": [
         {
@@ -624,12 +574,7 @@
       "name": "Cerulean Dye",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        50,
-        70,
-        90
-      ],
+      "skill_levels": [null, 50, 70, 90],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -661,12 +606,7 @@
       "name": "Elixir of Minor Agility",
       "required_skill": 50,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        50,
-        80,
-        100,
-        120
-      ],
+      "skill_levels": [50, 80, 100, 120],
       "learned": "item",
       "recipe_items": [
         {
@@ -711,12 +651,7 @@
       "name": "Elixir of Minor Fortitude",
       "required_skill": 50,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        50,
-        80,
-        100,
-        120
-      ],
+      "skill_levels": [50, 80, 100, 120],
       "learned": "item",
       "recipe_items": [
         {
@@ -761,12 +696,7 @@
       "name": "Minor Discolored Healing Potion",
       "required_skill": 50,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        50,
-        55,
-        75,
-        95
-      ],
+      "skill_levels": [50, 55, 75, 95],
       "learned": "item",
       "recipe_items": [
         {
@@ -811,12 +741,7 @@
       "name": "Sulfuric Acid",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        50,
-        70,
-        90
-      ],
+      "skill_levels": [null, 50, 70, 90],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -848,12 +773,7 @@
       "name": "Elixir of Minor Strength",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        55,
-        75,
-        95
-      ],
+      "skill_levels": [null, 55, 75, 95],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -890,12 +810,7 @@
       "name": "Minor Troll's Blood Elixir",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        60,
-        80,
-        100
-      ],
+      "skill_levels": [null, 60, 80, 100],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -932,12 +847,7 @@
       "name": "Rage Potion",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        90,
-        110,
-        130
-      ],
+      "skill_levels": [60, 90, 110, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -982,12 +892,7 @@
       "name": "Swiftness Potion",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        90,
-        110,
-        130
-      ],
+      "skill_levels": [60, 90, 110, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -1035,12 +940,7 @@
       "name": "Elixir of Lesser Spirit",
       "required_skill": 65,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        65,
-        70,
-        72,
-        75
-      ],
+      "skill_levels": [65, 70, 72, 75],
       "learned": "item",
       "recipe_items": [
         {
@@ -1085,12 +985,7 @@
       "name": "Minor Mana Potion",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        65,
-        85,
-        105
-      ],
+      "skill_levels": [null, 65, 85, 105],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1127,12 +1022,7 @@
       "name": "Lesser Mageblood Elixir",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        80,
-        82,
-        85
-      ],
+      "skill_levels": [75, 80, 82, 85],
       "learned": "item",
       "recipe_items": [
         {
@@ -1172,12 +1062,7 @@
       "name": "Blackmouth Oil",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        80,
-        90,
-        100
-      ],
+      "skill_levels": [null, 80, 90, 100],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1209,12 +1094,7 @@
       "name": "Lesser Mender's Potion",
       "required_skill": 80,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        80,
-        85,
-        87,
-        90
-      ],
+      "skill_levels": [80, 85, 87, 90],
       "learned": "item",
       "recipe_items": [
         {
@@ -1259,12 +1139,7 @@
       "name": "Lesser Discolored Healing Potion",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        85,
-        105,
-        125
-      ],
+      "skill_levels": [null, 85, 105, 125],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1301,12 +1176,7 @@
       "name": "Lesser Spellblasting Potion",
       "required_skill": 85,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        85,
-        90,
-        92,
-        95
-      ],
+      "skill_levels": [85, 90, 92, 95],
       "learned": "item",
       "recipe_items": [
         {
@@ -1351,12 +1221,7 @@
       "name": "Elixir of Giant Growth",
       "required_skill": 90,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        90,
-        120,
-        140,
-        160
-      ],
+      "skill_levels": [90, 120, 140, 160],
       "learned": "item",
       "recipe_items": [
         {
@@ -1401,12 +1266,7 @@
       "name": "Lesser Frenzy Potion",
       "required_skill": 90,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        90,
-        95,
-        97,
-        100
-      ],
+      "skill_levels": [90, 95, 97, 100],
       "learned": "item",
       "recipe_items": [
         {
@@ -1454,12 +1314,7 @@
       "name": "Elixir of Lesser Intellect",
       "required_skill": 95,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        95,
-        100,
-        102,
-        105
-      ],
+      "skill_levels": [95, 100, 102, 105],
       "learned": "item",
       "recipe_items": [
         {
@@ -1499,12 +1354,7 @@
       "name": "Lesser Cleric's Elixir",
       "required_skill": 95,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        95,
-        100,
-        102,
-        105
-      ],
+      "skill_levels": [95, 100, 102, 105],
       "learned": "item",
       "recipe_items": [
         {
@@ -1549,12 +1399,7 @@
       "name": "Holy Protection Potion",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        130,
-        150,
-        170
-      ],
+      "skill_levels": [100, 130, 150, 170],
       "learned": "item",
       "recipe_items": [
         {
@@ -1599,12 +1444,7 @@
       "name": "Minor Magic Resistance Potion",
       "required_skill": 110,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        110,
-        135,
-        155,
-        175
-      ],
+      "skill_levels": [110, 135, 155, 175],
       "learned": "item",
       "recipe_items": [
         {
@@ -1649,12 +1489,7 @@
       "name": "Elixir of Spirit",
       "required_skill": 115,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        115,
-        120,
-        122,
-        125
-      ],
+      "skill_levels": [115, 120, 122, 125],
       "learned": "item",
       "recipe_items": [
         {
@@ -1702,12 +1537,7 @@
       "name": "Draught of Water Breathing",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        120,
-        140,
-        160
-      ],
+      "skill_levels": [null, 120, 140, 160],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1744,12 +1574,7 @@
       "name": "Elixir of Wisdom",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        120,
-        140,
-        160
-      ],
+      "skill_levels": [null, 120, 140, 160],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1786,12 +1611,7 @@
       "name": "Lesser Arcane Elixir",
       "required_skill": 120,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        120,
-        125,
-        127,
-        130
-      ],
+      "skill_levels": [120, 125, 127, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -1831,12 +1651,7 @@
       "name": "Potion of Poison Cleansing",
       "required_skill": 120,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        120,
-        145,
-        165,
-        185
-      ],
+      "skill_levels": [120, 145, 165, 185],
       "learned": "item",
       "recipe_items": [
         {
@@ -1881,12 +1696,7 @@
       "name": "Magenta Dye",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        130,
-        142,
-        155
-      ],
+      "skill_levels": [null, 130, 142, 155],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1918,12 +1728,7 @@
       "name": "Mender's Potion",
       "required_skill": 130,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        130,
-        135,
-        137,
-        140
-      ],
+      "skill_levels": [130, 135, 137, 140],
       "learned": "item",
       "recipe_items": [
         {
@@ -1968,12 +1773,7 @@
       "name": "Swim Speed Potion",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        130,
-        150,
-        170
-      ],
+      "skill_levels": [null, 130, 150, 170],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2010,12 +1810,7 @@
       "name": "Discolored Healing Potion",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        135,
-        155,
-        175
-      ],
+      "skill_levels": [null, 135, 155, 175],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2052,12 +1847,7 @@
       "name": "Elixir of Intellect",
       "required_skill": 135,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        135,
-        140,
-        142,
-        145
-      ],
+      "skill_levels": [135, 140, 142, 145],
       "learned": "item",
       "recipe_items": [
         {
@@ -2100,12 +1890,7 @@
       "name": "Shadow Protection Potion",
       "required_skill": 135,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        135,
-        160,
-        180,
-        200
-      ],
+      "skill_levels": [135, 160, 180, 200],
       "learned": "item",
       "recipe_items": [
         {
@@ -2150,12 +1935,7 @@
       "name": "Spellblasting Potion",
       "required_skill": 135,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        135,
-        140,
-        142,
-        145
-      ],
+      "skill_levels": [135, 140, 142, 145],
       "learned": "item",
       "recipe_items": [
         {
@@ -2200,12 +1980,7 @@
       "name": "Elixir of Lesser Agility",
       "required_skill": 140,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        140,
-        165,
-        185,
-        205
-      ],
+      "skill_levels": [140, 165, 185, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -2250,12 +2025,7 @@
       "name": "Frenzy Potion",
       "required_skill": 140,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        140,
-        145,
-        147,
-        150
-      ],
+      "skill_levels": [140, 145, 147, 150],
       "learned": "item",
       "recipe_items": [
         {
@@ -2300,12 +2070,7 @@
       "name": "Cleric's Elixir",
       "required_skill": 145,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        145,
-        150,
-        152,
-        155
-      ],
+      "skill_levels": [145, 150, 152, 155],
       "learned": "item",
       "recipe_items": [
         {
@@ -2353,12 +2118,7 @@
       "name": "Lesser Mana Potion",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        145,
-        165,
-        185
-      ],
+      "skill_levels": [null, 145, 165, 185],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2395,12 +2155,7 @@
       "name": "Elixir of Fortitude",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        155,
-        157,
-        160
-      ],
+      "skill_levels": [150, 155, 157, 160],
       "learned": "item",
       "recipe_items": [
         {
@@ -2443,12 +2198,7 @@
       "name": "Elixir of Ogre Strength",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        175,
-        195,
-        215
-      ],
+      "skill_levels": [150, 175, 195, 215],
       "learned": "item",
       "recipe_items": [
         {
@@ -2493,12 +2243,7 @@
       "name": "Elixir of Strength",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        155,
-        157,
-        160
-      ],
+      "skill_levels": [150, 155, 157, 160],
       "learned": "item",
       "recipe_items": [
         {
@@ -2546,12 +2291,7 @@
       "name": "Fire Oil",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        150,
-        160,
-        170
-      ],
+      "skill_levels": [null, 150, 160, 170],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2583,12 +2323,7 @@
       "name": "Free Action Potion",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        175,
-        195,
-        215
-      ],
+      "skill_levels": [150, 175, 195, 215],
       "learned": "item",
       "recipe_items": [
         {
@@ -2633,12 +2368,7 @@
       "name": "Lesser Troll's Blood Elixir",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        150,
-        170,
-        190
-      ],
+      "skill_levels": [null, 150, 170, 190],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2675,12 +2405,7 @@
       "name": "Elixir of Lesser Defense",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        155,
-        175,
-        195
-      ],
+      "skill_levels": [null, 155, 175, 195],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2717,12 +2442,7 @@
       "name": "Elixir of Fire Power",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        165,
-        185,
-        205
-      ],
+      "skill_levels": [null, 165, 185, 205],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2759,12 +2479,7 @@
       "name": "Elixir of Greater Spirit",
       "required_skill": 165,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        165,
-        170,
-        172,
-        175
-      ],
+      "skill_levels": [165, 170, 172, 175],
       "learned": "item",
       "recipe_items": [
         {
@@ -2809,12 +2524,7 @@
       "name": "Fire Protection Potion",
       "required_skill": 165,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        165,
-        210,
-        230,
-        250
-      ],
+      "skill_levels": [165, 210, 230, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -2859,12 +2569,7 @@
       "name": "Shadow Oil",
       "required_skill": 165,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        165,
-        190,
-        210,
-        230
-      ],
+      "skill_levels": [165, 190, 210, 230],
       "learned": "item",
       "recipe_items": [
         {
@@ -2909,12 +2614,7 @@
       "name": "Elixir of Lesser Fortitude",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        195,
-        215,
-        235
-      ],
+      "skill_levels": [175, 195, 215, 235],
       "learned": "item",
       "recipe_items": [
         {
@@ -2959,12 +2659,7 @@
       "name": "Great Rage Potion",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        195,
-        215,
-        235
-      ],
+      "skill_levels": [175, 195, 215, 235],
       "learned": "item",
       "recipe_items": [
         {
@@ -3009,12 +2704,7 @@
       "name": "Greater Discolored Healing Potion",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        175,
-        195,
-        215
-      ],
+      "skill_levels": [null, 175, 195, 215],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3051,12 +2741,7 @@
       "name": "Greater Mageblood Elixir",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        180,
-        182,
-        185
-      ],
+      "skill_levels": [175, 180, 182, 185],
       "learned": "item",
       "recipe_items": [
         {
@@ -3101,12 +2786,7 @@
       "name": "Greater Mender's Potion",
       "required_skill": 180,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        180,
-        185,
-        187,
-        190
-      ],
+      "skill_levels": [180, 185, 187, 190],
       "learned": "item",
       "recipe_items": [
         {
@@ -3151,12 +2831,7 @@
       "name": "Mana Potion",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        180,
-        200,
-        220
-      ],
+      "skill_levels": [null, 180, 200, 220],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3193,12 +2868,7 @@
       "name": "Troll's Blood Elixir",
       "required_skill": 180,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        180,
-        200,
-        220,
-        240
-      ],
+      "skill_levels": [180, 200, 220, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -3243,12 +2913,7 @@
       "name": "Greater Spellblasting Potion",
       "required_skill": 185,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        185,
-        190,
-        192,
-        195
-      ],
+      "skill_levels": [185, 190, 192, 195],
       "learned": "item",
       "recipe_items": [
         {
@@ -3293,12 +2958,7 @@
       "name": "Lesser Invisibility Potion",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        185,
-        205,
-        225
-      ],
+      "skill_levels": [null, 185, 205, 225],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3335,12 +2995,7 @@
       "name": "Draught of Water Walking",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        190,
-        210,
-        230
-      ],
+      "skill_levels": [null, 190, 210, 230],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3377,12 +3032,7 @@
       "name": "Elixir of Frost Power",
       "required_skill": 190,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        190,
-        210,
-        230,
-        250
-      ],
+      "skill_levels": [190, 210, 230, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -3427,12 +3077,7 @@
       "name": "Frost Protection Potion",
       "required_skill": 190,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        190,
-        205,
-        225,
-        245
-      ],
+      "skill_levels": [190, 205, 225, 245],
       "learned": "item",
       "recipe_items": [
         {
@@ -3477,12 +3122,7 @@
       "name": "Greater Frenzy Potion",
       "required_skill": 190,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        190,
-        195,
-        197,
-        200
-      ],
+      "skill_levels": [190, 195, 197, 200],
       "learned": "item",
       "recipe_items": [
         {
@@ -3527,12 +3167,7 @@
       "name": "Nature Protection Potion",
       "required_skill": 190,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        190,
-        210,
-        230,
-        250
-      ],
+      "skill_levels": [190, 210, 230, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -3577,12 +3212,7 @@
       "name": "Draught of Detect Lesser Invisibility",
       "required_skill": 195,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        195,
-        215,
-        235,
-        255
-      ],
+      "skill_levels": [195, 215, 235, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -3627,12 +3257,7 @@
       "name": "Greater Cleric's Elixir",
       "required_skill": 195,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        195,
-        200,
-        202,
-        205
-      ],
+      "skill_levels": [195, 200, 202, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -3677,12 +3302,7 @@
       "name": "Potion of Predatory Senses",
       "required_skill": 195,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        195,
-        200,
-        202,
-        205
-      ],
+      "skill_levels": [195, 200, 202, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -3730,12 +3350,7 @@
       "name": "Elixir of Greater Fortitude",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        205,
-        207,
-        210
-      ],
+      "skill_levels": [200, 205, 207, 210],
       "learned": "item",
       "recipe_items": [
         {
@@ -3775,12 +3390,7 @@
       "name": "Frost Oil",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        220,
-        240,
-        260
-      ],
+      "skill_levels": [200, 220, 240, 260],
       "learned": "item",
       "recipe_items": [
         {
@@ -3828,12 +3438,7 @@
       "name": "Elixir of Agility",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        205,
-        225,
-        245
-      ],
+      "skill_levels": [null, 205, 225, 245],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3870,12 +3475,7 @@
       "name": "Goblin Rocket Fuel",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [210, 225, 245, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -3920,12 +3520,7 @@
       "name": "Magic Resistance Potion",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [210, 225, 245, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -3970,12 +3565,7 @@
       "name": "Elixir of Defense",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        215,
-        235,
-        255
-      ],
+      "skill_levels": [null, 215, 235, 255],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4012,12 +3602,7 @@
       "name": "Lesser Stoneshield Potion",
       "required_skill": 215,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        215,
-        230,
-        250,
-        270
-      ],
+      "skill_levels": [215, 230, 250, 270],
       "learned": "item",
       "recipe_items": [
         {
@@ -4062,12 +3647,7 @@
       "name": "Catseye Draught",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        220,
-        240,
-        260
-      ],
+      "skill_levels": [null, 220, 240, 260],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4104,12 +3684,7 @@
       "name": "Greater Mana Potion",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        220,
-        240,
-        260
-      ],
+      "skill_levels": [null, 220, 240, 260],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4146,12 +3721,7 @@
       "name": "Oil of Immolation",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        220,
-        240,
-        260
-      ],
+      "skill_levels": [null, 220, 240, 260],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4188,12 +3758,7 @@
       "name": "Philosopher's Stone",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        240,
-        260,
-        280
-      ],
+      "skill_levels": [225, 240, 260, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -4243,12 +3808,7 @@
       "name": "Restorative Potion",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [null, 225, 245, 265],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4285,12 +3845,7 @@
       "name": "Transmute: Iron to Gold",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        240,
-        260,
-        280
-      ],
+      "skill_levels": [225, 240, 260, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -4328,12 +3883,7 @@
       "name": "Transmute: Mithril to Truesilver",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        240,
-        260,
-        280
-      ],
+      "skill_levels": [225, 240, 260, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -4368,12 +3918,7 @@
       "name": "Wildvine Potion",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        225,
-        237,
-        250
-      ],
+      "skill_levels": [225, 225, 237, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -4418,12 +3963,7 @@
       "name": "Draught of Greater Water Breathing",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        230,
-        250,
-        270
-      ],
+      "skill_levels": [null, 230, 250, 270],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4460,12 +4000,7 @@
       "name": "Superior Discolored Healing Potion",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        230,
-        250,
-        270
-      ],
+      "skill_levels": [null, 230, 250, 270],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4502,12 +4037,7 @@
       "name": "Superior Mender's Potion",
       "required_skill": 230,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        230,
-        235,
-        237,
-        240
-      ],
+      "skill_levels": [230, 235, 237, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -4555,12 +4085,7 @@
       "name": "Viridian Dye",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        230,
-        250,
-        270
-      ],
+      "skill_levels": [null, 230, 250, 270],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4592,12 +4117,7 @@
       "name": "Invisibility Potion",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        250,
-        270,
-        290
-      ],
+      "skill_levels": [235, 250, 270, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -4642,12 +4162,7 @@
       "name": "Superior Spellblasting Potion",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        240,
-        242,
-        245
-      ],
+      "skill_levels": [235, 240, 242, 245],
       "learned": "item",
       "recipe_items": [
         {
@@ -4695,12 +4210,7 @@
       "name": "Draught of Dream Vision",
       "required_skill": 240,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        240,
-        255,
-        275,
-        295
-      ],
+      "skill_levels": [240, 255, 275, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -4740,12 +4250,7 @@
       "name": "Gift of Arthas",
       "required_skill": 240,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        240,
-        255,
-        275,
-        295
-      ],
+      "skill_levels": [240, 255, 275, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -4790,12 +4295,7 @@
       "name": "Superior Frenzy Potion",
       "required_skill": 240,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        240,
-        245,
-        247,
-        250
-      ],
+      "skill_levels": [240, 245, 247, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -4843,12 +4343,7 @@
       "name": "Dragonfire Potion",
       "required_skill": 245,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        245,
-        250,
-        252,
-        255
-      ],
+      "skill_levels": [245, 250, 252, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -4893,12 +4388,7 @@
       "name": "Draught of Detect Undead",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        245,
-        265,
-        285
-      ],
+      "skill_levels": [null, 245, 265, 285],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4930,12 +4420,7 @@
       "name": "Dreamless Sleep Potion",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        245,
-        265,
-        285
-      ],
+      "skill_levels": [null, 245, 265, 285],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4967,12 +4452,7 @@
       "name": "Elixir of Greater Strength",
       "required_skill": 245,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        245,
-        260,
-        280,
-        300
-      ],
+      "skill_levels": [245, 260, 280, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -5017,12 +4497,7 @@
       "name": "Ghost Dye",
       "required_skill": 245,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        245,
-        260,
-        280,
-        300
-      ],
+      "skill_levels": [245, 260, 280, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -5067,12 +4542,7 @@
       "name": "Arcane Elixir",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        250,
-        270,
-        290
-      ],
+      "skill_levels": [null, 250, 270, 290],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5109,12 +4579,7 @@
       "name": "Distilled Firewater",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        260,
-        265,
-        270
-      ],
+      "skill_levels": [250, 260, 265, 270],
       "learned": "item",
       "recipe_items": [
         {
@@ -5159,12 +4624,7 @@
       "name": "Elixir of Greater Intellect",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        250,
-        270,
-        290
-      ],
+      "skill_levels": [null, 250, 270, 290],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5201,12 +4661,7 @@
       "name": "Elixir of Holy Power",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        265,
-        285,
-        305
-      ],
+      "skill_levels": [250, 265, 285, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -5251,12 +4706,7 @@
       "name": "Elixir of Shadow Power",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        265,
-        285,
-        305
-      ],
+      "skill_levels": [250, 265, 285, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -5299,12 +4749,7 @@
       "name": "Elixir of the Phalanx",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        255,
-        257,
-        260
-      ],
+      "skill_levels": [250, 255, 257, 260],
       "learned": "item",
       "recipe_items": [
         {
@@ -5349,12 +4794,7 @@
       "name": "Limited Invulnerability Potion",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        275,
-        295,
-        315
-      ],
+      "skill_levels": [250, 275, 295, 315],
       "learned": "item",
       "recipe_items": [
         {
@@ -5399,12 +4839,7 @@
       "name": "Potion of Demon Slaying",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        265,
-        285,
-        305
-      ],
+      "skill_levels": [250, 265, 285, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -5452,12 +4887,7 @@
       "name": "Stonescale Oil",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        250,
-        255,
-        260
-      ],
+      "skill_levels": [null, 250, 255, 260],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5489,12 +4919,7 @@
       "name": "Elixir of Greater Agility",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        255,
-        275,
-        295
-      ],
+      "skill_levels": [null, 255, 275, 295],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5531,12 +4956,7 @@
       "name": "Mighty Rage Potion",
       "required_skill": 255,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        255,
-        270,
-        290,
-        310
-      ],
+      "skill_levels": [255, 270, 290, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -5579,12 +4999,7 @@
       "name": "Superior Mana Potion",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        275,
-        295,
-        315
-      ],
+      "skill_levels": [260, 275, 295, 315],
       "learned": "item",
       "recipe_items": [
         {
@@ -5629,12 +5044,7 @@
       "name": "Caustic Smog Potion",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        270,
-        272,
-        275
-      ],
+      "skill_levels": [265, 270, 272, 275],
       "learned": "item",
       "recipe_items": [
         {
@@ -5679,12 +5089,7 @@
       "name": "Draught of Detect Demon",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        265,
-        285,
-        305
-      ],
+      "skill_levels": [null, 265, 285, 305],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5716,12 +5121,7 @@
       "name": "Elixir of Greater Defense",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        280,
-        300,
-        320
-      ],
+      "skill_levels": [265, 280, 300, 320],
       "learned": "item",
       "recipe_items": [
         {
@@ -5766,12 +5166,7 @@
       "name": "Elixir of the Sages",
       "required_skill": 270,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        270,
-        285,
-        305,
-        325
-      ],
+      "skill_levels": [270, 285, 305, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -5819,12 +5214,7 @@
       "name": "Alchemist's Stone",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        315,
-        322,
-        330
-      ],
+      "skill_levels": [275, 315, 322, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -5892,12 +5282,7 @@
       "name": "Elixir of Brute Force",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        290,
-        310,
-        330
-      ],
+      "skill_levels": [275, 290, 310, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -5942,12 +5327,7 @@
       "name": "Elixir of Cunning",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        280,
-        282,
-        285
-      ],
+      "skill_levels": [275, 280, 282, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -5992,12 +5372,7 @@
       "name": "Elixir of Ferocity",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        280,
-        282,
-        285
-      ],
+      "skill_levels": [275, 280, 282, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -6042,12 +5417,7 @@
       "name": "Elixir of Sages",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        280,
-        282,
-        285
-      ],
+      "skill_levels": [275, 280, 282, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -6092,12 +5462,7 @@
       "name": "Elixir of the Whale",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        280,
-        282,
-        285
-      ],
+      "skill_levels": [275, 280, 282, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -6142,12 +5507,7 @@
       "name": "Greater Dreamless Sleep Potion",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        290,
-        310,
-        330
-      ],
+      "skill_levels": [275, 290, 310, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -6192,12 +5552,7 @@
       "name": "Mageblood Elixir",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        290,
-        310,
-        330
-      ],
+      "skill_levels": [275, 290, 310, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -6242,12 +5597,7 @@
       "name": "Potion of Venomous Blood",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        280,
-        282,
-        285
-      ],
+      "skill_levels": [275, 280, 282, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -6292,12 +5642,7 @@
       "name": "Transmute: Air to Fire",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        282,
-        290
-      ],
+      "skill_levels": [275, 275, 282, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -6332,12 +5677,7 @@
       "name": "Transmute: Arcanite",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        282,
-        290
-      ],
+      "skill_levels": [275, 275, 282, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -6377,12 +5717,7 @@
       "name": "Transmute: Earth to Life",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        282,
-        290
-      ],
+      "skill_levels": [275, 275, 282, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -6417,12 +5752,7 @@
       "name": "Transmute: Earth to Water",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        282,
-        290
-      ],
+      "skill_levels": [275, 275, 282, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -6457,12 +5787,7 @@
       "name": "Transmute: Fire to Earth",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        282,
-        290
-      ],
+      "skill_levels": [275, 275, 282, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -6497,12 +5822,7 @@
       "name": "Transmute: Legionite",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        282,
-        290
-      ],
+      "skill_levels": [275, 275, 282, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -6542,12 +5862,7 @@
       "name": "Transmute: Life to Earth",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        282,
-        290
-      ],
+      "skill_levels": [275, 275, 282, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -6582,12 +5897,7 @@
       "name": "Transmute: Undeath to Water",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        282,
-        290
-      ],
+      "skill_levels": [275, 275, 282, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -6622,12 +5932,7 @@
       "name": "Transmute: Water to Air",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        282,
-        290
-      ],
+      "skill_levels": [275, 275, 282, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -6662,12 +5967,7 @@
       "name": "Transmute: Water to Undeath",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        275,
-        282,
-        290
-      ],
+      "skill_levels": [275, 275, 282, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -6702,12 +6002,7 @@
       "name": "Elixir of the Mongoose",
       "required_skill": 280,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        280,
-        295,
-        315,
-        335
-      ],
+      "skill_levels": [280, 295, 315, 335],
       "learned": "item",
       "recipe_items": [
         {
@@ -6755,12 +6050,7 @@
       "name": "Elixir of the Owl",
       "required_skill": 280,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        280,
-        285,
-        287,
-        290
-      ],
+      "skill_levels": [280, 285, 287, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -6805,12 +6095,7 @@
       "name": "Greater Stoneshield Potion",
       "required_skill": 280,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        280,
-        295,
-        315,
-        335
-      ],
+      "skill_levels": [280, 295, 315, 335],
       "learned": "item",
       "recipe_items": [
         {
@@ -6855,12 +6140,7 @@
       "name": "Major Mender's Potion",
       "required_skill": 280,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        280,
-        285,
-        287,
-        290
-      ],
+      "skill_levels": [280, 285, 287, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -6905,12 +6185,7 @@
       "name": "Potion of Beast Slaying",
       "required_skill": 280,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        280,
-        285,
-        287,
-        290
-      ],
+      "skill_levels": [280, 285, 287, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -6955,12 +6230,7 @@
       "name": "Potion of Elemental Purging",
       "required_skill": 280,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        280,
-        285,
-        287,
-        290
-      ],
+      "skill_levels": [280, 285, 287, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -7005,12 +6275,7 @@
       "name": "Elixir of Nature Power",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        290,
-        292,
-        295
-      ],
+      "skill_levels": [285, 290, 292, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -7055,12 +6320,7 @@
       "name": "Elixir of Wicked Regeneration",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        290,
-        292,
-        295
-      ],
+      "skill_levels": [285, 290, 292, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -7105,12 +6365,7 @@
       "name": "Greater Arcane Elixir",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        300,
-        320,
-        340
-      ],
+      "skill_levels": [285, 300, 320, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -7155,12 +6410,7 @@
       "name": "Living Action Potion",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        300,
-        320,
-        340
-      ],
+      "skill_levels": [285, 300, 320, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -7210,12 +6460,7 @@
       "name": "Major Spellblasting Potion",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        290,
-        292,
-        295
-      ],
+      "skill_levels": [285, 290, 292, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -7260,12 +6505,7 @@
       "name": "Purification Potion",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        300,
-        320,
-        340
-      ],
+      "skill_levels": [285, 300, 320, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -7310,12 +6550,7 @@
       "name": "Greater Arcane Protection Potion",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        305,
-        325,
-        345
-      ],
+      "skill_levels": [290, 305, 325, 345],
       "learned": "item",
       "recipe_items": [
         {
@@ -7363,12 +6598,7 @@
       "name": "Greater Fire Protection Potion",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        305,
-        325,
-        345
-      ],
+      "skill_levels": [290, 305, 325, 345],
       "learned": "item",
       "recipe_items": [
         {
@@ -7413,12 +6643,7 @@
       "name": "Greater Frost Protection Potion",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        305,
-        325,
-        345
-      ],
+      "skill_levels": [290, 305, 325, 345],
       "learned": "item",
       "recipe_items": [
         {
@@ -7466,12 +6691,7 @@
       "name": "Greater Holy Protection Potion",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        305,
-        325,
-        345
-      ],
+      "skill_levels": [290, 305, 325, 345],
       "learned": "item",
       "recipe_items": [
         {
@@ -7516,12 +6736,7 @@
       "name": "Greater Nature Protection Potion",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        305,
-        325,
-        345
-      ],
+      "skill_levels": [290, 305, 325, 345],
       "learned": "item",
       "recipe_items": [
         {
@@ -7566,12 +6781,7 @@
       "name": "Greater Shadow Protection Potion",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        305,
-        325,
-        345
-      ],
+      "skill_levels": [290, 305, 325, 345],
       "learned": "item",
       "recipe_items": [
         {
@@ -7616,12 +6826,7 @@
       "name": "Major Frenzy Potion",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        295,
-        297,
-        300
-      ],
+      "skill_levels": [290, 295, 297, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -7666,12 +6871,7 @@
       "name": "Major Troll's Blood Elixir",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        305,
-        325,
-        345
-      ],
+      "skill_levels": [290, 305, 325, 345],
       "learned": "item",
       "recipe_items": [
         {
@@ -7716,12 +6916,7 @@
       "name": "Major Mana Potion",
       "required_skill": 295,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        295,
-        310,
-        330,
-        350
-      ],
+      "skill_levels": [295, 310, 330, 350],
       "learned": "item",
       "recipe_items": [
         {
@@ -7769,12 +6964,7 @@
       "name": "Elixir of the Grizzly",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        305,
-        307,
-        310
-      ],
+      "skill_levels": [300, 305, 307, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -7819,12 +7009,7 @@
       "name": "Flask of Chromatic Resistance",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        315,
-        322,
-        330
-      ],
+      "skill_levels": [300, 315, 322, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -7877,12 +7062,7 @@
       "name": "Flask of Distilled Wisdom",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        315,
-        322,
-        330
-      ],
+      "skill_levels": [300, 315, 322, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -7932,12 +7112,7 @@
       "name": "Flask of Natural Accuracy",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        325,
-        330
-      ],
+      "skill_levels": [300, 320, 325, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -7987,12 +7162,7 @@
       "name": "Flask of Natural Aggression",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        325,
-        330
-      ],
+      "skill_levels": [300, 320, 325, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -8042,12 +7212,7 @@
       "name": "Flask of Natural Precision",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        325,
-        330
-      ],
+      "skill_levels": [300, 320, 325, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -8097,12 +7262,7 @@
       "name": "Flask of Natural Swiftness",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        325,
-        330
-      ],
+      "skill_levels": [300, 320, 325, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -8152,12 +7312,7 @@
       "name": "Flask of Petrification",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        315,
-        322,
-        330
-      ],
+      "skill_levels": [300, 315, 322, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -8207,12 +7362,7 @@
       "name": "Flask of Supreme Power",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        315,
-        322,
-        330
-      ],
+      "skill_levels": [300, 315, 322, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -8265,12 +7415,7 @@
       "name": "Flask of the Titans",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        315,
-        322,
-        330
-      ],
+      "skill_levels": [300, 315, 322, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -8323,12 +7468,7 @@
       "name": "Major Rejuvenation Potion",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [300, 310, 320, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -8378,12 +7518,7 @@
       "name": "Transmute: Elemental Fire",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        301,
-        305,
-        310
-      ],
+      "skill_levels": [300, 301, 305, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -8418,12 +7553,7 @@
       "name": "Gurubashi Mojo Madness",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        315,
-        322,
-        330
-      ],
+      "skill_levels": [null, 315, 322, 330],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -8465,12 +7595,7 @@
       "name": "Refined Scale of Onyxia",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        315,
-        322,
-        330
-      ],
+      "skill_levels": [null, 315, 322, 330],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -8586,7 +7711,9 @@
     "The client does not record the skill a trainer recipe needs, so trainer recipes show \"?\" for their orange threshold. Recipes taught by an item show the item's required skill.",
     "Trainers, their locations and training costs are not researched.",
     "Which recipe items are sold by vendors (and for how much) is not on the tooltip API. Drop sources are listed where Wowhead gives one.",
-    "A few recipes without a recipe item are taught by quests, not trainers; the client does not say which."
+    "A few recipes without a recipe item are taught by quests, not trainers; the client does not say which.",
+    "Transmute cooldowns, and whether the Alchemy Laboratory is needed for the level 60 flasks, are not on the tooltip API.",
+    "What the Fermenter makes (\"certain reagents\") is not known."
   ],
   "fetched": "2026-12-05",
   "recipes_build": "1.60.1.71309"

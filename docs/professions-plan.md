@@ -1,8 +1,9 @@
 # Professions: research and implementation plan
 
-How the wiki will cover every WoW Forever profession: the three gathering, six production and three secondary professions.
-Mining is built in the same PR as this plan, as the worked example. Everything below about Mining describes what exists now.
-Everything about the other professions is the plan.
+How the wiki covers every WoW Forever profession: the three gathering, six production and three secondary professions.
+Mining was built with this plan, as the worked example. **Status (December 2026): every profession has pages.** Recipes come
+from the Forever client (see [Recipes: the Forever client](../research/professions/README.md#recipes-the-forever-client)),
+which answered several of the open questions below; the rest are in each profession file's `gaps[]`.
 
 Research was done in November 2026, about three weeks after launch, mostly against the Wowhead Forever tooltip API.
 Claims taken only from fan guides are marked *(guides)*. They should be confirmed on Wowhead before they go on a page.
@@ -47,7 +48,11 @@ Bottled Screams from Baroness Anastari), which suggests the top recipes need bot
 
 ## 2. Sources and method
 
-**Primary: the Wowhead Forever tooltip API** (`https://nether.wowhead.com/forever/tooltip/<item|object|spell|zone>/<id>`).
+**For recipes: the Forever client tables** on wago.tools give every recipe of every profession, with skill-up thresholds,
+reagents, the created item, the recipe item that teaches it and what it needs nearby. They do not give the skill a trainer
+recipe needs, trainers, vendors or drop rates.
+
+**Primary for everything else: the Wowhead Forever tooltip API** (`https://nether.wowhead.com/forever/tooltip/<item|object|spell|zone>/<id>`).
 The dungeon research already uses it. It is the only Wowhead endpoint that can be read without a browser. What it gives:
 
 | Type | Gives | Does not give |
@@ -150,7 +155,12 @@ The research notes this section started from:
   Felbloom (252948). Scan the rest of objects 610000-705000. Also needed: seed drop rules, Greenhouse growth (*(guides)*:
   grows herbs between sessions), the Seed Hybridizer tiers, and scarce herb sources.
 
-#### Skinning
+#### Skinning (done; see `research/professions/skinning.json`)
+
+- **Done:** profession page with the creature level table and what each level gives (Classic values), 52 leather, hide and
+  scale pages (with what Leatherworking makes from them), camp features. No node pages, as planned.
+
+The research notes this section started from:
 
 - **Pages:** Skinning; leather, hide and scale items (Light Leather to Rugged Leather; Fel Hide 248824 and Fel Leather 248825
   are new); scarce Pristine Leather, Hide and Scale; Field Guide and Trapper's Workbench.
@@ -160,6 +170,13 @@ The research notes this section started from:
 - **To find:** which mobs give Fel Hide, how Pristine materials drop, and what the Trapper's Workbench does.
 
 ### Production
+
+**Done:** every production and secondary profession has a profession page, a `<Profession> recipes` page (by rank, with skill
+colours, reagents, what is needed nearby and where each recipe is learned) and pages for the materials it owns. Recipe counts in
+the client after removing Season of Discovery recipes: Leatherworking 478, Blacksmithing 413, Tailoring 394, Engineering 238,
+Enchanting 212, Alchemy 175, Cooking 118, First Aid 27. The item registry decided on below was built as `context()` in
+`src/data/professions.js`: one page per material, listing every profession's recipes. Crafted gear and recipe items link to a
+dungeon item page when there is one, otherwise to Wowhead.
 
 Shared shape: a profession page with training and specialisations; recipe tables by skill bracket, with reagents and result;
 a recipe source column (trainer, vendor, drop, reputation, quest); camp features; and Forever's new recipes highlighted.
@@ -190,6 +207,8 @@ guide or a manual pass.
 
 1. **This PR:** the plan; Professions hub (all 12 listed, Mining linked); Mining end to end (profession, 24 node pages,
    54 material pages); sidebar and main-page links; CI generates profession pages on every OS.
+Phases 1, 2, 3, 4 and 5 are done (December 2026). Phase 6 is open.
+
 2. **Herbalism, then Skinning.** Herbalism node data and pages are done (the object scan of 600000-720000 is finished). Skinning needs the "skill bracket by
    creature level" table instead of nodes. Finish the object scan of 610000-705000 first, to catch every new node.
 3. **Item registry** (the decision in §3), then **Alchemy and Blacksmithing**. They consume the Phase 2 materials and have

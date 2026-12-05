@@ -680,12 +680,7 @@
       "name": "Brilliant Smallfish",
       "required_skill": 1,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        1,
-        45,
-        65,
-        85
-      ],
+      "skill_levels": [1, 45, 65, 85],
       "learned": "item",
       "recipe_items": [
         {
@@ -720,12 +715,7 @@
       "name": "Charred Wolf Meat",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        45,
-        65,
-        85
-      ],
+      "skill_levels": [1, 45, 65, 85],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -752,12 +742,7 @@
       "name": "Crispy Bat Wing",
       "required_skill": 1,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        1,
-        45,
-        65,
-        85
-      ],
+      "skill_levels": [1, 45, 65, 85],
       "learned": "item",
       "recipe_items": [
         {
@@ -797,12 +782,7 @@
       "name": "Gingerbread Cookie",
       "required_skill": 1,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        1,
-        45,
-        65,
-        85
-      ],
+      "skill_levels": [1, 45, 65, 85],
       "learned": "item",
       "recipe_items": [
         {
@@ -842,12 +822,7 @@
       "name": "Herb Baked Egg",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        45,
-        65,
-        85
-      ],
+      "skill_levels": [1, 45, 65, 85],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -879,12 +854,7 @@
       "name": "Roasted Boar Meat",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        45,
-        65,
-        85
-      ],
+      "skill_levels": [1, 45, 65, 85],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -911,12 +881,7 @@
       "name": "Slitherskin Mackerel",
       "required_skill": 1,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        1,
-        45,
-        65,
-        85
-      ],
+      "skill_levels": [1, 45, 65, 85],
       "learned": "item",
       "recipe_items": [
         {
@@ -951,12 +916,7 @@
       "name": "Kaldorei Spider Kabob",
       "required_skill": 10,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        10,
-        50,
-        70,
-        90
-      ],
+      "skill_levels": [10, 50, 70, 90],
       "learned": "item",
       "recipe_items": [
         {
@@ -991,12 +951,7 @@
       "name": "Scorpid Surprise",
       "required_skill": 20,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        20,
-        60,
-        80,
-        100
-      ],
+      "skill_levels": [20, 60, 80, 100],
       "learned": "item",
       "recipe_items": [
         {
@@ -1031,12 +986,7 @@
       "name": "Beer Basted Boar Ribs",
       "required_skill": 25,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        25,
-        60,
-        80,
-        100
-      ],
+      "skill_levels": [25, 60, 80, 100],
       "learned": "item",
       "recipe_items": [
         {
@@ -1076,12 +1026,7 @@
       "name": "Peace Tea",
       "required_skill": 25,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        25,
-        30,
-        37,
-        45
-      ],
+      "skill_levels": [25, 30, 37, 45],
       "learned": "item",
       "recipe_items": [
         {
@@ -1124,12 +1069,7 @@
       "name": "Skywall Souffle",
       "required_skill": 25,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        25,
-        30,
-        37,
-        45
-      ],
+      "skill_levels": [25, 30, 37, 45],
       "learned": "item",
       "recipe_items": [
         {
@@ -1169,12 +1109,7 @@
       "name": "Tasty Raptor Bites",
       "required_skill": 25,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        25,
-        35,
-        55,
-        75
-      ],
+      "skill_levels": [25, 35, 55, 75],
       "learned": "item",
       "recipe_items": [
         {
@@ -1214,12 +1149,7 @@
       "name": "Venomous Smoothie",
       "required_skill": 25,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        25,
-        30,
-        37,
-        45
-      ],
+      "skill_levels": [25, 30, 37, 45],
       "learned": "item",
       "recipe_items": [
         {
@@ -1264,12 +1194,7 @@
       "name": "Egg Nog",
       "required_skill": 35,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        35,
-        75,
-        95,
-        115
-      ],
+      "skill_levels": [35, 75, 95, 115],
       "learned": "item",
       "recipe_items": [
         {
@@ -1319,12 +1244,7 @@
       "name": "Pincer Bites",
       "required_skill": 35,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        35,
-        40,
-        47,
-        55
-      ],
+      "skill_levels": [35, 40, 47, 55],
       "learned": "item",
       "recipe_items": [
         {
@@ -1364,12 +1284,7 @@
       "name": "Roasted Kodo Meat",
       "required_skill": 35,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        35,
-        75,
-        95,
-        115
-      ],
+      "skill_levels": [35, 75, 95, 115],
       "learned": "item",
       "recipe_items": [
         {
@@ -1409,12 +1324,7 @@
       "name": "Smoked Bear Meat",
       "required_skill": 40,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        40,
-        80,
-        100,
-        120
-      ],
+      "skill_levels": [40, 80, 100, 120],
       "learned": "item",
       "recipe_items": [
         {
@@ -1449,12 +1359,7 @@
       "name": "Fillet of Frenzy",
       "required_skill": 50,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        50,
-        90,
-        110,
-        130
-      ],
+      "skill_levels": [50, 90, 110, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -1494,12 +1399,7 @@
       "name": "Goretusk Liver Pie",
       "required_skill": 50,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        50,
-        90,
-        110,
-        130
-      ],
+      "skill_levels": [50, 90, 110, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -1539,12 +1439,7 @@
       "name": "Loch Frenzy Delight",
       "required_skill": 50,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        50,
-        90,
-        110,
-        130
-      ],
+      "skill_levels": [50, 90, 110, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -1584,12 +1479,7 @@
       "name": "Longjaw Mud Snapper",
       "required_skill": 50,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        50,
-        90,
-        110,
-        130
-      ],
+      "skill_levels": [50, 90, 110, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -1624,12 +1514,7 @@
       "name": "Rainbow Fin Albacore",
       "required_skill": 50,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        50,
-        90,
-        110,
-        130
-      ],
+      "skill_levels": [50, 90, 110, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -1664,12 +1549,7 @@
       "name": "Spiced Wolf Meat",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        50,
-        70,
-        90
-      ],
+      "skill_levels": [null, 50, 70, 90],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1701,12 +1581,7 @@
       "name": "Strider Stew",
       "required_skill": 50,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        50,
-        90,
-        110,
-        130
-      ],
+      "skill_levels": [50, 90, 110, 130],
       "learned": "item",
       "recipe_items": [
         {
@@ -1746,12 +1621,7 @@
       "name": "Blood Sausage",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        100,
-        120,
-        140
-      ],
+      "skill_levels": [60, 100, 120, 140],
       "learned": "item",
       "recipe_items": [
         {
@@ -1796,12 +1666,7 @@
       "name": "Thistle Tea",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        100,
-        120,
-        140
-      ],
+      "skill_levels": [60, 100, 120, 140],
       "learned": "item",
       "recipe_items": [
         {
@@ -1848,12 +1713,7 @@
       "name": "Breakfast Omelette",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        80,
-        87,
-        95
-      ],
+      "skill_levels": [75, 80, 87, 95],
       "learned": "item",
       "recipe_items": [
         {
@@ -1896,12 +1756,7 @@
       "name": "Twice-Spiced Raptor Slice",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        115,
-        132,
-        150
-      ],
+      "skill_levels": [75, 115, 132, 150],
       "learned": "item",
       "recipe_items": [
         {
@@ -1944,12 +1799,7 @@
       "name": "Westfall Stew",
       "required_skill": 75,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        75,
-        115,
-        135,
-        155
-      ],
+      "skill_levels": [75, 115, 135, 155],
       "learned": "item",
       "recipe_items": [
         {
@@ -1994,12 +1844,7 @@
       "name": "Crocolisk Steak",
       "required_skill": 80,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        80,
-        120,
-        140,
-        160
-      ],
+      "skill_levels": [80, 120, 140, 160],
       "learned": "item",
       "recipe_items": [
         {
@@ -2039,12 +1884,7 @@
       "name": "Smoked Sagefish",
       "required_skill": 80,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        80,
-        120,
-        140,
-        160
-      ],
+      "skill_levels": [80, 120, 140, 160],
       "learned": "item",
       "recipe_items": [
         {
@@ -2084,12 +1924,7 @@
       "name": "Cooked Crab Claw",
       "required_skill": 85,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        85,
-        125,
-        145,
-        165
-      ],
+      "skill_levels": [85, 125, 145, 165],
       "learned": "item",
       "recipe_items": [
         {
@@ -2129,12 +1964,7 @@
       "name": "Savory Deviate Delight",
       "required_skill": 85,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        85,
-        125,
-        145,
-        165
-      ],
+      "skill_levels": [85, 125, 145, 165],
       "learned": "item",
       "recipe_items": [
         {
@@ -2174,12 +2004,7 @@
       "name": "Savory Whimsyfin Delight",
       "required_skill": 85,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        85,
-        125,
-        145,
-        165
-      ],
+      "skill_levels": [85, 125, 145, 165],
       "learned": "item",
       "recipe_items": [
         {
@@ -2219,12 +2044,7 @@
       "name": "Boiled Clams",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        90,
-        110,
-        130
-      ],
+      "skill_levels": [null, 90, 110, 130],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2256,12 +2076,7 @@
       "name": "Clam Chowder",
       "required_skill": 90,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        90,
-        130,
-        150,
-        170
-      ],
+      "skill_levels": [90, 130, 150, 170],
       "learned": "item",
       "recipe_items": [
         {
@@ -2306,12 +2121,7 @@
       "name": "Coyote Steak",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        90,
-        110,
-        130
-      ],
+      "skill_levels": [null, 90, 110, 130],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2338,12 +2148,7 @@
       "name": "Dig Rat Stew",
       "required_skill": 90,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        90,
-        130,
-        150,
-        170
-      ],
+      "skill_levels": [90, 130, 150, 170],
       "learned": "item",
       "recipe_items": [
         {
@@ -2378,12 +2183,7 @@
       "name": "Murloc Fin Soup",
       "required_skill": 90,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        90,
-        130,
-        150,
-        170
-      ],
+      "skill_levels": [90, 130, 150, 170],
       "learned": "item",
       "recipe_items": [
         {
@@ -2423,12 +2223,7 @@
       "name": "Bristle Whisker Catfish",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        140,
-        160,
-        180
-      ],
+      "skill_levels": [100, 140, 160, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -2463,12 +2258,7 @@
       "name": "Crispy Lizard Tail",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        140,
-        160,
-        180
-      ],
+      "skill_levels": [100, 140, 160, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -2508,12 +2298,7 @@
       "name": "Redridge Goulash",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        135,
-        155,
-        175
-      ],
+      "skill_levels": [100, 135, 155, 175],
       "learned": "item",
       "recipe_items": [
         {
@@ -2553,12 +2338,7 @@
       "name": "Royal Tea",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        105,
-        115,
-        125
-      ],
+      "skill_levels": [100, 105, 115, 125],
       "learned": "item",
       "recipe_items": [
         {
@@ -2601,12 +2381,7 @@
       "name": "Seasoned Wolf Kabob",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        140,
-        160,
-        180
-      ],
+      "skill_levels": [100, 140, 160, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -2646,12 +2421,7 @@
       "name": "Slimy Smoothie",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        105,
-        112,
-        120
-      ],
+      "skill_levels": [100, 105, 112, 120],
       "learned": "item",
       "recipe_items": [
         {
@@ -2696,12 +2466,7 @@
       "name": "Big Bear Steak",
       "required_skill": 110,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        110,
-        150,
-        170,
-        190
-      ],
+      "skill_levels": [110, 150, 170, 190],
       "learned": "item",
       "recipe_items": [
         {
@@ -2741,12 +2506,7 @@
       "name": "Gooey Spider Cake",
       "required_skill": 110,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        110,
-        150,
-        170,
-        190
-      ],
+      "skill_levels": [110, 150, 170, 190],
       "learned": "item",
       "recipe_items": [
         {
@@ -2786,12 +2546,7 @@
       "name": "Lean Venison",
       "required_skill": 110,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        110,
-        150,
-        170,
-        190
-      ],
+      "skill_levels": [110, 150, 170, 190],
       "learned": "item",
       "recipe_items": [
         {
@@ -2831,12 +2586,7 @@
       "name": "Succulent Pork Ribs",
       "required_skill": 110,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        110,
-        130,
-        150,
-        170
-      ],
+      "skill_levels": [110, 130, 150, 170],
       "learned": "item",
       "recipe_items": [
         {
@@ -2876,12 +2626,7 @@
       "name": "Crab Cake",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        115,
-        135,
-        155
-      ],
+      "skill_levels": [null, 115, 135, 155],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2913,12 +2658,7 @@
       "name": "Crocolisk Gumbo",
       "required_skill": 120,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        120,
-        160,
-        180,
-        200
-      ],
+      "skill_levels": [120, 160, 180, 200],
       "learned": "item",
       "recipe_items": [
         {
@@ -2958,12 +2698,7 @@
       "name": "Dry Pork Ribs",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        120,
-        140,
-        160
-      ],
+      "skill_levels": [null, 120, 140, 160],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2995,12 +2730,7 @@
       "name": "Hot Lion Chops",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        175,
-        195,
-        215
-      ],
+      "skill_levels": [125, 175, 195, 215],
       "learned": "item",
       "recipe_items": [
         {
@@ -3040,12 +2770,7 @@
       "name": "Lean Wolf Steak",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        165,
-        185,
-        205
-      ],
+      "skill_levels": [125, 165, 185, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -3085,12 +2810,7 @@
       "name": "Mrrggl Smrrthle",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        135,
-        140,
-        145
-      ],
+      "skill_levels": [125, 135, 140, 145],
       "learned": "item",
       "recipe_items": [
         {
@@ -3135,12 +2855,7 @@
       "name": "Root Tea",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        155,
-        170,
-        185
-      ],
+      "skill_levels": [125, 155, 170, 185],
       "learned": "item",
       "recipe_items": [
         {
@@ -3183,12 +2898,7 @@
       "name": "Curiously Tasty Omelet",
       "required_skill": 130,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        130,
-        170,
-        190,
-        210
-      ],
+      "skill_levels": [130, 170, 190, 210],
       "learned": "item",
       "recipe_items": [
         {
@@ -3228,12 +2938,7 @@
       "name": "Heavy Crocolisk Stew",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        160,
-        180,
-        200
-      ],
+      "skill_levels": [150, 160, 180, 200],
       "learned": "item",
       "recipe_items": [
         {
@@ -3273,12 +2978,7 @@
       "name": "Tasty Lion Steak",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        190,
-        210,
-        230
-      ],
+      "skill_levels": [150, 190, 210, 230],
       "learned": "item",
       "recipe_items": [
         {
@@ -3318,12 +3018,7 @@
       "name": "Goblin Deviled Clams",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        165,
-        185,
-        205
-      ],
+      "skill_levels": [null, 165, 185, 205],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3355,12 +3050,7 @@
       "name": "Barbecued Buzzard Wing",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        215,
-        235,
-        255
-      ],
+      "skill_levels": [175, 215, 235, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -3400,12 +3090,7 @@
       "name": "Bear Brisket",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        200,
-        210,
-        220
-      ],
+      "skill_levels": [175, 200, 210, 220],
       "learned": "item",
       "recipe_items": [
         {
@@ -3448,12 +3133,7 @@
       "name": "Carrion Surprise",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        215,
-        235,
-        255
-      ],
+      "skill_levels": [175, 215, 235, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -3493,12 +3173,7 @@
       "name": "Giant Clam Scorcho",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        215,
-        235,
-        255
-      ],
+      "skill_levels": [175, 215, 235, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -3538,12 +3213,7 @@
       "name": "Giant Scrambled Eggs",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        195,
-        207,
-        220
-      ],
+      "skill_levels": [175, 195, 207, 220],
       "learned": "item",
       "recipe_items": [
         {
@@ -3552,7 +3222,7 @@
           "quality": "common",
           "dropped_by": {
             "npc": "Lost One Cook",
-            "drop_chance_pct": 92
+            "drop_chance_pct": 92.0
           },
           "reputation": null
         }
@@ -3586,12 +3256,7 @@
       "name": "Hot Wolf Ribs",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        215,
-        235,
-        255
-      ],
+      "skill_levels": [175, 215, 235, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -3631,12 +3296,7 @@
       "name": "Jungle Stew",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        215,
-        235,
-        255
-      ],
+      "skill_levels": [175, 215, 235, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -3681,12 +3341,7 @@
       "name": "Mithril Headed Trout",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        215,
-        235,
-        255
-      ],
+      "skill_levels": [175, 215, 235, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -3721,12 +3376,7 @@
       "name": "Mystery Stew",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        215,
-        235,
-        255
-      ],
+      "skill_levels": [175, 215, 235, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -3766,12 +3416,7 @@
       "name": "Roast Raptor",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        215,
-        235,
-        255
-      ],
+      "skill_levels": [175, 215, 235, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -3811,12 +3456,7 @@
       "name": "Rockscale Cod",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        190,
-        210,
-        230
-      ],
+      "skill_levels": [175, 190, 210, 230],
       "learned": "item",
       "recipe_items": [
         {
@@ -3851,12 +3491,7 @@
       "name": "Sagefish Delight",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        215,
-        235,
-        255
-      ],
+      "skill_levels": [175, 215, 235, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -3896,12 +3531,7 @@
       "name": "Soothing Turtle Bisque",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        215,
-        235,
-        255
-      ],
+      "skill_levels": [175, 215, 235, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -3941,12 +3571,7 @@
       "name": "Calcified Smoothie",
       "required_skill": 180,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        180,
-        185,
-        190,
-        195
-      ],
+      "skill_levels": [180, 185, 190, 195],
       "learned": "item",
       "recipe_items": [
         {
@@ -3991,12 +3616,7 @@
       "name": "Raging Raptor Ribs",
       "required_skill": 180,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        180,
-        280,
-        295,
-        310
-      ],
+      "skill_levels": [180, 280, 295, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -4039,12 +3659,7 @@
       "name": "Triage Tea",
       "required_skill": 180,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        180,
-        195,
-        215,
-        235
-      ],
+      "skill_levels": [180, 195, 215, 235],
       "learned": "item",
       "recipe_items": [
         {
@@ -4087,12 +3702,7 @@
       "name": "Plain Ol' Paletusk",
       "required_skill": 185,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        185,
-        200,
-        215,
-        230
-      ],
+      "skill_levels": [185, 200, 215, 230],
       "learned": "item",
       "recipe_items": [
         {
@@ -4132,12 +3742,7 @@
       "name": "Briny Seafood Stew",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        220,
-        230,
-        240
-      ],
+      "skill_levels": [200, 220, 230, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -4182,12 +3787,7 @@
       "name": "Dragonbreath Chili",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        240,
-        260,
-        280
-      ],
+      "skill_levels": [200, 240, 260, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -4235,12 +3835,7 @@
       "name": "Heavy Kodo Stew",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        240,
-        260,
-        280
-      ],
+      "skill_levels": [200, 240, 260, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -4285,12 +3880,7 @@
       "name": "Spicy Smoothie",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        215,
-        220,
-        225
-      ],
+      "skill_levels": [200, 215, 220, 225],
       "learned": "item",
       "recipe_items": [
         {
@@ -4335,12 +3925,7 @@
       "name": "Sunny Tea",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        220,
-        235,
-        250
-      ],
+      "skill_levels": [200, 220, 235, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -4383,12 +3968,7 @@
       "name": "Spinefin Halibut",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        210,
-        215,
-        220
-      ],
+      "skill_levels": [null, 210, 215, 220],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4415,12 +3995,7 @@
       "name": "Goldthorn Tea",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        215,
-        235,
-        255
-      ],
+      "skill_levels": [null, 215, 235, 255],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4452,12 +4027,7 @@
       "name": "Cooked Glossy Mightfish",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        265,
-        285,
-        305
-      ],
+      "skill_levels": [225, 265, 285, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -4497,12 +4067,7 @@
       "name": "Filet of Redgill",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        265,
-        285,
-        305
-      ],
+      "skill_levels": [225, 265, 285, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -4537,12 +4102,7 @@
       "name": "Monster Omelet",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        265,
-        285,
-        305
-      ],
+      "skill_levels": [225, 265, 285, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -4582,12 +4142,7 @@
       "name": "Plated Armorfish",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        245,
-        250,
-        255
-      ],
+      "skill_levels": [225, 245, 250, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -4627,12 +4182,7 @@
       "name": "Raptor Rouladen",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        230,
-        237,
-        245
-      ],
+      "skill_levels": [225, 230, 237, 245],
       "learned": "item",
       "recipe_items": [
         {
@@ -4675,12 +4225,7 @@
       "name": "Savory Stag Sliders",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        230,
-        237,
-        245
-      ],
+      "skill_levels": [225, 230, 237, 245],
       "learned": "item",
       "recipe_items": [
         {
@@ -4720,12 +4265,7 @@
       "name": "Spiced Chili Crab",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        265,
-        285,
-        305
-      ],
+      "skill_levels": [225, 265, 285, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -4765,12 +4305,7 @@
       "name": "Spotted Yellowtail",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        265,
-        285,
-        305
-      ],
+      "skill_levels": [225, 265, 285, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -4805,12 +4340,7 @@
       "name": "Tender Wolf Steak",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        265,
-        285,
-        305
-      ],
+      "skill_levels": [225, 265, 285, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -4850,12 +4380,7 @@
       "name": "Undermine Clam Chowder",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        265,
-        285,
-        305
-      ],
+      "skill_levels": [225, 265, 285, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -4900,12 +4425,7 @@
       "name": "Grilled Squid",
       "required_skill": 240,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        240,
-        280,
-        300,
-        320
-      ],
+      "skill_levels": [240, 280, 300, 320],
       "learned": "item",
       "recipe_items": [
         {
@@ -4945,12 +4465,7 @@
       "name": "Hot Smoked Bass",
       "required_skill": 240,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        240,
-        280,
-        300,
-        320
-      ],
+      "skill_levels": [240, 280, 300, 320],
       "learned": "item",
       "recipe_items": [
         {
@@ -4990,12 +4505,7 @@
       "name": "Spider Sausage",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        240,
-        260,
-        280
-      ],
+      "skill_levels": [null, 240, 260, 280],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5022,12 +4532,7 @@
       "name": "Nightfin Soup",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        290,
-        310,
-        330
-      ],
+      "skill_levels": [250, 290, 310, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -5067,12 +4572,7 @@
       "name": "Poached Sunscale Salmon",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        290,
-        310,
-        330
-      ],
+      "skill_levels": [250, 290, 310, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -5107,12 +4607,7 @@
       "name": "Sage's Tea",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        260,
-        275,
-        290
-      ],
+      "skill_levels": [250, 260, 275, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -5155,12 +4650,7 @@
       "name": "Wicked Smoothie",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        255,
-        262,
-        270
-      ],
+      "skill_levels": [250, 255, 262, 270],
       "learned": "item",
       "recipe_items": [
         {
@@ -5205,12 +4695,7 @@
       "name": "Baked Salmon",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        315,
-        335,
-        355
-      ],
+      "skill_levels": [275, 315, 335, 355],
       "learned": "item",
       "recipe_items": [
         {
@@ -5250,12 +4735,7 @@
       "name": "Bat Hachee",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        280,
-        295,
-        310
-      ],
+      "skill_levels": [275, 280, 295, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -5298,12 +4778,7 @@
       "name": "Bear Bruscitti",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        280,
-        295,
-        310
-      ],
+      "skill_levels": [275, 280, 295, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -5346,12 +4821,7 @@
       "name": "Clam Linguine",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        280,
-        295,
-        310
-      ],
+      "skill_levels": [275, 280, 295, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -5394,12 +4864,7 @@
       "name": "Flank au Poivre",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        285,
-        300,
-        315
-      ],
+      "skill_levels": [275, 285, 300, 315],
       "learned": "item",
       "recipe_items": [
         {
@@ -5442,12 +4907,7 @@
       "name": "Lobster Stew",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        315,
-        335,
-        355
-      ],
+      "skill_levels": [275, 315, 335, 355],
       "learned": "item",
       "recipe_items": [
         {
@@ -5487,12 +4947,7 @@
       "name": "Mightfish Steak",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        315,
-        335,
-        355
-      ],
+      "skill_levels": [275, 315, 335, 355],
       "learned": "item",
       "recipe_items": [
         {
@@ -5537,12 +4992,7 @@
       "name": "Prehistoric Pulled Raptor",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        280,
-        295,
-        310
-      ],
+      "skill_levels": [275, 280, 295, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -5582,12 +5032,7 @@
       "name": "Runn Tum Tuber Surprise",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        315,
-        335,
-        355
-      ],
+      "skill_levels": [275, 315, 335, 355],
       "learned": "item",
       "recipe_items": [
         {
@@ -5630,12 +5075,7 @@
       "name": "Savory Turtle Stew",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        280,
-        295,
-        310
-      ],
+      "skill_levels": [275, 280, 295, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -5678,12 +5118,7 @@
       "name": "Soaring Pamplona",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        280,
-        295,
-        310
-      ],
+      "skill_levels": [275, 280, 295, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -5723,12 +5158,7 @@
       "name": "Steaming Stag Steak",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        280,
-        295,
-        310
-      ],
+      "skill_levels": [275, 280, 295, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -5768,12 +5198,7 @@
       "name": "Sweetpaw Jam",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        280,
-        282,
-        285
-      ],
+      "skill_levels": [275, 280, 282, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -5816,12 +5241,7 @@
       "name": "Swiftstrike Steak",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        280,
-        295,
-        310
-      ],
+      "skill_levels": [275, 280, 295, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -5864,12 +5284,7 @@
       "name": "Dirge's Kickin' Chimaerok Chops",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        325,
-        345,
-        365
-      ],
+      "skill_levels": [300, 325, 345, 365],
       "learned": "item",
       "recipe_items": [
         {
@@ -5919,12 +5334,7 @@
       "name": "Smoked Desert Dumplings",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        325,
-        345,
-        365
-      ],
+      "skill_levels": [null, 325, 345, 365],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -6074,7 +5484,8 @@
     "The client does not record the skill a trainer recipe needs, so trainer recipes show \"?\" for their orange threshold. Recipes taught by an item show the item's required skill.",
     "Trainers, their locations and training costs are not researched.",
     "Which recipe items are sold by vendors (and for how much) is not on the tooltip API. Drop sources are listed where Wowhead gives one.",
-    "A few recipes without a recipe item are taught by quests, not trainers; the client does not say which."
+    "A few recipes without a recipe item are taught by quests, not trainers; the client does not say which.",
+    "Which zones and creatures the new Forever ingredients come from is not researched."
   ],
   "fetched": "2026-12-05",
   "recipes_build": "1.60.1.71309"

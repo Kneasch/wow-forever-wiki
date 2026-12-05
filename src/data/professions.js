@@ -145,7 +145,11 @@ function profession(p, ctx) {
     const made = ctx.madeBy(m.item_id), used = ctx.usedBy(m.item_id), camp = ctx.campUses(m.item_id);
     const plannedMade = plannedMadeBy(m.item_id), plannedUsed = plannedUsedBy(m.item_id);
     const names = (rs) => D.andList(rs.map((r) => [r.name]));
-    const madeWith = (rs, also = '') => [`It is${also} made with `, ...D.andList(professionsOf(rs).map((q) => [D.link(q)])), ' by ', ...names(rs.map((x) => x.r)), '.'];
+    // "It is made with Tailoring by Bolt of Linen Cloth" reads badly: name the recipes only when they are named otherwise
+    const madeWith = (rs, also = '') => {
+      const other = rs.map((x) => x.r).filter((r) => r.name !== m.name);
+      return [`It is${also} made with `, ...D.andList(professionsOf(rs).map((q) => [D.link(q)])), ...(other.length ? [' by ', ...names(other)] : []), '.'];
+    };
     const how = nodes.length ? ['It is gathered with ', D.link(P), ' from ', ...D.andList(nodes.map((g) => [D.link(g.name)])), '.']
       : m.skinned ? ['It is gathered with ', D.link(P), ' from the corpses of creatures.', ...(made.length ? [' ', ...madeWith(made, ' also')] : [])]
         : made.length ? madeWith(made)

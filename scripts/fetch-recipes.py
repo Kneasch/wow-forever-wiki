@@ -160,7 +160,7 @@ def main():
     data = {name: json.load(open(f)) for name, f in files.items()}
 
     # ----- Recipes and camp features per profession -----
-    rank_names = {p['name'] for p in order} | {'Smelting', 'Find Minerals', 'Find Herbs', 'Find Fish', 'Basic Campfire'}
+    rank_names = {p['name'] for p in order} | {'Smelting', 'Find Minerals', 'Find Herbs', 'Find Fish', 'Basic Campfire', 'Disenchant'}
     recipes_of = {}
     camp_of = {}
     for name in data:
@@ -307,6 +307,14 @@ def main():
                 r['skill_levels'][2] = (r['skill_levels'][1] + r['skill_levels'][3]) // 2
             if prev and prev.get('description'):
                 r['description'] = prev['description']
+            # Without tooltips (--no-tooltips, or a failed request) keep what an earlier run fetched
+            if prev and not r.get('icon') and prev.get('icon'):
+                r['icon'] = prev['icon']
+            prev_items = {x['item_id']: x for x in (prev or {}).get('recipe_items', [])}
+            for x in r['recipe_items']:
+                for k in ('dropped_by', 'reputation'):
+                    if k not in x and k in prev_items.get(x['item_id'], {}):
+                        x[k] = prev_items[x['item_id']][k]
             recipes.append(r)
         d['recipes'] = recipes
         # Recipes guides described before the client had them, now found: drop them from recipes_unresearched

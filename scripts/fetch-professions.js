@@ -151,7 +151,10 @@ async function refreshCamp(c, icons) {
     await pool(d.recipes || [], refreshRecipe);
     await pool(d.camp || [], (c) => refreshCamp(c, icons));
     d.fetched = new Date().toISOString().slice(0, 10);
-    fs.writeFileSync(file, JSON.stringify(d, null, 2).replace(/\[\n\s+([\d.]+),\n\s+([\d.]+)\n\s+\]/g, '[$1, $2]') + '\n');
+    // Coordinate pairs and skill levels ([orange, yellow, green, grey]) on one line, as fetch-recipes.py writes them
+    fs.writeFileSync(file, JSON.stringify(d, null, 2)
+      .replace(/\[\n\s+([\d.]+),\n\s+([\d.]+)\n\s+\]/g, '[$1, $2]')
+      .replace(/\[\n\s+([\d.]+|null),\n\s+([\d.]+),\n\s+([\d.]+),\n\s+([\d.]+)\n\s+\]/g, '[$1, $2, $3, $4]') + '\n');
   }
   fs.writeFileSync(ICON_MAP, JSON.stringify(Object.fromEntries(Object.entries(icons).sort(([a], [b]) => a - b)), null, 2) + '\n');
   fs.mkdirSync(ICON_DIR, { recursive: true });

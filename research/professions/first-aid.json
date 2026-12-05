@@ -73,12 +73,7 @@
       "name": "Linen Bandage",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        30,
-        45,
-        60
-      ],
+      "skill_levels": [1, 30, 45, 60],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -105,12 +100,7 @@
       "name": "Heavy Linen Bandage",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        50,
-        75,
-        100
-      ],
+      "skill_levels": [null, 50, 75, 100],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -137,12 +127,7 @@
       "name": "Minor Healing Potion",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        55,
-        75,
-        95
-      ],
+      "skill_levels": [null, 55, 75, 95],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -179,12 +164,7 @@
       "name": "Anti-Venom",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        80,
-        115,
-        150
-      ],
+      "skill_levels": [null, 80, 115, 150],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -211,12 +191,7 @@
       "name": "Wool Bandage",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        80,
-        115,
-        150
-      ],
+      "skill_levels": [null, 80, 115, 150],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -243,12 +218,7 @@
       "name": "Lesser Healing Potion",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        85,
-        105,
-        125
-      ],
+      "skill_levels": [null, 85, 105, 125],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -285,12 +255,7 @@
       "name": "Simple Poultice",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        90,
-        125,
-        160
-      ],
+      "skill_levels": [null, 90, 125, 160],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -327,12 +292,7 @@
       "name": "Heavy Wool Bandage",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        115,
-        150,
-        185
-      ],
+      "skill_levels": [null, 115, 150, 185],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -359,12 +319,7 @@
       "name": "Woolen Tourniquet",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        120,
-        155,
-        190
-      ],
+      "skill_levels": [null, 120, 155, 190],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -396,12 +351,7 @@
       "name": "Strong Anti-Venom",
       "required_skill": 130,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        130,
-        130,
-        165,
-        200
-      ],
+      "skill_levels": [130, 130, 165, 200],
       "learned": "item",
       "recipe_items": [
         {
@@ -436,12 +386,7 @@
       "name": "Healing Potion",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        135,
-        155,
-        175
-      ],
+      "skill_levels": [null, 135, 155, 175],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -478,12 +423,7 @@
       "name": "Clever Poultice",
       "required_skill": 140,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        140,
-        160,
-        190,
-        220
-      ],
+      "skill_levels": [140, 160, 190, 220],
       "learned": "item",
       "recipe_items": [
         {
@@ -531,12 +471,7 @@
       "name": "Silk Bandage",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        150,
-        180,
-        210
-      ],
+      "skill_levels": [null, 150, 180, 210],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -563,12 +498,7 @@
       "name": "Greater Healing Potion",
       "required_skill": 155,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        155,
-        175,
-        195,
-        215
-      ],
+      "skill_levels": [155, 175, 195, 215],
       "learned": "item",
       "recipe_items": [
         {
@@ -616,12 +546,7 @@
       "name": "Heavy Silk Bandage",
       "required_skill": 180,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        180,
-        180,
-        210,
-        240
-      ],
+      "skill_levels": [180, 180, 210, 240],
       "learned": "item",
       "recipe_items": [
         {
@@ -656,12 +581,7 @@
       "name": "Leather Tourniquet",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        220,
-        250,
-        280
-      ],
+      "skill_levels": [200, 220, 250, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -704,12 +624,7 @@
       "name": "Mageweave Bandage",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        210,
-        240,
-        270
-      ],
+      "skill_levels": [210, 210, 240, 270],
       "learned": "item",
       "recipe_items": [
         {
@@ -744,12 +659,7 @@
       "name": "Superior Poultice",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        225,
-        255,
-        285
-      ],
+      "skill_levels": [210, 225, 255, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -797,12 +707,7 @@
       "name": "Potent Anti-Venom",
       "required_skill": 215,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        215,
-        230,
-        260,
-        290
-      ],
+      "skill_levels": [215, 230, 260, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -840,12 +745,7 @@
       "name": "Superior Healing Potion",
       "required_skill": 215,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        215,
-        230,
-        250,
-        270
-      ],
+      "skill_levels": [215, 230, 250, 270],
       "learned": "item",
       "recipe_items": [
         {
@@ -893,12 +793,7 @@
       "name": "Heavy Mageweave Bandage",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        240,
-        270,
-        300
-      ],
+      "skill_levels": [null, 240, 270, 300],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -925,12 +820,7 @@
       "name": "Runecloth Bandage",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        260,
-        290,
-        320
-      ],
+      "skill_levels": [null, 260, 290, 320],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -957,12 +847,7 @@
       "name": "Surgical Tourniquet",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        280,
-        310,
-        340
-      ],
+      "skill_levels": [265, 280, 310, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -1010,12 +895,7 @@
       "name": "Major Healing Potion",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        290,
-        310,
-        330
-      ],
+      "skill_levels": [275, 290, 310, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -1060,12 +940,7 @@
       "name": "Powerful Poultice",
       "required_skill": 280,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        280,
-        295,
-        325,
-        355
-      ],
+      "skill_levels": [280, 295, 325, 355],
       "learned": "item",
       "recipe_items": [
         {
@@ -1110,12 +985,7 @@
       "name": "Heavy Runecloth Bandage",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        290,
-        320,
-        350
-      ],
+      "skill_levels": [null, 290, 320, 350],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1142,12 +1012,7 @@
       "name": "Powerful Anti-Venom",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        300,
-        330,
-        360
-      ],
+      "skill_levels": [300, 300, 330, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -1271,7 +1136,8 @@
     "The client does not record the skill a trainer recipe needs, so trainer recipes show \"?\" for their orange threshold. Recipes taught by an item show the item's required skill.",
     "Trainers, their locations and training costs are not researched.",
     "Which recipe items are sold by vendors (and for how much) is not on the tooltip API. Drop sources are listed where Wowhead gives one.",
-    "A few recipes without a recipe item are taught by quests, not trainers; the client does not say which."
+    "A few recipes without a recipe item are taught by quests, not trainers; the client does not say which.",
+    "Where the First Aid recipe books and the new bandage recipes are learned beyond what the recipe items say is not researched."
   ],
   "fetched": "2026-12-05",
   "recipes_build": "1.60.1.71309"

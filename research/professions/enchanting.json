@@ -484,37 +484,11 @@
   ],
   "recipes": [
     {
-      "spell_id": 13262,
-      "name": "Disenchant",
-      "required_skill": 1,
-      "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        20,
-        40,
-        60
-      ],
-      "learned": "profession",
-      "recipe_items": [],
-      "reagents": [],
-      "creates": null,
-      "focus": null,
-      "tools": [],
-      "new_in_forever": false,
-      "basis": "client",
-      "icon": "spell_holy_removecurse"
-    },
-    {
       "spell_id": 1245320,
       "name": "Dust to Motes",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        10,
-        12,
-        15
-      ],
+      "skill_levels": [1, 10, 12, 15],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -541,12 +515,7 @@
       "name": "Enchant Bracer - Inferior Stamina",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        20,
-        22,
-        25
-      ],
+      "skill_levels": [1, 20, 22, 25],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -568,12 +537,7 @@
       "name": "Enchant Bracer - Minor Deflect",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        80,
-        100,
-        120
-      ],
+      "skill_levels": [1, 80, 100, 120],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -595,12 +559,7 @@
       "name": "Novice's Practice Wand",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        10,
-        12,
-        15
-      ],
+      "skill_levels": [1, 10, 12, 15],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -632,12 +591,7 @@
       "name": "Runed Copper Rod",
       "required_skill": 1,
       "skill_basis": "learned with the profession",
-      "skill_levels": [
-        1,
-        5,
-        7,
-        10
-      ],
+      "skill_levels": [1, 5, 7, 10],
       "learned": "profession",
       "recipe_items": [],
       "reagents": [
@@ -669,12 +623,7 @@
       "name": "Minor Wizard Oil",
       "required_skill": 5,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        5,
-        30,
-        47,
-        65
-      ],
+      "skill_levels": [5, 30, 47, 65],
       "learned": "item",
       "recipe_items": [
         {
@@ -719,12 +668,7 @@
       "name": "Enchant Chest - Minor Intellect",
       "required_skill": 20,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        20,
-        80,
-        100,
-        120
-      ],
+      "skill_levels": [20, 80, 100, 120],
       "learned": "item",
       "recipe_items": [
         {
@@ -754,12 +698,7 @@
       "name": "Enchant Bracer - Minor Spirit",
       "required_skill": 60,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        60,
-        105,
-        125,
-        145
-      ],
+      "skill_levels": [60, 105, 125, 145],
       "learned": "item",
       "recipe_items": [
         {
@@ -789,12 +728,7 @@
       "name": "Enchant Bracer - Minor Intellect",
       "required_skill": 70,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        70,
-        110,
-        130,
-        150
-      ],
+      "skill_levels": [70, 110, 130, 150],
       "learned": "item",
       "recipe_items": [
         {
@@ -824,12 +758,7 @@
       "name": "Enchant Chest - Inferior Stamina",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        70,
-        90,
-        110
-      ],
+      "skill_levels": [null, 70, 90, 110],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -851,12 +780,7 @@
       "name": "Lesser Magic Wand",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        75,
-        95,
-        115
-      ],
+      "skill_levels": [null, 75, 95, 115],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -888,12 +812,7 @@
       "name": "Enchant Bracer - Minor Strength",
       "required_skill": 80,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        80,
-        115,
-        135,
-        155
-      ],
+      "skill_levels": [80, 115, 135, 155],
       "learned": "item",
       "recipe_items": [
         {
@@ -923,12 +842,7 @@
       "name": "Enchant Chest - Lesser Intellect",
       "required_skill": 80,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        80,
-        115,
-        135,
-        155
-      ],
+      "skill_levels": [80, 115, 135, 155],
       "learned": "item",
       "recipe_items": [
         {
@@ -961,12 +875,7 @@
       "name": "Enchant Bracer - Minor Healing Power",
       "required_skill": 90,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        90,
-        120,
-        140,
-        160
-      ],
+      "skill_levels": [90, 120, 140, 160],
       "learned": "item",
       "recipe_items": [
         {
@@ -999,12 +908,7 @@
       "name": "Enchant Chest - Minor Absorption",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        90,
-        110,
-        130
-      ],
+      "skill_levels": [null, 90, 110, 130],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1026,12 +930,7 @@
       "name": "Enchant Cloak - Minor Protection",
       "required_skill": 90,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        90,
-        110,
-        130,
-        150
-      ],
+      "skill_levels": [90, 110, 130, 150],
       "learned": "item",
       "recipe_items": [
         {
@@ -1061,12 +960,7 @@
       "name": "Enchant Weapon - Minor Beastslayer",
       "required_skill": 90,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        90,
-        120,
-        140,
-        160
-      ],
+      "skill_levels": [90, 120, 140, 160],
       "learned": "item",
       "recipe_items": [
         {
@@ -1101,12 +995,7 @@
       "name": "Enchant Cloak - Minor Resistance",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        95,
-        115,
-        135
-      ],
+      "skill_levels": [null, 95, 115, 135],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1133,12 +1022,7 @@
       "name": "Enchant 2H Weapon - Lesser Intellect",
       "required_skill": 100,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        100,
-        130,
-        150,
-        170
-      ],
+      "skill_levels": [100, 130, 150, 170],
       "learned": "item",
       "recipe_items": [
         {
@@ -1168,12 +1052,7 @@
       "name": "Enchant Bracer - Minor Stamina",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        100,
-        120,
-        140
-      ],
+      "skill_levels": [null, 100, 120, 140],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1195,12 +1074,7 @@
       "name": "Enchant Chest - Lesser Stamina",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        105,
-        125,
-        145
-      ],
+      "skill_levels": [null, 105, 125, 145],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1227,12 +1101,7 @@
       "name": "Enchant 2H Weapon - Lesser Spirit",
       "required_skill": 110,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        110,
-        135,
-        155,
-        175
-      ],
+      "skill_levels": [110, 135, 155, 175],
       "learned": "item",
       "recipe_items": [
         {
@@ -1267,12 +1136,7 @@
       "name": "Enchant Cloak - Minor Agility",
       "required_skill": 110,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        110,
-        135,
-        155,
-        175
-      ],
+      "skill_levels": [110, 135, 155, 175],
       "learned": "item",
       "recipe_items": [
         {
@@ -1302,12 +1166,7 @@
       "name": "Greater Magic Wand",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        110,
-        130,
-        150
-      ],
+      "skill_levels": [null, 110, 130, 150],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1339,12 +1198,7 @@
       "name": "Enchant Bracer - Minor Agility",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        115,
-        135,
-        155
-      ],
+      "skill_levels": [null, 115, 135, 155],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1371,12 +1225,7 @@
       "name": "Enchant Shield - Lesser Protection",
       "required_skill": 115,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        115,
-        140,
-        160,
-        180
-      ],
+      "skill_levels": [115, 140, 160, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -1411,12 +1260,7 @@
       "name": "Enchant Bracer - Lesser Spirit",
       "required_skill": 120,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        120,
-        145,
-        165,
-        185
-      ],
+      "skill_levels": [120, 145, 165, 185],
       "learned": "item",
       "recipe_items": [
         {
@@ -1446,12 +1290,7 @@
       "name": "Enchant Weapon - Minor Striking",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        120,
-        140,
-        160
-      ],
+      "skill_levels": [null, 120, 140, 160],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1483,12 +1322,7 @@
       "name": "Enchant Boots - Minor Agility",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        150,
-        170,
-        190
-      ],
+      "skill_levels": [125, 150, 170, 190],
       "learned": "item",
       "recipe_items": [
         {
@@ -1523,12 +1357,7 @@
       "name": "Enchant Boots - Minor Stamina",
       "required_skill": 125,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        125,
-        150,
-        170,
-        190
-      ],
+      "skill_levels": [125, 150, 170, 190],
       "learned": "item",
       "recipe_items": [
         {
@@ -1558,12 +1387,7 @@
       "name": "Enchant 2H Weapon - Minor Impact",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        130,
-        150,
-        170
-      ],
+      "skill_levels": [null, 130, 150, 170],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1590,12 +1414,7 @@
       "name": "Enchant Shield - Minor Stamina",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        130,
-        150,
-        170
-      ],
+      "skill_levels": [null, 130, 150, 170],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1622,12 +1441,7 @@
       "name": "Mystic Mushroom",
       "required_skill": 130,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        130,
-        140,
-        160,
-        180
-      ],
+      "skill_levels": [130, 140, 160, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -1677,12 +1491,7 @@
       "name": "Polished Driftwood Icon",
       "required_skill": 130,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        130,
-        140,
-        160,
-        180
-      ],
+      "skill_levels": [130, 140, 160, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -1732,12 +1541,7 @@
       "name": "Runed Silver Rod",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        130,
-        150,
-        170
-      ],
+      "skill_levels": [null, 130, 150, 170],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1779,12 +1583,7 @@
       "name": "Tenets of the Silver Hand",
       "required_skill": 130,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        130,
-        140,
-        160,
-        180
-      ],
+      "skill_levels": [130, 140, 160, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -1834,12 +1633,7 @@
       "name": "Enchant Cloak - Lesser Shadow Resistance",
       "required_skill": 135,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        135,
-        160,
-        180,
-        200
-      ],
+      "skill_levels": [135, 160, 180, 200],
       "learned": "item",
       "recipe_items": [
         {
@@ -1874,12 +1668,7 @@
       "name": "Enchant Bracer - Lesser Agility",
       "required_skill": 140,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        140,
-        165,
-        185,
-        205
-      ],
+      "skill_levels": [140, 165, 185, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -1909,12 +1698,7 @@
       "name": "Enchant Bracer - Lesser Strength",
       "required_skill": 140,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        140,
-        165,
-        185,
-        205
-      ],
+      "skill_levels": [140, 165, 185, 205],
       "learned": "item",
       "recipe_items": [
         {
@@ -1944,12 +1728,7 @@
       "name": "Enchant Cloak - Lesser Protection",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        140,
-        160,
-        180
-      ],
+      "skill_levels": [null, 140, 160, 180],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -1976,12 +1755,7 @@
       "name": "Enchant Weapon - Insight",
       "required_skill": 140,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        140,
-        140,
-        160,
-        180
-      ],
+      "skill_levels": [140, 140, 160, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -2031,12 +1805,7 @@
       "name": "Enchant Weapon - Recovery",
       "required_skill": 140,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        140,
-        140,
-        160,
-        180
-      ],
+      "skill_levels": [140, 140, 160, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -2086,12 +1855,7 @@
       "name": "Enchant Weapon - Revelation",
       "required_skill": 140,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        140,
-        140,
-        160,
-        180
-      ],
+      "skill_levels": [140, 140, 160, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -2141,12 +1905,7 @@
       "name": "Glimmering Staff",
       "required_skill": 140,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        140,
-        140,
-        160,
-        180
-      ],
+      "skill_levels": [140, 140, 160, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -2206,12 +1965,7 @@
       "name": "Orb of Mystic Insight",
       "required_skill": 140,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        140,
-        140,
-        160,
-        180
-      ],
+      "skill_levels": [140, 140, 160, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -2256,12 +2010,7 @@
       "name": "Orb of Souls",
       "required_skill": 140,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        140,
-        140,
-        160,
-        180
-      ],
+      "skill_levels": [140, 140, 160, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -2306,12 +2055,7 @@
       "name": "Soulstaff",
       "required_skill": 140,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        140,
-        140,
-        160,
-        180
-      ],
+      "skill_levels": [140, 140, 160, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -2371,12 +2115,7 @@
       "name": "Enchant Chest - Stamina",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        145,
-        165,
-        185
-      ],
+      "skill_levels": [null, 145, 165, 185],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2403,12 +2142,7 @@
       "name": "Enchant Gloves - Fishing",
       "required_skill": 145,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        145,
-        170,
-        190,
-        210
-      ],
+      "skill_levels": [145, 170, 190, 210],
       "learned": "item",
       "recipe_items": [
         {
@@ -2443,12 +2177,7 @@
       "name": "Enchant Gloves - Herbalism",
       "required_skill": 145,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        145,
-        170,
-        190,
-        210
-      ],
+      "skill_levels": [145, 170, 190, 210],
       "learned": "item",
       "recipe_items": [
         {
@@ -2483,12 +2212,7 @@
       "name": "Enchant Gloves - Mining",
       "required_skill": 145,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        145,
-        170,
-        190,
-        210
-      ],
+      "skill_levels": [145, 170, 190, 210],
       "learned": "item",
       "recipe_items": [
         {
@@ -2523,12 +2247,7 @@
       "name": "Enchant Cloak - Lesser Fire Resistance",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        150,
-        170,
-        190
-      ],
+      "skill_levels": [null, 150, 170, 190],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2555,12 +2274,7 @@
       "name": "Minor Mana Oil",
       "required_skill": 150,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        150,
-        160,
-        170,
-        180
-      ],
+      "skill_levels": [150, 160, 170, 180],
       "learned": "item",
       "recipe_items": [
         {
@@ -2605,12 +2319,7 @@
       "name": "Enchant Bracer - Lesser Stamina",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        155,
-        175,
-        195
-      ],
+      "skill_levels": [null, 155, 175, 195],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2632,12 +2341,7 @@
       "name": "Enchant Shield - Lesser Spirit",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        155,
-        175,
-        195
-      ],
+      "skill_levels": [null, 155, 175, 195],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2664,12 +2368,7 @@
       "name": "Enchant Chest - Lesser Absorption",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        165,
-        185,
-        205
-      ],
+      "skill_levels": [null, 165, 185, 205],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2701,12 +2400,7 @@
       "name": "Enchant Weapon - Lesser Striking",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        165,
-        185,
-        205
-      ],
+      "skill_levels": [null, 165, 185, 205],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2733,12 +2427,7 @@
       "name": "Enchant 2H Weapon - Lesser Impact",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        170,
-        190,
-        210
-      ],
+      "skill_levels": [null, 170, 190, 210],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2765,12 +2454,7 @@
       "name": "Enchant Bracer - Lesser Deflection",
       "required_skill": 170,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        170,
-        190,
-        210,
-        230
-      ],
+      "skill_levels": [170, 190, 210, 230],
       "learned": "item",
       "recipe_items": [
         {
@@ -2805,12 +2489,7 @@
       "name": "Enchant Chest - Intellect",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        170,
-        190,
-        210
-      ],
+      "skill_levels": [null, 170, 190, 210],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2832,12 +2511,7 @@
       "name": "Enchant Bracer - Lesser Intellect",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        175,
-        195,
-        215
-      ],
+      "skill_levels": [null, 175, 195, 215],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2859,12 +2533,7 @@
       "name": "Enchant Chest - Minor Stats",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        175,
-        195,
-        215
-      ],
+      "skill_levels": [null, 175, 195, 215],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2896,12 +2565,7 @@
       "name": "Enchant Cloak - Defense",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        175,
-        195,
-        215
-      ],
+      "skill_levels": [null, 175, 195, 215],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2928,12 +2592,7 @@
       "name": "Enchant Shield - Lesser Stamina",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        175,
-        195,
-        215
-      ],
+      "skill_levels": [null, 175, 195, 215],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -2955,12 +2614,7 @@
       "name": "Enchant Weapon - Lesser Beastslayer",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        195,
-        215,
-        235
-      ],
+      "skill_levels": [175, 195, 215, 235],
       "learned": "item",
       "recipe_items": [
         {
@@ -2995,12 +2649,7 @@
       "name": "Enchant Weapon - Lesser Elemental Slayer",
       "required_skill": 175,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        175,
-        195,
-        215,
-        235
-      ],
+      "skill_levels": [175, 195, 215, 235],
       "learned": "item",
       "recipe_items": [
         {
@@ -3035,12 +2684,7 @@
       "name": "Lesser Mystic Wand",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        175,
-        195,
-        215
-      ],
+      "skill_levels": [null, 175, 195, 215],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3072,12 +2716,7 @@
       "name": "Runed Golden Rod",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        175,
-        195,
-        215
-      ],
+      "skill_levels": [null, 175, 195, 215],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3119,12 +2758,7 @@
       "name": "Enchant Boots - Lesser Agility",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        180,
-        200,
-        220
-      ],
+      "skill_levels": [null, 180, 200, 220],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3146,12 +2780,7 @@
       "name": "Enchant Chest - Greater Stamina",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        180,
-        200,
-        220
-      ],
+      "skill_levels": [null, 180, 200, 220],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3173,12 +2802,7 @@
       "name": "Enchant Bracer - Spirit",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        185,
-        205,
-        225
-      ],
+      "skill_levels": [null, 185, 205, 225],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3200,12 +2824,7 @@
       "name": "Twisted Nether Wand",
       "required_skill": 185,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        185,
-        205,
-        225,
-        245
-      ],
+      "skill_levels": [185, 205, 225, 245],
       "learned": "item",
       "recipe_items": [
         {
@@ -3253,12 +2872,7 @@
       "name": "Enchant Boots - Lesser Spirit",
       "required_skill": 190,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        190,
-        210,
-        230,
-        250
-      ],
+      "skill_levels": [190, 210, 230, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -3288,12 +2902,7 @@
       "name": "Enchant Boots - Lesser Stamina",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        190,
-        210,
-        230
-      ],
+      "skill_levels": [null, 190, 210, 230],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3315,12 +2924,7 @@
       "name": "Enchant Bracer - Agility",
       "required_skill": 190,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        190,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [190, 225, 245, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -3353,12 +2957,7 @@
       "name": "Enchant Bracer - Stamina",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        190,
-        210,
-        230
-      ],
+      "skill_levels": [null, 190, 210, 230],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3380,12 +2979,7 @@
       "name": "Enchant Weapon - Winter's Might",
       "required_skill": 190,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        190,
-        210,
-        230,
-        250
-      ],
+      "skill_levels": [190, 210, 230, 250],
       "learned": "item",
       "recipe_items": [
         {
@@ -3430,12 +3024,7 @@
       "name": "Enchant Cloak - Fire Resistance",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        195,
-        215,
-        235
-      ],
+      "skill_levels": [null, 195, 215, 235],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3462,12 +3051,7 @@
       "name": "Enchant Shield - Lesser Block",
       "required_skill": 195,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        195,
-        215,
-        235,
-        255
-      ],
+      "skill_levels": [195, 215, 235, 255],
       "learned": "item",
       "recipe_items": [
         {
@@ -3507,12 +3091,7 @@
       "name": "Greater Mystic Wand",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        195,
-        215,
-        235
-      ],
+      "skill_levels": [null, 195, 215, 235],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3549,12 +3128,7 @@
       "name": "Enchant Bracer - Strength",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        200,
-        220,
-        240
-      ],
+      "skill_levels": [null, 200, 220, 240],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3576,12 +3150,7 @@
       "name": "Enchant Gloves - Skinning",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        220,
-        240,
-        260
-      ],
+      "skill_levels": [200, 220, 240, 260],
       "learned": "item",
       "recipe_items": [
         {
@@ -3616,12 +3185,7 @@
       "name": "Enchant Shield - Spirit",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        200,
-        220,
-        240
-      ],
+      "skill_levels": [null, 200, 220, 240],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3648,12 +3212,7 @@
       "name": "Lesser Wizard Oil",
       "required_skill": 200,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        200,
-        210,
-        220,
-        230
-      ],
+      "skill_levels": [200, 210, 220, 230],
       "learned": "item",
       "recipe_items": [
         {
@@ -3698,12 +3257,7 @@
       "name": "Enchant Bracer - Lesser Healing Power",
       "required_skill": 205,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        205,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [205, 225, 245, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -3733,12 +3287,7 @@
       "name": "Enchant Chest - Greater Intellect",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        205,
-        225,
-        245
-      ],
+      "skill_levels": [null, 205, 225, 245],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -3760,12 +3309,7 @@
       "name": "Enchant 2H Weapon - Lesser Agility",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        230,
-        250,
-        270
-      ],
+      "skill_levels": [210, 230, 250, 270],
       "learned": "item",
       "recipe_items": [
         {
@@ -3808,12 +3352,7 @@
       "name": "Enchant Necklace - Agility",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [210, 225, 245, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -3863,12 +3402,7 @@
       "name": "Enchant Necklace - Deflection",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [210, 225, 245, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -3918,12 +3452,7 @@
       "name": "Enchant Necklace - Healing Power",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [210, 225, 245, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -3973,12 +3502,7 @@
       "name": "Enchant Necklace - Spell Power",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [210, 225, 245, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -4028,12 +3552,7 @@
       "name": "Enchant Necklace - Strength",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [210, 225, 245, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -4083,12 +3602,7 @@
       "name": "Enchant Shield - Stamina",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        230,
-        250,
-        270
-      ],
+      "skill_levels": [210, 230, 250, 270],
       "learned": "item",
       "recipe_items": [
         {
@@ -4118,12 +3632,7 @@
       "name": "Libram of Invocation",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [210, 225, 245, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -4183,12 +3692,7 @@
       "name": "Talons of Wrath",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [210, 225, 245, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -4248,12 +3752,7 @@
       "name": "Totem of Ancestral Protection",
       "required_skill": 210,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        210,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [210, 225, 245, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -4313,12 +3812,7 @@
       "name": "Dreambough Wand",
       "required_skill": 215,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        215,
-        235,
-        255,
-        275
-      ],
+      "skill_levels": [215, 235, 255, 275],
       "learned": "item",
       "recipe_items": [
         {
@@ -4366,12 +3860,7 @@
       "name": "Enchant Gloves - Advanced Mining",
       "required_skill": 215,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        215,
-        235,
-        255,
-        275
-      ],
+      "skill_levels": [215, 235, 255, 275],
       "learned": "item",
       "recipe_items": [
         {
@@ -4409,12 +3898,7 @@
       "name": "Enchant Weapon - Striking",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        215,
-        235,
-        255
-      ],
+      "skill_levels": [null, 215, 235, 255],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4441,12 +3925,7 @@
       "name": "Dreamstaff",
       "required_skill": 220,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        220,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [220, 225, 245, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -4511,12 +3990,7 @@
       "name": "Enchant 2H Weapon - Impact",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        220,
-        240,
-        260
-      ],
+      "skill_levels": [null, 220, 240, 260],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4543,12 +4017,7 @@
       "name": "Enchant 2H Weapon - Lesser Strength",
       "required_skill": 220,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        220,
-        240,
-        260,
-        280
-      ],
+      "skill_levels": [220, 240, 260, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -4591,12 +4060,7 @@
       "name": "Enchant Bracer - Greater Spirit",
       "required_skill": 220,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        220,
-        240,
-        260,
-        280
-      ],
+      "skill_levels": [220, 240, 260, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -4631,12 +4095,7 @@
       "name": "Enchant Chest - Absorption",
       "required_skill": 220,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        220,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [220, 225, 245, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -4676,12 +4135,7 @@
       "name": "Enchant Chest - Lesser Stats",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        220,
-        240,
-        260
-      ],
+      "skill_levels": [null, 220, 240, 260],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4713,12 +4167,7 @@
       "name": "Radiant Staff",
       "required_skill": 220,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        220,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [220, 225, 245, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -4783,12 +4232,7 @@
       "name": "Runed Truesilver Rod",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        220,
-        240,
-        260
-      ],
+      "skill_levels": [null, 220, 240, 260],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4830,12 +4274,7 @@
       "name": "Truesilver Conduit",
       "required_skill": 220,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        220,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [220, 225, 245, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -4900,12 +4339,7 @@
       "name": "Twisting Essence Jar",
       "required_skill": 220,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        220,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [220, 225, 245, 265],
       "learned": "item",
       "recipe_items": [
         {
@@ -4960,12 +4394,7 @@
       "name": "Enchant Cloak - Greater Defense",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [null, 225, 245, 265],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -4987,12 +4416,7 @@
       "name": "Enchant Cloak - Lesser Agility",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        245,
-        265,
-        285
-      ],
+      "skill_levels": [225, 245, 265, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -5022,12 +4446,7 @@
       "name": "Enchant Cloak - Resistance",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        225,
-        245,
-        265
-      ],
+      "skill_levels": [null, 225, 245, 265],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5049,12 +4468,7 @@
       "name": "Enchant Gloves - Advanced Herbalism",
       "required_skill": 225,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        225,
-        245,
-        265,
-        285
-      ],
+      "skill_levels": [225, 245, 265, 285],
       "learned": "item",
       "recipe_items": [
         {
@@ -5089,12 +4503,7 @@
       "name": "Enchant Bracer - Intellect",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        230,
-        250,
-        270
-      ],
+      "skill_levels": [null, 230, 250, 270],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5116,12 +4525,7 @@
       "name": "Enchant Gloves - Agility",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        230,
-        250,
-        270
-      ],
+      "skill_levels": [null, 230, 250, 270],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5143,12 +4547,7 @@
       "name": "Enchant Weapon - Demonslaying",
       "required_skill": 230,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        230,
-        250,
-        270,
-        290
-      ],
+      "skill_levels": [230, 250, 270, 290],
       "learned": "item",
       "recipe_items": [
         {
@@ -5188,12 +4587,7 @@
       "name": "Enchant Boots - Stamina",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        235,
-        255,
-        275
-      ],
+      "skill_levels": [null, 235, 255, 275],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5215,12 +4609,7 @@
       "name": "Enchant Bracer - Deflection",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        255,
-        275,
-        295
-      ],
+      "skill_levels": [235, 255, 275, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -5255,12 +4644,7 @@
       "name": "Enchant Shield - Frost Resistance",
       "required_skill": 235,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        235,
-        255,
-        275,
-        295
-      ],
+      "skill_levels": [235, 255, 275, 295],
       "learned": "item",
       "recipe_items": [
         {
@@ -5295,12 +4679,7 @@
       "name": "Enchant Bracer - Greater Agility",
       "required_skill": 240,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        240,
-        260,
-        280,
-        300
-      ],
+      "skill_levels": [240, 260, 280, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -5338,12 +4717,7 @@
       "name": "Enchant Chest - Superior Stamina",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        240,
-        260,
-        280
-      ],
+      "skill_levels": [null, 240, 260, 280],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5365,12 +4739,7 @@
       "name": "Enchant Boots - Minor Speed",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        245,
-        265,
-        285
-      ],
+      "skill_levels": [null, 245, 265, 285],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5402,12 +4771,7 @@
       "name": "Enchant Bracer - Greater Stamina",
       "required_skill": 245,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        245,
-        265,
-        285,
-        305
-      ],
+      "skill_levels": [245, 265, 285, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -5437,12 +4801,7 @@
       "name": "Enchant Gloves - Strength",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        245,
-        265,
-        285
-      ],
+      "skill_levels": [null, 245, 265, 285],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5469,12 +4828,7 @@
       "name": "Lesser Eternal Wand",
       "required_skill": 245,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        245,
-        265,
-        285,
-        305
-      ],
+      "skill_levels": [245, 265, 285, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -5522,12 +4876,7 @@
       "name": "Enchant Chest - Superior Intellect",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        250,
-        270,
-        290
-      ],
+      "skill_levels": [null, 250, 270, 290],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5549,12 +4898,7 @@
       "name": "Enchant Gloves - Advanced Skinning",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        290,
-        310
-      ],
+      "skill_levels": [250, 270, 290, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -5592,12 +4936,7 @@
       "name": "Enchant Gloves - Riding Skill",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        270,
-        290,
-        310
-      ],
+      "skill_levels": [250, 270, 290, 310],
       "learned": "item",
       "recipe_items": [
         {
@@ -5632,12 +4971,7 @@
       "name": "Enchant Shield - Greater Spirit",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        250,
-        270,
-        290
-      ],
+      "skill_levels": [null, 250, 270, 290],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5664,12 +4998,7 @@
       "name": "Enchanted Leather",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        250,
-        255,
-        260
-      ],
+      "skill_levels": [null, 250, 255, 260],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5701,12 +5030,7 @@
       "name": "Enchanted Thorium",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        250,
-        255,
-        260
-      ],
+      "skill_levels": [null, 250, 255, 260],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5738,12 +5062,7 @@
       "name": "Lesser Mana Oil",
       "required_skill": 250,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        250,
-        260,
-        270,
-        280
-      ],
+      "skill_levels": [250, 260, 270, 280],
       "learned": "item",
       "recipe_items": [
         {
@@ -5788,12 +5107,7 @@
       "name": "Enchant Boots - Agility",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        255,
-        275,
-        295
-      ],
+      "skill_levels": [null, 255, 275, 295],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5815,12 +5129,7 @@
       "name": "Enchant Bracer - Greater Intellect",
       "required_skill": 255,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        255,
-        275,
-        295,
-        315
-      ],
+      "skill_levels": [255, 275, 295, 315],
       "learned": "item",
       "recipe_items": [
         {
@@ -5853,12 +5162,7 @@
       "name": "Enchant 2H Weapon - Greater Impact",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        260,
-        280,
-        300
-      ],
+      "skill_levels": [null, 260, 280, 300],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5885,12 +5189,7 @@
       "name": "Enchant Boots - Greater Stamina",
       "required_skill": 260,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        260,
-        280,
-        300,
-        320
-      ],
+      "skill_levels": [260, 280, 300, 320],
       "learned": "item",
       "recipe_items": [
         {
@@ -5920,12 +5219,7 @@
       "name": "Enchant Bracer - Greater Strength",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        260,
-        280,
-        300
-      ],
+      "skill_levels": [null, 260, 280, 300],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -5952,12 +5246,7 @@
       "name": "Dormant Heart of the Mountain",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        305,
-        325
-      ],
+      "skill_levels": [265, 285, 305, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -6005,12 +5294,7 @@
       "name": "Enchant Chest - Stats",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        265,
-        285,
-        305
-      ],
+      "skill_levels": [null, 265, 285, 305],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -6042,12 +5326,7 @@
       "name": "Enchant Cloak - Greater Resistance",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        305,
-        325
-      ],
+      "skill_levels": [265, 285, 305, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -6105,12 +5384,7 @@
       "name": "Enchant Shield - Greater Stamina",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        305,
-        325
-      ],
+      "skill_levels": [265, 285, 305, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -6140,12 +5414,7 @@
       "name": "Enchant Weapon - Fiery Weapon",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        305,
-        325
-      ],
+      "skill_levels": [265, 285, 305, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -6183,12 +5452,7 @@
       "name": "Enchant Weapon - Greater Striking",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        265,
-        285,
-        305
-      ],
+      "skill_levels": [null, 265, 285, 305],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -6215,12 +5479,7 @@
       "name": "Frozen Heart of the Mountain",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        305,
-        325
-      ],
+      "skill_levels": [265, 285, 305, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -6268,12 +5527,7 @@
       "name": "Molten Heart of the Mountain",
       "required_skill": 265,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        265,
-        285,
-        305,
-        325
-      ],
+      "skill_levels": [265, 285, 305, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -6321,12 +5575,7 @@
       "name": "Enchant Bracer - Superior Spirit",
       "required_skill": 270,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        270,
-        290,
-        310,
-        330
-      ],
+      "skill_levels": [270, 290, 310, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -6361,12 +5610,7 @@
       "name": "Enchant Gloves - Greater Agility",
       "required_skill": 270,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        270,
-        290,
-        310,
-        330
-      ],
+      "skill_levels": [270, 290, 310, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -6401,12 +5645,7 @@
       "name": "Enchant Gloves - Minor Haste",
       "required_skill": null,
       "skill_basis": null,
-      "skill_levels": [
-        null,
-        270,
-        290,
-        310
-      ],
+      "skill_levels": [null, 270, 290, 310],
       "learned": "trainer",
       "recipe_items": [],
       "reagents": [
@@ -6433,12 +5672,7 @@
       "name": "Brilliant Wand",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [275, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -6488,12 +5722,7 @@
       "name": "Enchant Boots - Spirit",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        295,
-        315,
-        335
-      ],
+      "skill_levels": [275, 295, 315, 335],
       "learned": "item",
       "recipe_items": [
         {
@@ -6528,12 +5757,7 @@
       "name": "Enchant Chest - Major Stamina",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        295,
-        315,
-        335
-      ],
+      "skill_levels": [275, 295, 315, 335],
       "learned": "item",
       "recipe_items": [
         {
@@ -6571,12 +5795,7 @@
       "name": "Greater Eternal Wand",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        285,
-        295,
-        305
-      ],
+      "skill_levels": [275, 285, 295, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -6585,7 +5804,7 @@
           "quality": "uncommon",
           "dropped_by": {
             "npc": "Flamekin Torcher",
-            "drop_chance_pct": 1
+            "drop_chance_pct": 1.0
           },
           "reputation": null
         }
@@ -6624,12 +5843,7 @@
       "name": "Wizard Oil",
       "required_skill": 275,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        275,
-        285,
-        295,
-        305
-      ],
+      "skill_levels": [275, 285, 295, 305],
       "learned": "item",
       "recipe_items": [
         {
@@ -6674,12 +5888,7 @@
       "name": "Enchant Boots - Speed",
       "required_skill": 280,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        280,
-        280,
-        290,
-        300
-      ],
+      "skill_levels": [280, 280, 290, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -6724,12 +5933,7 @@
       "name": "Enchant Shield - Superior Spirit",
       "required_skill": 280,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        280,
-        300,
-        320,
-        340
-      ],
+      "skill_levels": [280, 300, 320, 340],
       "learned": "item",
       "recipe_items": [
         {
@@ -6767,12 +5971,7 @@
       "name": "Enchant Cloak - Superior Defense",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        305,
-        325,
-        345
-      ],
+      "skill_levels": [285, 305, 325, 345],
       "learned": "item",
       "recipe_items": [
         {
@@ -6805,12 +6004,7 @@
       "name": "Enchant Weapon - Icy Chill",
       "required_skill": 285,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        285,
-        305,
-        325,
-        345
-      ],
+      "skill_levels": [285, 305, 325, 345],
       "learned": "item",
       "recipe_items": [
         {
@@ -6858,12 +6052,7 @@
       "name": "Enchant 2H Weapon - Agility",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        310,
-        330,
-        350
-      ],
+      "skill_levels": [290, 310, 330, 350],
       "learned": "item",
       "recipe_items": [
         {
@@ -6908,12 +6097,7 @@
       "name": "Enchant 2H Weapon - Strength",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        295,
-        297,
-        300
-      ],
+      "skill_levels": [290, 295, 297, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -6961,12 +6145,7 @@
       "name": "Enchant Bracer - Mana Regeneration",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        310,
-        330,
-        350
-      ],
+      "skill_levels": [290, 310, 330, 350],
       "learned": "item",
       "recipe_items": [
         {
@@ -7006,12 +6185,7 @@
       "name": "Enchant Chest - Major Intellect",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        310,
-        330,
-        350
-      ],
+      "skill_levels": [290, 310, 330, 350],
       "learned": "item",
       "recipe_items": [
         {
@@ -7049,12 +6223,7 @@
       "name": "Enchant Weapon - Agility",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        310,
-        330,
-        350
-      ],
+      "skill_levels": [290, 310, 330, 350],
       "learned": "item",
       "recipe_items": [
         {
@@ -7099,12 +6268,7 @@
       "name": "Enchant Weapon - Strength",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        310,
-        330,
-        350
-      ],
+      "skill_levels": [290, 310, 330, 350],
       "learned": "item",
       "recipe_items": [
         {
@@ -7149,12 +6313,7 @@
       "name": "Runed Arcanite Rod",
       "required_skill": 290,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        290,
-        310,
-        330,
-        350
-      ],
+      "skill_levels": [290, 310, 330, 350],
       "learned": "item",
       "recipe_items": [
         {
@@ -7214,12 +6373,7 @@
       "name": "Enchant 2H Weapon - Superior Impact",
       "required_skill": 295,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        295,
-        315,
-        335,
-        355
-      ],
+      "skill_levels": [295, 315, 335, 355],
       "learned": "item",
       "recipe_items": [
         {
@@ -7257,12 +6411,7 @@
       "name": "Enchant Boots - Greater Agility",
       "required_skill": 295,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        295,
-        315,
-        335,
-        355
-      ],
+      "skill_levels": [295, 315, 335, 355],
       "learned": "item",
       "recipe_items": [
         {
@@ -7292,12 +6441,7 @@
       "name": "Enchant Bracer - Superior Agility",
       "required_skill": 295,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        295,
-        315,
-        335,
-        355
-      ],
+      "skill_levels": [295, 315, 335, 355],
       "learned": "item",
       "recipe_items": [
         {
@@ -7340,12 +6484,7 @@
       "name": "Enchant Bracer - Superior Strength",
       "required_skill": 295,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        295,
-        315,
-        335,
-        355
-      ],
+      "skill_levels": [295, 315, 335, 355],
       "learned": "item",
       "recipe_items": [
         {
@@ -7383,12 +6522,7 @@
       "name": "Enchant Gloves - Greater Strength",
       "required_skill": 295,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        295,
-        315,
-        335,
-        355
-      ],
+      "skill_levels": [295, 315, 335, 355],
       "learned": "item",
       "recipe_items": [
         {
@@ -7426,12 +6560,7 @@
       "name": "Enchant Gloves - Lotus Claw",
       "required_skill": 295,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        295,
-        295,
-        297,
-        300
-      ],
+      "skill_levels": [295, 295, 297, 300],
       "learned": "item",
       "recipe_items": [
         {
@@ -7479,12 +6608,7 @@
       "name": "Enchant Weapon - Unholy Weapon",
       "required_skill": 295,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        295,
-        315,
-        335,
-        355
-      ],
+      "skill_levels": [295, 315, 335, 355],
       "learned": "item",
       "recipe_items": [
         {
@@ -7522,12 +6646,7 @@
       "name": "Brilliant Mana Oil",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [300, 310, 320, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -7572,12 +6691,7 @@
       "name": "Brilliant Wizard Oil",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        320,
-        330
-      ],
+      "skill_levels": [300, 310, 320, 330],
       "learned": "item",
       "recipe_items": [
         {
@@ -7622,12 +6736,7 @@
       "name": "Enchant 2H Weapon - Major Intellect",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -7665,12 +6774,7 @@
       "name": "Enchant 2H Weapon - Major Spirit",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -7708,12 +6812,7 @@
       "name": "Enchant 2H Weapon - Mighty Healing Power",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -7768,12 +6867,7 @@
       "name": "Enchant 2H Weapon - Mighty Spell Power",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -7828,12 +6922,7 @@
       "name": "Enchant Bracer - Healing Power",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -7878,12 +6967,7 @@
       "name": "Enchant Bracer - Superior Deflection",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -7913,12 +6997,7 @@
       "name": "Enchant Bracer - Superior Intellect",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -7948,12 +7027,7 @@
       "name": "Enchant Bracer - Superior Stamina",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -7983,12 +7057,7 @@
       "name": "Enchant Chest - Greater Stats",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8028,12 +7097,7 @@
       "name": "Enchant Cloak - Dodge",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8073,12 +7137,7 @@
       "name": "Enchant Cloak - Greater Fire Resistance",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8125,12 +7184,7 @@
       "name": "Enchant Cloak - Greater Nature Resistance",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8177,12 +7231,7 @@
       "name": "Enchant Cloak - Stealth",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8222,12 +7271,7 @@
       "name": "Enchant Cloak - Subtlety",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8270,12 +7314,7 @@
       "name": "Enchant Gloves - Fire Power",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8315,12 +7354,7 @@
       "name": "Enchant Gloves - Frost Power",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8360,12 +7394,7 @@
       "name": "Enchant Gloves - Healing Power",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8405,12 +7434,7 @@
       "name": "Enchant Gloves - Natural Power",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8450,12 +7474,7 @@
       "name": "Enchant Gloves - Shadow Power",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8495,12 +7514,7 @@
       "name": "Enchant Gloves - Superior Agility",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8540,12 +7554,7 @@
       "name": "Enchant Gloves - Superior Strength",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8585,12 +7594,7 @@
       "name": "Enchant Gloves - Threat",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8633,12 +7637,7 @@
       "name": "Enchant Weapon - Crusader",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8676,12 +7675,7 @@
       "name": "Enchant Weapon - Healing Power",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8731,12 +7725,7 @@
       "name": "Enchant Weapon - Lifestealing",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8779,12 +7768,7 @@
       "name": "Enchant Weapon - Mighty Intellect",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8824,12 +7808,7 @@
       "name": "Enchant Weapon - Mighty Spirit",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8869,12 +7848,7 @@
       "name": "Enchant Weapon - Spell Power",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8929,12 +7903,7 @@
       "name": "Enchant Weapon - Superior Striking",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -8972,12 +7941,7 @@
       "name": "Idol of Swiftness",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        317,
-        325
-      ],
+      "skill_levels": [300, 310, 317, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -9027,12 +7991,7 @@
       "name": "Idol of the Dream",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -9097,12 +8056,7 @@
       "name": "Idol of the Ursine Twins",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        317,
-        325
-      ],
+      "skill_levels": [300, 310, 317, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -9152,12 +8106,7 @@
       "name": "Libram of Holy Alacrity",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -9222,12 +8171,7 @@
       "name": "Libram of Infusion",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        317,
-        325
-      ],
+      "skill_levels": [300, 310, 317, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -9277,12 +8221,7 @@
       "name": "Steadfast Libram",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        317,
-        325
-      ],
+      "skill_levels": [300, 310, 317, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -9332,12 +8271,7 @@
       "name": "Torch of Light",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        317,
-        325
-      ],
+      "skill_levels": [300, 310, 317, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -9387,12 +8321,7 @@
       "name": "Totem of Thunder",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        320,
-        340,
-        360
-      ],
+      "skill_levels": [300, 320, 340, 360],
       "learned": "item",
       "recipe_items": [
         {
@@ -9457,12 +8386,7 @@
       "name": "Totem of Urgency",
       "required_skill": 300,
       "skill_basis": "recipe item",
-      "skill_levels": [
-        300,
-        310,
-        317,
-        325
-      ],
+      "skill_levels": [300, 310, 317, 325],
       "learned": "item",
       "recipe_items": [
         {
@@ -9593,7 +8517,10 @@
     "The client does not record the skill a trainer recipe needs, so trainer recipes show \"?\" for their orange threshold. Recipes taught by an item show the item's required skill.",
     "Trainers, their locations and training costs are not researched.",
     "Which recipe items are sold by vendors (and for how much) is not on the tooltip API. Drop sources are listed where Wowhead gives one.",
-    "A few recipes without a recipe item are taught by quests, not trainers; the client does not say which."
+    "A few recipes without a recipe item are taught by quests, not trainers; the client does not say which.",
+    "Disenchanting tables (what an item breaks into) are not in the client tables or on the tooltip API.",
+    "What the Arcane Salvager does is not known beyond its tooltip.",
+    "The gathering glove enchants (Enchant Gloves - Mining and others) are marked \"PTR only\" on Wowhead; they are listed as the client has them."
   ],
   "fetched": "2026-12-05",
   "recipes_build": "1.60.1.71309"

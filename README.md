@@ -75,8 +75,12 @@ hovering a counted rate shows the counts.
 
 ## Professions
 
-Profession pages (the Professions hub, Mining, every mining node and every ore, stone, gem and bar) are generated from
-`research/professions/` by `src/data/professions.js`. `scripts/fetch-professions.js` refreshes that data from Wowhead.
+Profession pages are generated from `research/professions/` by `src/data/professions.js`: the Professions hub, a page for
+each of the twelve professions, every gathering node (mining veins, herbs, fishing pools), every material (ore, herb, leather,
+cloth, dust, parts, ...) with what makes and uses it in any profession, and a `<Profession> recipes` page for professions with
+many recipes. `scripts/fetch-recipes.py` reads every recipe, its skill-up colours, reagents and recipe item from the WoW Forever
+client tables on wago.tools; `scripts/fetch-professions.js` refreshes the rest from Wowhead, and `scripts/scan-objects.js`
+finds gathering objects by reading object IDs.
 See [research/professions/README.md](research/professions/README.md) for the data, and
 [docs/professions-plan.md](docs/professions-plan.md) for the plan to cover every profession.
 
