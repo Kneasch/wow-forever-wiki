@@ -143,7 +143,7 @@ let TITLES = null;
 function titles() {
   if (!TITLES) {
     const { collectPages } = require('../build/render');
-    TITLES = new Set(collectPages({ sources: ['zones', 'professions', 'classes', 'dungeons', 'quests', 'riding'] }).map((p) => p.title));
+    TITLES = new Set(collectPages({ sources: ['zones', 'professions', 'classes', 'talents', 'dungeons', 'quests', 'riding'] }).map((p) => p.title));
   }
   return TITLES;
 }

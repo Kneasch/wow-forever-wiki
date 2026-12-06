@@ -102,7 +102,7 @@ function hub(index, written) {
     component: Doc(),
     props: {
       title: 'Classes', tab: 'Guide',
-      intro: [{ p: [D.b('Classes'), ' decide which abilities, armour and roles a character has. WoW Forever has the nine classes of Classic. Each class page lists its abilities by the level they are learned, with the ones that come from talents marked.'] }],
+      intro: [{ p: [D.b('Classes'), ' decide which abilities, armour and roles a character has. WoW Forever has the nine classes of Classic. Each class page lists its abilities by the level they are learned, with the ones that come from talents marked.'] }, { p: ['To plan a build, use the ', D.link('Talent calculator'), '.'] }],
       sections: [D.section('List', 'List of classes', [
         D.table(['Class', 'Role', 'Summary'], index.classes.map((x) => [
           D.cell([...iconSeg(x.icon), ...(written.has(x.name) ? [D.link(x.name)] : [x.name, ' ', D.unknown('(page not written yet)')])]),

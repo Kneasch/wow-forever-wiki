@@ -5,7 +5,7 @@ const D = require('../lib/doc');
 function pages() {
   // Counted from the other sources (required here, not at the top: render.js requires this file)
   const { collectPages } = require('../build/render');
-  const count = collectPages({ sources: ['zones', 'professions', 'classes', 'dungeons', 'quests', 'riding', 'patch-notes'] }).length;
+  const count = collectPages({ sources: ['zones', 'professions', 'classes', 'talents', 'dungeons', 'quests', 'riding', 'patch-notes'] }).length;
   return [
     { title: 'Search', component: require('../pages/SearchPage.vue'), props: { count: count.toLocaleString('en-GB') }, search: false },
     {
