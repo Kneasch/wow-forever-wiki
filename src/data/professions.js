@@ -328,7 +328,7 @@ function profession(p, withPages, index) {
           p.materials_note && { p: [p.materials_note] },
         ]),
         D.section('Camp', 'Camp features', [
-          { p: ['WoW Forever lets players build a campsite. Each profession has camp features that need a Campfire nearby, and all of them share a 1 hour cooldown.'] },
+          { p: ['WoW Forever lets players build a campsite. Each profession has camp features that need a Campfire nearby, and all of them share a 1 hour cooldown. See ', D.link('Camping'), ' for how camps work and every profession\'s features.'] },
           D.table(['Feature', 'Requires', 'Effect', 'Build cost', 'How to learn'], p.camp.map((c) => [
             D.cell([D.b(c.name)]), D.cell(D.val(c.required_skill), 'num'),
             D.cell(c.effect_note || c.effect ? [c.effect_note || c.effect] : [D.unknown()]),
@@ -369,7 +369,7 @@ function hub(index, withPages) {
       title: 'Professions', tab: 'Guide',
       intro: [
         { p: [D.b('Professions'), ' are trade skills. Each character can learn two primary professions, which are the gathering and production professions, and all three secondary professions. Professions are levelled from 1 to 300 in four ranks: Apprentice, Journeyman, Expert and Artisan.'] },
-        { p: ['WoW Forever adds camp features to every profession. These are placeable objects such as a Rock Garden or a Greenhouse, learned from blueprints that drop in the world and in dungeons. It also adds new materials, such as Heavy Thorium Ore, and new top-level recipes.'] },
+        { p: ['WoW Forever adds camp features to every profession. These are placeable objects such as a Rock Garden or a Greenhouse, learned from blueprints that drop in the world and in dungeons (see ', D.link('Camping'), '). It also adds new materials, such as Heavy Thorium Ore, and new top-level recipes.'] },
       ],
       sections,
     },

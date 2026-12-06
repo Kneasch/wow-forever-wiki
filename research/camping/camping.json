@@ -1,0 +1,1507 @@
+{
+  "_note": "Camping in WoW Forever. Item fields (name, icon, required skill, effect, buff by level, build cost, blueprint drop) are filled from the Wowhead Forever tooltip API by scripts/fetch-camping.js; rules, notes, conflicts and sources are hand-written from Blizzard's camping post, the patch notes and fan guides.",
+  "campfires": [
+    {
+      "item_id": 279981,
+      "note": "Crafted with Cooking from Simple Wood; learned with Cooking. The first kit is part of the starter camping quests."
+    },
+    {
+      "item_id": 279961,
+      "blueprint_item_id": 273087
+    },
+    {
+      "item_id": 279974,
+      "blueprint_item_id": 273101
+    }
+  ],
+  "rules": [
+    "A Campfire makes a campsite. Place a Campfire Kit on the ground; the fire burns for about 10 minutes, and placing one has a 5 minute cooldown.",
+    "Each fire holds a set number of camp features: 3 for a Basic Campfire, 5 for a Journeyman Campfire and 10 for an Expert Campfire. Anyone can add a feature to someone else's fire.",
+    "Every camp feature needs a Campfire nearby (Cookie's Feast and the Iron Oven need a Cooking Fire). All camp features share one 1 hour cooldown, so each character adds one feature an hour.",
+    "Sit (or craft) near the fire for 1 minute to collect the buffs of every feature at the camp. They are combined into one Camp Benefits aura that lasts about an hour. Sitting in a chair, sleeping, lying down and kneeling also count, and you can cast, craft and buff others while you wait.",
+    "Sit again later to add the buffs of features placed since, without losing the ones you have.",
+    "Each buff is mutually exclusive with the class buff it copies (for example the Lodestone with Blessing of Might): you keep whichever is stronger rather than both.",
+    "Upgrades are placed over the base feature of the same profession and replace it, keeping its buff, so one camp never has both a Lodestone and a Rock Garden.",
+    "Stations such as the Molten Foundry or the Loom can be used by anyone at the camp, and the Reagent Bot, Repair Bot and Cookie's Feast serve everyone. The Faction Banner only buffs members of its faction.",
+    "Base features (skill 20) are learned from the profession trainer. Upgrades (skill 125 to 300) are learned from Blueprint items that drop from dungeon bosses, and cost materials to build each time.",
+    "Campfires deal damage if you stand in them, but not to players below level 5, and less to players below 90% health."
+  ],
+  "professions": [
+    {
+      "profession": "Mining",
+      "base": 279960,
+      "upgrades": [
+        {
+          "item_id": 279948,
+          "blueprint_item_id": 273097,
+          "benefit": "Mine it like any vein, so a miner gets ore without leaving the fire. Wowhead does not say how often it grows or which ore it is."
+        },
+        {
+          "item_id": 279952,
+          "blueprint_item_id": 273122,
+          "benefit": "Needed for Forever's top smelting recipes, such as Smelt Heavy Thorium."
+        }
+      ]
+    },
+    {
+      "profession": "Herbalism",
+      "base": 279962,
+      "upgrades": [
+        {
+          "item_id": 279964,
+          "blueprint_item_id": 273106,
+          "benefit": "Plant Herb Seeds (Commonplace to Scarce) and come back for the herbs."
+        },
+        {
+          "item_id": 279947,
+          "blueprint_item_id": 273120,
+          "benefit": "Combining can fail, and Scarce Herb Seeds cannot be used."
+        }
+      ]
+    },
+    {
+      "profession": "Skinning",
+      "base": 279979,
+      "upgrades": [
+        {
+          "item_id": 279969,
+          "blueprint_item_id": 273098,
+          "benefit": "Anyone at the camp can read it, so it gives Track Beasts to classes without it."
+        },
+        {
+          "item_id": 279938,
+          "blueprint_item_id": 273109
+        }
+      ]
+    },
+    {
+      "profession": "Alchemy",
+      "base": 279956,
+      "upgrades": [
+        {
+          "item_id": 279970,
+          "blueprint_item_id": 273085
+        },
+        {
+          "item_id": 279990,
+          "blueprint_item_id": 273112
+        }
+      ]
+    },
+    {
+      "profession": "Blacksmithing",
+      "base": 279944,
+      "upgrades": [
+        {
+          "item_id": 279988,
+          "blueprint_item_id": 273086,
+          "benefit": "Lets blacksmiths work recipes that need an anvil away from town."
+        },
+        {
+          "item_id": 279955,
+          "blueprint_item_id": 273113
+        }
+      ]
+    },
+    {
+      "profession": "Enchanting",
+      "base": 279976,
+      "upgrades": [
+        {
+          "item_id": 279985,
+          "blueprint_item_id": 273103
+        },
+        {
+          "item_id": 279987,
+          "blueprint_item_id": 273116
+        }
+      ]
+    },
+    {
+      "profession": "Engineering",
+      "base": 279950,
+      "upgrades": [
+        {
+          "item_id": 279949,
+          "blueprint_item_id": 273092,
+          "benefit": "Everyone at the camp can use it."
+        },
+        {
+          "item_id": 279989,
+          "blueprint_item_id": 273117
+        }
+      ]
+    },
+    {
+      "profession": "Leatherworking",
+      "base": 279978,
+      "upgrades": [
+        {
+          "item_id": 279941,
+          "blueprint_item_id": 273096
+        },
+        {
+          "item_id": 279945,
+          "blueprint_item_id": 273121
+        }
+      ]
+    },
+    {
+      "profession": "Tailoring",
+      "base": [
+        279973,
+        279972
+      ],
+      "upgrades": [
+        {
+          "item_id": 279943,
+          "blueprint_item_id": 273099
+        },
+        {
+          "item_id": 279959,
+          "blueprint_item_id": 273124
+        }
+      ]
+    },
+    {
+      "profession": "Cooking",
+      "base": null,
+      "upgrades": [
+        {
+          "item_id": 279957,
+          "blueprint_item_id": 273102,
+          "benefit": "Everyone at the camp can take the food."
+        },
+        {
+          "item_id": 279982,
+          "blueprint_item_id": 273115
+        }
+      ]
+    },
+    {
+      "profession": "First Aid",
+      "base": 279968,
+      "upgrades": [
+        {
+          "item_id": 279940,
+          "blueprint_item_id": 273105,
+          "benefit": "Everyone at the camp can take them."
+        },
+        {
+          "item_id": 279951,
+          "blueprint_item_id": 273118
+        }
+      ]
+    },
+    {
+      "profession": "Fishing",
+      "base": 279967,
+      "upgrades": [
+        {
+          "item_id": 279965,
+          "blueprint_item_id": 273141,
+          "benefit": "Everyone at the camp gets the lures. Bloated Fish caught with it hold extra loot."
+        },
+        {
+          "item_id": 279966,
+          "blueprint_item_id": 273119,
+          "benefit": "Everyone at the camp gets the lures."
+        }
+      ]
+    }
+  ],
+  "camp_tent_note": "The Camp Tent's rested experience is applied once an hour: a Boosted Rest debuff blocks it until then.",
+  "related": [
+    "Cozy Sleeping Bag: a quest reward (the chain starts at level 14) that gives an experience buff while you lie on it and a Resting area. Its buff stacks with Camp Benefits. Mounted players cannot sleep on it.",
+    "Pouch of Violet Dust: adds an hour to the Camp Benefits aura (a bug that stopped it was fixed on 9 November 2026).",
+    "Legacy perks (fan guide): Field Guide shortens the camp feature cooldown, Permanence lengthens camp buffs, and Reagent Economy builds basic camp features without materials."
+  ],
+  "conflicts": [
+    "Journeyman Campfire: one guide says Cooking 140; the item and the patch notes say 90. The Expert Campfire blueprint asks for Cooking 220 on the kit; one guide says it is learned at 200.",
+    "Basic Campfire Kit: one guide says it also needs Flint and Tinder, another says Simple Wood only.",
+    "Fish Bowl: the tooltip says 8% increased stats; guides disagree whether that is all stats or only primary stats."
+  ],
+  "gaps": [
+    "How often the Rock Garden spawns a node, and which node (the tooltip says only \"a common mining node\").",
+    "Exact Camp Benefits duration, and whether it survives death or logging out.",
+    "Build costs of the skill 20 base features.",
+    "The Arcane Salvager and Trapper's Workbench blueprints have no drop source on Wowhead yet."
+  ],
+  "sources": [
+    {
+      "name": "Wowhead Forever tooltip API",
+      "url": "https://nether.wowhead.com/forever/tooltip/",
+      "used_for": "camp items, blueprints, build costs, drop sources, buff values by level"
+    },
+    {
+      "name": "Blizzard: Gather Around the Campfire in World of Warcraft: Forever",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24301516/gather-around-the-campfire-in-world-of-warcraft-forever"
+    },
+    {
+      "name": "Warcraft Tavern: Camping Guide",
+      "url": "https://www.warcrafttavern.com/forever/guides/camping/"
+    },
+    {
+      "name": "wow-professions.com: WoW Forever Camping Guide",
+      "url": "https://www.wow-professions.com/forever/camping-guide"
+    },
+    {
+      "name": "Warcraft Tavern: Cozy Sleeping Bag Guide",
+      "url": "https://www.warcrafttavern.com/forever/guides/cozy-sleeping-bag/"
+    }
+  ],
+  "items": {
+    "273085": {
+      "name": "Blueprint: Fermenter",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 140,
+      "blueprint_source": {
+        "npc": "Rath'mael",
+        "drop_chance_pct": 7.35
+      },
+      "build_reagents": [
+        {
+          "name": "Leaded Vial",
+          "item_id": 3372,
+          "count": 1
+        },
+        {
+          "name": "Kingsblood",
+          "item_id": 3356,
+          "count": 1
+        },
+        {
+          "name": "Swiftthistle",
+          "item_id": 2452,
+          "count": 1
+        }
+      ]
+    },
+    "273086": {
+      "name": "Blueprint: Anvil",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 140,
+      "blueprint_source": {
+        "npc": "Gilnid",
+        "drop_chance_pct": 6.91
+      },
+      "build_reagents": [
+        {
+          "name": "Bronze Bar",
+          "item_id": 2841,
+          "count": 5
+        },
+        {
+          "name": "Coarse Grinding Stone",
+          "item_id": 3478,
+          "count": 2
+        },
+        {
+          "name": "Medium Leather",
+          "item_id": 2319,
+          "count": 2
+        }
+      ]
+    },
+    "273087": {
+      "name": "Blueprint: Journeyman Campfire",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 90,
+      "blueprint_source": {
+        "npc": "Lord Serpentis",
+        "drop_chance_pct": 6.55
+      },
+      "build_reagents": [
+        {
+          "name": "Star Wood",
+          "item_id": 11291,
+          "count": 1
+        }
+      ]
+    },
+    "273092": {
+      "name": "Blueprint: Repair Bot",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 140,
+      "blueprint_source": {
+        "npc": "Sneed",
+        "drop_chance_pct": 7.15
+      },
+      "build_reagents": [
+        {
+          "name": "Whirring Bronze Gizmo",
+          "item_id": 4375,
+          "count": 2
+        },
+        {
+          "name": "Bronze Tube",
+          "item_id": 4371,
+          "count": 1
+        },
+        {
+          "name": "Heavy Leather",
+          "item_id": 4234,
+          "count": 1
+        }
+      ]
+    },
+    "273096": {
+      "name": "Blueprint: Tanning Rack",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 125,
+      "blueprint_source": {
+        "npc": "Razorclaw the Butcher",
+        "drop_chance_pct": 7.51
+      },
+      "build_reagents": [
+        {
+          "name": "Medium Leather",
+          "item_id": 2319,
+          "count": 5
+        },
+        {
+          "name": "Fine Thread",
+          "item_id": 2321,
+          "count": 3
+        },
+        {
+          "name": "Simple Wood",
+          "item_id": 4470,
+          "count": 2
+        }
+      ]
+    },
+    "273097": {
+      "name": "Blueprint: Rock Garden",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 140,
+      "blueprint_source": {
+        "npc": "Relic Guardian",
+        "drop_chance_pct": 6.62
+      },
+      "build_reagents": [
+        {
+          "name": "Heavy Stone",
+          "item_id": 2838,
+          "count": 2
+        },
+        {
+          "name": "Iron Ore",
+          "item_id": 2772,
+          "count": 1
+        },
+        {
+          "name": "Silver Bar",
+          "item_id": 2842,
+          "count": 1
+        }
+      ]
+    },
+    "273098": {
+      "name": "Blueprint: Field Guide",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 140,
+      "blueprint_source": {
+        "npc": "Lady Anacondra",
+        "drop_chance_pct": 6.08
+      },
+      "build_reagents": [
+        {
+          "name": "Medium Leather",
+          "item_id": 2319,
+          "count": 3
+        },
+        {
+          "name": "Slimy Murloc Scale",
+          "item_id": 5784,
+          "count": 2
+        },
+        {
+          "name": "Fine Thread",
+          "item_id": 2321,
+          "count": 1
+        }
+      ]
+    },
+    "273099": {
+      "name": "Blueprint: Spinning Wheel",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 140,
+      "blueprint_source": {
+        "npc": "Unstable Sentinel",
+        "drop_chance_pct": 7.22
+      },
+      "build_reagents": [
+        {
+          "name": "Simple Wood",
+          "item_id": 4470,
+          "count": 2
+        },
+        {
+          "name": "Bolt of Silk Cloth",
+          "item_id": 4305,
+          "count": 5
+        },
+        {
+          "name": "Fine Thread",
+          "item_id": 2321,
+          "count": 3
+        }
+      ]
+    },
+    "273101": {
+      "name": "Blueprint: Expert Campfire",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 200,
+      "blueprint_source": {
+        "npc": "Slavecrusher Grox",
+        "drop_chance_pct": 4.3
+      },
+      "build_reagents": [
+        {
+          "name": "Thick Logs",
+          "item_id": 272941,
+          "count": 1
+        }
+      ]
+    },
+    "273102": {
+      "name": "Blueprint: Cookie's Feast",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 140,
+      "blueprint_source": {
+        "npc": "Cookie",
+        "drop_chance_pct": 7.11
+      },
+      "build_reagents": [
+        {
+          "name": "Mystery Meat",
+          "item_id": 12037,
+          "count": 2
+        },
+        {
+          "name": "Heavy Kodo Meat",
+          "item_id": 12204,
+          "count": 1
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 1
+        }
+      ]
+    },
+    "273103": {
+      "name": "Blueprint: Arcane Salvager",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 140,
+      "blueprint_source": null,
+      "build_reagents": [
+        {
+          "name": "Vision Dust",
+          "item_id": 11137,
+          "count": 2
+        },
+        {
+          "name": "Lesser Nether Essence",
+          "item_id": 11174,
+          "count": 1
+        }
+      ]
+    },
+    "273105": {
+      "name": "Blueprint: Toxin Study",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 140,
+      "blueprint_source": {
+        "npc": "Commander Springvale",
+        "drop_chance_pct": 7.57
+      },
+      "build_reagents": [
+        {
+          "name": "Anti-Venom",
+          "item_id": 6452,
+          "count": 1
+        },
+        {
+          "name": "Mageweave Bandage",
+          "item_id": 8544,
+          "count": 2
+        },
+        {
+          "name": "Simple Wood",
+          "item_id": 4470,
+          "count": 2
+        }
+      ]
+    },
+    "273106": {
+      "name": "Blueprint: Greenhouse",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 140,
+      "blueprint_source": {
+        "npc": "Shadetooth",
+        "drop_chance_pct": 6.85
+      },
+      "build_reagents": [
+        {
+          "name": "Simple Wood",
+          "item_id": 4470,
+          "count": 2
+        },
+        {
+          "name": "Arthas' Tears",
+          "item_id": 8836,
+          "count": 1
+        },
+        {
+          "name": "Purple Lotus",
+          "item_id": 8831,
+          "count": 1
+        }
+      ]
+    },
+    "273109": {
+      "name": "Blueprint: Trapper's Workbench",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 300,
+      "blueprint_source": null,
+      "build_reagents": [
+        {
+          "name": "Simple Wood",
+          "item_id": 4470,
+          "count": 2
+        },
+        {
+          "name": "Heavy Leather",
+          "item_id": 4234,
+          "count": 4
+        },
+        {
+          "name": "Iron Bar",
+          "item_id": 3575,
+          "count": 1
+        }
+      ]
+    },
+    "273112": {
+      "name": "Blueprint: Alchemy Laboratory",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 300,
+      "blueprint_source": {
+        "npc": "Ras Frostwhisper",
+        "drop_chance_pct": 3.4
+      },
+      "build_reagents": [
+        {
+          "name": "Lich's Index Finger",
+          "item_id": 273125,
+          "count": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        },
+        {
+          "name": "Dreamfoil",
+          "item_id": 13463,
+          "count": 2
+        }
+      ]
+    },
+    "273113": {
+      "name": "Blueprint: Master Forge",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 300,
+      "blueprint_source": {
+        "npc": "Golem Lord Argelmach",
+        "drop_chance_pct": 3.82
+      },
+      "build_reagents": [
+        {
+          "name": "Golem Heart",
+          "item_id": 273127,
+          "count": 1
+        },
+        {
+          "name": "Thorium Bar",
+          "item_id": 12359,
+          "count": 5
+        },
+        {
+          "name": "Rugged Leather",
+          "item_id": 8170,
+          "count": 2
+        }
+      ]
+    },
+    "273115": {
+      "name": "Blueprint: Iron Oven",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 300,
+      "blueprint_source": {
+        "npc": "Quartermaster Zigris",
+        "drop_chance_pct": 4.46
+      },
+      "build_reagents": [
+        {
+          "name": "Simple Flour",
+          "item_id": 10284,
+          "count": 10
+        },
+        {
+          "name": "Refreshing Spring Water",
+          "item_id": 159,
+          "count": 5
+        },
+        {
+          "name": "Soothing Spices",
+          "item_id": 3713,
+          "count": 4
+        }
+      ]
+    },
+    "273116": {
+      "name": "Blueprint: Arcane Forge",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 300,
+      "blueprint_source": {
+        "npc": "Nanaya",
+        "drop_chance_pct": 3.99
+      },
+      "build_reagents": [
+        {
+          "name": "Maker's Spark",
+          "item_id": 273128,
+          "count": 1
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "item_id": 14344,
+          "count": 2
+        },
+        {
+          "name": "Greater Eternal Essence",
+          "item_id": 16203,
+          "count": 4
+        }
+      ]
+    },
+    "273117": {
+      "name": "Blueprint: Anarchist's Workbench",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 300,
+      "blueprint_source": {
+        "npc": "Ezra Grimm",
+        "drop_chance_pct": 4.1
+      },
+      "build_reagents": [
+        {
+          "name": "Essence of Anarchy",
+          "item_id": 273129,
+          "count": 1
+        },
+        {
+          "name": "Thorium Widget",
+          "item_id": 15994,
+          "count": 2
+        }
+      ]
+    },
+    "273118": {
+      "name": "Blueprint: Plague Doctor's Laboratory",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 300,
+      "blueprint_source": {
+        "npc": "Doctor Theolen Krastinov",
+        "drop_chance_pct": 3.71
+      },
+      "build_reagents": [
+        {
+          "name": "Simple Wood",
+          "item_id": 4470,
+          "count": 2
+        },
+        {
+          "name": "Strong Anti-Venom",
+          "item_id": 6453,
+          "count": 2
+        },
+        {
+          "name": "Heavy Runecloth Bandage",
+          "item_id": 14530,
+          "count": 5
+        }
+      ]
+    },
+    "273119": {
+      "name": "Blueprint: Fishing Hut",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 300,
+      "blueprint_source": {
+        "npc": "Jammal'an the Prophet",
+        "drop_chance_pct": 3.17
+      },
+      "build_reagents": [
+        {
+          "name": "Simple Wood",
+          "item_id": 4470,
+          "count": 5
+        },
+        {
+          "name": "Bolt of Runecloth",
+          "item_id": 14048,
+          "count": 2
+        },
+        {
+          "name": "Seasonal Fish Steaks",
+          "item_id": 273295,
+          "count": 1
+        }
+      ]
+    },
+    "273120": {
+      "name": "Blueprint: Seed Hybridizer",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 300,
+      "blueprint_source": {
+        "npc": "Tendris Warpwood",
+        "drop_chance_pct": 7.25
+      },
+      "build_reagents": [
+        {
+          "name": "Mountain Silversage",
+          "item_id": 13465,
+          "count": 4
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        },
+        {
+          "name": "Runecloth",
+          "item_id": 14047,
+          "count": 2
+        }
+      ]
+    },
+    "273121": {
+      "name": "Blueprint: Sewing Machine",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 300,
+      "blueprint_source": {
+        "npc": "Vectus",
+        "drop_chance_pct": 3.6
+      },
+      "build_reagents": [
+        {
+          "name": "Undeath Engine",
+          "item_id": 273130,
+          "count": 1
+        },
+        {
+          "name": "Rugged Leather",
+          "item_id": 8170,
+          "count": 5
+        },
+        {
+          "name": "Rune Thread",
+          "item_id": 14341,
+          "count": 1
+        }
+      ]
+    },
+    "273122": {
+      "name": "Blueprint: Molten Foundry",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 300,
+      "blueprint_source": {
+        "npc": "Ambassador Flamelash",
+        "drop_chance_pct": 3.57
+      },
+      "build_reagents": [
+        {
+          "name": "Thorium Bar",
+          "item_id": 12359,
+          "count": 5
+        },
+        {
+          "name": "Dense Stone",
+          "item_id": 12365,
+          "count": 2
+        },
+        {
+          "name": "Truesilver Bar",
+          "item_id": 6037,
+          "count": 1
+        }
+      ]
+    },
+    "273124": {
+      "name": "Blueprint: Loom",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 300,
+      "blueprint_source": {
+        "npc": "Baroness Anastari",
+        "drop_chance_pct": 6.78
+      },
+      "build_reagents": [
+        {
+          "name": "Bottled Screams",
+          "item_id": 273131,
+          "count": 1
+        },
+        {
+          "name": "Bolt of Runecloth",
+          "item_id": 14048,
+          "count": 4
+        },
+        {
+          "name": "Simple Wood",
+          "item_id": 4470,
+          "count": 4
+        }
+      ]
+    },
+    "273141": {
+      "name": "Blueprint: Fishing Rack",
+      "icon": "inv_garrison_blueprints3",
+      "required_skill": 140,
+      "blueprint_source": {
+        "npc": "Gelihast",
+        "drop_chance_pct": 7.27
+      },
+      "build_reagents": [
+        {
+          "name": "Simple Wood",
+          "item_id": 4470,
+          "count": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "item_id": 8925,
+          "count": 1
+        },
+        {
+          "name": "Raw Mithril Head Trout",
+          "item_id": 8365,
+          "count": 2
+        }
+      ]
+    },
+    "279938": {
+      "name": "Trapper's Workbench",
+      "icon": "inv_misc_kobysstools_knifetrap_color3",
+      "required_skill": 300,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places a Trapper's Workbench containing 1 trap, and provides all the benefits of a Camp Chair.",
+      "needs": "Campfire",
+      "replaces": "Camp Chair"
+    },
+    "279940": {
+      "name": "Toxin Study",
+      "icon": "inv_misc_potiona3",
+      "required_skill": 140,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places a Toxin Study that contains healing potions and anti-venom, and provides all of the benefits of a First Aid Kit.",
+      "needs": "Campfire",
+      "replaces": "First Aid Kit"
+    },
+    "279941": {
+      "name": "Tanning Rack",
+      "icon": "inv_10_skinning_leather_rarehide_color1",
+      "required_skill": 125,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places a Tanning Rack that allows the creation of certain reagents, and provides all of the benefits of a Camp Tent.",
+      "needs": "Campfire",
+      "replaces": "Camp Tent"
+    },
+    "279943": {
+      "name": "Spinning Wheel",
+      "icon": "10prof_table_tailoring01",
+      "required_skill": 140,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places a Spinning Wheel that allows the creation of certain reagents, and provides all the benefits of a Faction Banner.",
+      "needs": "Campfire",
+      "replaces": "Faction Banner"
+    },
+    "279944": {
+      "name": "Sharpening Wheel",
+      "icon": "inv_stone_grindingstone_01",
+      "required_skill": 20,
+      "race": null,
+      "cooldown": "1 Hour",
+      "scaling": [
+        {
+          "from": 1,
+          "to": 23,
+          "value": 6
+        },
+        {
+          "from": 24,
+          "to": 37,
+          "value": 11
+        },
+        {
+          "from": 38,
+          "to": 51,
+          "value": 20
+        },
+        {
+          "from": 52,
+          "to": 60,
+          "value": 34
+        }
+      ],
+      "effect": "Constructs a sharpening wheel that grants you and others sitting nearby {value} increased Strength, mutually exclusive with Strength of Earth Totem.",
+      "needs": "Campfire",
+      "replaces": null
+    },
+    "279945": {
+      "name": "Sewing Machine",
+      "icon": "inv_tailoring_modifiedcraftingreagent_orange",
+      "required_skill": 300,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places a Sewing Machine usable for recipes that require it, and provides all of the benefits of a Camp Tent.",
+      "needs": "Campfire",
+      "replaces": "Camp Tent"
+    },
+    "279947": {
+      "name": "Seed Hybridizer",
+      "icon": "inv_farm_herbseed",
+      "required_skill": 300,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places a Seed Hybridizer that allows seeds to be multiplied or combined into rarer tiers, and provides all of the benefits of an Incense Candle.",
+      "needs": "Campfire",
+      "replaces": "Incense Candle"
+    },
+    "279948": {
+      "name": "Rock Garden",
+      "icon": "inv_misc_powder_iron",
+      "required_skill": 140,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places a Rock Garden that spawns a common mining node over time, and provides all the benefits of a Lodestone.",
+      "needs": "Campfire",
+      "replaces": "Lodestone"
+    },
+    "279949": {
+      "name": "Repair Bot",
+      "icon": "inv_robotpet",
+      "required_skill": 140,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Summons a Repair Bot that allows you and others nearby to buy reagents and repair gear.",
+      "needs": "Campfire",
+      "replaces": "Reagent Bot"
+    },
+    "279950": {
+      "name": "Reagent Bot",
+      "icon": "inv_misc_enggizmos_13",
+      "required_skill": 20,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Summons a Reagent Bot that allows you and others nearby to purchase reagents.",
+      "needs": "Campfire",
+      "replaces": null
+    },
+    "279951": {
+      "name": "Plague Doctor's Laboratory",
+      "icon": "inv_10_alchemy_incenseholder_color1",
+      "required_skill": 300,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places a Plague Doctor's Laboratory that contains healing potions and poultices, and provides all of the benefits of a First Aid Kit.",
+      "needs": "Campfire",
+      "replaces": "First Aid Kit"
+    },
+    "279952": {
+      "name": "Molten Foundry",
+      "icon": "inv_blacksmithingalloys_red",
+      "required_skill": 300,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places a Molten Foundry usable for recipes that require it, and provides all the benefits of a Lodestone.",
+      "needs": "Campfire",
+      "replaces": "Lodestone"
+    },
+    "279955": {
+      "name": "Master Forge",
+      "icon": "inv_mace_1h_blacksmithing_b_01_black",
+      "required_skill": 300,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places a Master Forge usable for recipes that require it, and provides all of the benefits of a Sharpening Wheel.",
+      "needs": "Campfire",
+      "replaces": "Sharpening Wheel"
+    },
+    "279956": {
+      "name": "Mana Well",
+      "icon": "spell_arcane_manatap",
+      "required_skill": 20,
+      "race": null,
+      "cooldown": "1 Hour",
+      "scaling": [
+        {
+          "from": 1,
+          "to": 23,
+          "value": 10
+        },
+        {
+          "from": 24,
+          "to": 33,
+          "value": 15
+        },
+        {
+          "from": 34,
+          "to": 43,
+          "value": 20
+        },
+        {
+          "from": 44,
+          "to": 53,
+          "value": 24
+        },
+        {
+          "from": 54,
+          "to": 60,
+          "value": 29
+        }
+      ],
+      "effect": "Constructs a mana well that allows you and others sitting nearby to regenerate {value} Mana every 5 sec, mutually exclusive with Blessing of Wisdom.",
+      "needs": "Campfire",
+      "replaces": null
+    },
+    "279957": {
+      "name": "Cookie's Feast",
+      "icon": "inv_cooking_80_majorfeast",
+      "required_skill": 140,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Lay out Cookie's Feast that contains Stamina-boosting food.",
+      "needs": "Cooking Fire",
+      "replaces": null
+    },
+    "279959": {
+      "name": "Loom",
+      "icon": "inv_tailoring_80_tidespraylinen",
+      "required_skill": 300,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places a Loom usable for recipes that require it, and provides all the benefits of a Faction Banner.",
+      "needs": "Campfire",
+      "replaces": "Faction Banner"
+    },
+    "279960": {
+      "name": "Lodestone",
+      "icon": "inv_misc_rune_06",
+      "required_skill": 20,
+      "race": null,
+      "cooldown": "1 Hour",
+      "scaling": [
+        {
+          "from": 1,
+          "to": 11,
+          "value": 12
+        },
+        {
+          "from": 12,
+          "to": 21,
+          "value": 20
+        },
+        {
+          "from": 22,
+          "to": 31,
+          "value": 32
+        },
+        {
+          "from": 32,
+          "to": 41,
+          "value": 49
+        },
+        {
+          "from": 42,
+          "to": 51,
+          "value": 67
+        },
+        {
+          "from": 52,
+          "to": 60,
+          "value": 90
+        }
+      ],
+      "effect": "Erects a lodestone that allows you and others sitting nearby to gain {value} increased melee Attack Power, mutually exclusive with Blessing of Might.",
+      "needs": "Campfire",
+      "replaces": null
+    },
+    "279961": {
+      "name": "Journeyman Campfire Kit",
+      "icon": "inv_camelot_camping_welcomingcampfire",
+      "required_skill": 90,
+      "race": null,
+      "cooldown": "5 Min",
+      "effect": "Builds a journeyman campfire that allows cooking and the placement of up to 5 additional camp features. Players sitting or crafting nearby for 1 min will gain benefits from other camp features.",
+      "needs": null,
+      "replaces": null
+    },
+    "279962": {
+      "name": "Incense Candle",
+      "icon": "inv_misc_candle_02",
+      "required_skill": 20,
+      "race": null,
+      "cooldown": "1 Hour",
+      "scaling": [
+        {
+          "from": 1,
+          "to": 13,
+          "value": 2
+        },
+        {
+          "from": 14,
+          "to": 27,
+          "value": 6
+        },
+        {
+          "from": 28,
+          "to": 41,
+          "value": 12
+        },
+        {
+          "from": 42,
+          "to": 55,
+          "value": 18
+        },
+        {
+          "from": 56,
+          "to": 60,
+          "value": 25
+        }
+      ],
+      "effect": "Ignites an incense candle that allows you and others sitting nearby to gain {value} increased Intellect, mutually exclusive with Arcane Intellect.",
+      "needs": "Campfire",
+      "replaces": null
+    },
+    "279964": {
+      "name": "Greenhouse",
+      "icon": "inv_misc_herb_08",
+      "required_skill": 140,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places a Greenhouse that will grow herbs over time from seeds planted, and provides all of the benefits of an Incense Candle.",
+      "needs": "Campfire",
+      "replaces": "Incense Candle"
+    },
+    "279965": {
+      "name": "Fishing Rack",
+      "icon": "inv_misc_2h_draenorfishingpole_a_01",
+      "required_skill": 140,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places a Fishing Rack that grants the ability to catch uncommon fish for 1 hour, provides Fishing Skill lures, and provides all of the benefits of a Fish Bowl.",
+      "needs": "Campfire",
+      "replaces": "Fish Bowl"
+    },
+    "279966": {
+      "name": "Fishing Hut",
+      "icon": "inv_fishingchair",
+      "required_skill": 300,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places a Fishing Hut that grants the ability to catch rare fish for 1 hour, provides Fishing Skill lures, and provides all of the benefits of a Fish Bowl.",
+      "needs": "Campfire",
+      "replaces": "Fish Bowl"
+    },
+    "279967": {
+      "name": "Fish Bowl",
+      "icon": "inv_magicalfishpet",
+      "required_skill": 20,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places a small fish bowl that allows you and others sitting nearby to gain 8% increased stats, mutually exclusive with Blessing of Kings.",
+      "needs": "Campfire",
+      "replaces": null
+    },
+    "279968": {
+      "name": "First Aid Kit",
+      "icon": "inv_misc_bandage_11",
+      "required_skill": 20,
+      "race": null,
+      "cooldown": "1 Hour",
+      "scaling": [
+        {
+          "from": 1,
+          "to": 11,
+          "value": 3
+        },
+        {
+          "from": 12,
+          "to": 23,
+          "value": 8
+        },
+        {
+          "from": 24,
+          "to": 35,
+          "value": 21
+        },
+        {
+          "from": 36,
+          "to": 47,
+          "value": 34
+        },
+        {
+          "from": 48,
+          "to": 59,
+          "value": 45
+        },
+        {
+          "from": 60,
+          "to": 60,
+          "value": 56
+        }
+      ],
+      "effect": "Unpacks a first aid kit that allows you and others sitting nearby to gain {value} increased Stamina, mutually exclusive with Power Word: Fortitude.",
+      "needs": "Campfire",
+      "replaces": null
+    },
+    "279969": {
+      "name": "Field Guide",
+      "icon": "inv_misc_book_03",
+      "required_skill": 140,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places a Field Guide that allows players to read it and gain Track Beasts, and provides all the benefits of a Camp Chair.",
+      "needs": "Campfire",
+      "replaces": "Camp Chair"
+    },
+    "279970": {
+      "name": "Fermenter",
+      "icon": "inv_alchemy_90_cauldron",
+      "required_skill": 140,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places a fermenter that allows the creation of certain reagents, and provides all of the benefits of a Mana Well.",
+      "needs": "Campfire",
+      "replaces": "Mana Well"
+    },
+    "279972": {
+      "name": "Faction Banner",
+      "icon": "inv_banner_03",
+      "required_skill": 20,
+      "race": "Horde",
+      "cooldown": "1 Hour",
+      "scaling": [
+        {
+          "from": 1,
+          "to": 39,
+          "value": 14
+        },
+        {
+          "from": 40,
+          "to": 49,
+          "value": 19
+        },
+        {
+          "from": 50,
+          "to": 59,
+          "value": 27
+        },
+        {
+          "from": 60,
+          "to": 60,
+          "value": 32
+        }
+      ],
+      "effect": "Unrolls a banner that allows you and other members of the Horde sitting nearby to gain {value} increased Spirit, mutually exclusive with Divine Spirit.",
+      "needs": "Campfire",
+      "replaces": null
+    },
+    "279973": {
+      "name": "Faction Banner",
+      "icon": "inv_banner_03",
+      "required_skill": 20,
+      "race": "Alliance",
+      "cooldown": "1 Hour",
+      "scaling": [
+        {
+          "from": 1,
+          "to": 39,
+          "value": 14
+        },
+        {
+          "from": 40,
+          "to": 49,
+          "value": 19
+        },
+        {
+          "from": 50,
+          "to": 59,
+          "value": 27
+        },
+        {
+          "from": 60,
+          "to": 60,
+          "value": 32
+        }
+      ],
+      "effect": "Unrolls a banner that allows you and other members of the Alliance sitting nearby to gain {value} increased Spirit, mutually exclusive with Divine Spirit.",
+      "needs": "Campfire",
+      "replaces": null
+    },
+    "279974": {
+      "name": "Expert Campfire Kit",
+      "icon": "inv_camelot_camping_welcomingcampfire",
+      "required_skill": 220,
+      "race": null,
+      "cooldown": "5 Min",
+      "effect": "Builds an expert campfire that allows cooking and the placement of up to 10 additional camp features. Players sitting or crafting nearby for 1 min will gain benefits from other camp features.",
+      "needs": null,
+      "replaces": null
+    },
+    "279976": {
+      "name": "Enchanted Lute",
+      "icon": "inv_10_enchanting2_magicswirl_bronze",
+      "required_skill": 20,
+      "race": null,
+      "cooldown": "1 Hour",
+      "scaling": [
+        {
+          "from": 1,
+          "to": 9,
+          "value": 28
+        },
+        {
+          "from": 10,
+          "to": 19,
+          "value": 71
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "value": 114
+        },
+        {
+          "from": 30,
+          "to": 39,
+          "value": 163
+        },
+        {
+          "from": 40,
+          "to": 49,
+          "value": 211
+        },
+        {
+          "from": 50,
+          "to": 59,
+          "value": 260
+        },
+        {
+          "from": 60,
+          "to": 60,
+          "value": 308
+        }
+      ],
+      "effect": "Summons an enchanted lute that allows you and others sitting nearby to gain {value} Armor, 13 increase to all stats, and 22 increase to all resistances, mutually exclusive with Mark of the Wild.",
+      "needs": "Campfire",
+      "replaces": null
+    },
+    "279978": {
+      "name": "Camp Tent",
+      "icon": "inv_misc_leatherscrap_01",
+      "required_skill": 20,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Builds a tent that allows you and others sitting nearby to increase Rested experience to 5% of a level. No effect if Rested experience already exceeds that value.",
+      "needs": "Campfire",
+      "replaces": null
+    },
+    "279979": {
+      "name": "Camp Chair",
+      "icon": "inv_crate_01",
+      "required_skill": 20,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Assembles a camp chair that allows you and others sitting nearby to gain 2% increased critical strike chance with all spells and attacks, mutually exclusive with Moonkin Aura.",
+      "needs": "Campfire",
+      "replaces": null
+    },
+    "279981": {
+      "name": "Basic Campfire Kit",
+      "icon": "inv_camelot_camping_welcomingcampfire",
+      "required_skill": 1,
+      "race": null,
+      "cooldown": "5 Min",
+      "effect": "Builds a basic campfire that allows cooking and the placement of up to 3 additional camp features. Players sitting or crafting nearby for 1 min will gain benefits from other camp features.",
+      "needs": null,
+      "replaces": null
+    },
+    "279982": {
+      "name": "Iron Oven",
+      "icon": "achievement_cooking_masteroftheoven",
+      "required_skill": 300,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places an Iron Oven required for the most advanced cooking recipes.",
+      "needs": "Cooking Fire",
+      "replaces": null
+    },
+    "279985": {
+      "name": "Arcane Salvager",
+      "icon": "inv_eng_bottledelements",
+      "required_skill": 140,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places an Arcane Salvager that enables more efficient disenchanting, and provides all the benefits of an Enchanted Lute.",
+      "needs": "Campfire",
+      "replaces": "Enchanted Lute"
+    },
+    "279987": {
+      "name": "Arcane Forge",
+      "icon": "inv_enchanting_modifiedcraftingreagent_indigo",
+      "required_skill": 300,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places an Arcane Forge usable for recipes that require it, and provides all the benefits of an Enchanted Lute.",
+      "needs": "Campfire",
+      "replaces": "Enchanted Lute"
+    },
+    "279988": {
+      "name": "Anvil",
+      "icon": "inv_blacksmith_anvil",
+      "required_skill": 140,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places an anvil, and provides all of the benefits of a Sharpening Wheel.",
+      "needs": "Campfire",
+      "replaces": "Sharpening Wheel"
+    },
+    "279989": {
+      "name": "Anarchist's Workbench",
+      "icon": "inv_10_specialization_professionbook_engineering_color1",
+      "required_skill": 300,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places an Anarchist's Workbench usable for recipes that require it.",
+      "needs": "Campfire",
+      "replaces": null
+    },
+    "279990": {
+      "name": "Alchemy Laboratory",
+      "icon": "10prof_portabletable_alchemy01",
+      "required_skill": 300,
+      "race": null,
+      "cooldown": "1 Hour",
+      "effect": "Places an Alchemy Laboratory usable for recipes that require it, and provides all of the benefits of a Mana Well.",
+      "needs": "Campfire",
+      "replaces": "Mana Well"
+    }
+  },
+  "fetched": "2026-12-05"
+}
