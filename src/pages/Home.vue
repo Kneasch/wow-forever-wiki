@@ -91,6 +91,17 @@
             </div>
           </section>
 
+          <section class="mp-box" aria-labelledby="Talent_calculator">
+            <h2 id="Talent_calculator" class="mp-box-head">Talent calculator</h2>
+            <div class="mp-box-body">
+              <p>Plan your talents with the Forever talent trees: pick a class and your level, spend your points and share the build.</p>
+              <ul class="mp-class-grid">
+                <li v-for="c in talentClasses" :key="c.name"><a :href="c.href"><img v-if="c.icon" :src="c.icon" alt="" width="28" height="28">{{ c.name }}</a></li>
+              </ul>
+              <p class="mp-more"><WikiLink :to="talentTitle">Open the talent calculator…</WikiLink></p>
+            </div>
+          </section>
+
           <section class="mp-box" aria-labelledby="New_in_Forever">
             <h2 id="New_in_Forever" class="mp-box-head">New in Forever</h2>
             <div class="mp-box-body">
@@ -178,6 +189,8 @@ export default {
     campCount: { type: Number, required: true },
     zoneCounts: { type: Object, required: true },
     riding: { type: Object, required: true },
+    talentClasses: { type: Array, required: true },
+    talentTitle: { type: String, required: true },
     patchNotes: { type: Array, default: () => [] },
   },
 };

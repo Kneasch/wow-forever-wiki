@@ -659,3 +659,109 @@ a.q-rare, a.q-epic, a.q-uncommon, a.q-legendary { font-weight: 600; }
   .mp-welcome-title { font-size: 1.45rem; }
   .mp-portals { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* ---------- Talent calculator (src/pages/TalentCalculator.vue, site/assets/talents.js) ---------- */
+.tc { position: relative; margin-top: 0.75rem; }
+.tc-help { font-size: 0.85rem; color: var(--subtle); }
+.tc-noscript { padding: 0.4rem 0.6rem; background: var(--warn-bg); border: 1px solid var(--warn-border); }
+.tc-controls {
+  display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.6rem 1.25rem;
+  padding: 0.6rem 0.75rem; margin-bottom: 0.75rem;
+  background: var(--body-light); border: 1px solid var(--body-border);
+}
+.tc-field { display: flex; flex-direction: column; gap: 0.2rem; }
+.tc-field-label { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--subtle); }
+.tc-field select, .tc-select-button, .tc-button {
+  font: inherit; color: var(--text); background: var(--input-bg); border: 1px solid var(--body-border); border-radius: 2px;
+}
+.tc-field select { height: 2.1rem; padding: 0 0.4rem; min-width: 5rem; }
+.tc-select { position: relative; }
+.tc-select-button { display: flex; align-items: center; gap: 0.45rem; height: 2.1rem; min-width: 10rem; padding: 0 0.5rem 0 0.3rem; cursor: pointer; text-align: left; }
+.tc-select-button img, .tc-select-list img { border: 1px solid #555; border-radius: 3px; }
+.tc-select-button span:first-of-type { flex: 1; font-weight: 600; }
+.tc-caret { color: var(--subtle); }
+.tc-select-list {
+  position: absolute; z-index: 20; top: calc(100% + 2px); left: 0; min-width: 100%; max-height: 22rem; overflow-y: auto;
+  margin: 0; padding: 0.2rem 0; list-style: none;
+  background: var(--input-focus-bg); border: 1px solid var(--body-border); box-shadow: 0 3px 8px var(--shadow);
+}
+.tc-select-list:focus { outline: none; }
+.tc-select-list li { display: flex; align-items: center; gap: 0.45rem; padding: 0.25rem 0.6rem 0.25rem 0.35rem; cursor: pointer; white-space: nowrap; }
+.tc-select-list li[aria-selected="true"] { font-weight: 700; }
+.tc-select-list li.tc-option-active { background: var(--body-mid); }
+.tc-summary { display: flex; flex-wrap: wrap; gap: 0.3rem 1.25rem; margin: 0; }
+.tc-summary div { display: flex; flex-direction: column; gap: 0.2rem; }
+.tc-summary dt { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--subtle); }
+.tc-summary dd { margin: 0; line-height: 2.1rem; font-variant-numeric: tabular-nums; }
+.tc-actions { display: flex; align-items: center; gap: 0.75rem; margin-left: auto; height: 2.1rem; }
+.tc-remove-mode { font-size: 0.85rem; white-space: nowrap; }
+.tc-button { height: 2.1rem; padding: 0 0.75rem; cursor: pointer; }
+.tc-button:hover, .tc-select-button:hover { border-color: var(--link); }
+
+.tc-class { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.tc-class[hidden] { display: none; }
+.tc-tree { flex: 1 1 15rem; max-width: 20rem; background: #1b1712; border: 1px solid var(--body-border); color: #eee; }
+.tc-tree-head { display: flex; align-items: center; gap: 0.45rem; padding: 0.35rem 0.5rem; background: #2c241a; border-bottom: 1px solid #000; }
+.tc-tree-head img { border: 1px solid #000; border-radius: 3px; }
+#content .tc-tree-name { flex: 1; margin: 0; padding: 0; border: 0; font: 700 1.05rem var(--font-head); color: #ffd100; }
+.tc-tree-points { min-width: 1.6rem; text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
+.tc-tree-reset { width: 1.5rem; height: 1.5rem; padding: 0; font-size: 1rem; line-height: 1; color: #bbb; background: none; border: 1px solid #555; border-radius: 2px; cursor: pointer; }
+.tc-tree-reset:hover { color: #fff; border-color: #aaa; }
+.tc-grid {
+  display: grid; grid-template-columns: repeat(4, 44px); grid-template-rows: repeat(var(--tc-rows, 7), 44px);
+  justify-content: center; gap: 14px 16px; padding: 14px 10px 16px;
+}
+.tc-talent {
+  position: relative; z-index: 1; width: 44px; height: 44px; padding: 0; cursor: pointer;
+  background: #000; border: 2px solid #555; border-radius: 4px;
+}
+.tc-talent img { display: block; width: 40px; height: 40px; border-radius: 2px; }
+.tc-talent:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.tc-rank {
+  position: absolute; right: -8px; bottom: -8px; min-width: 1.9rem; padding: 0 3px;
+  font: 700 0.68rem/1.15rem var(--font-body); text-align: center; color: #fff;
+  background: #000; border: 1px solid #555; border-radius: 4px;
+}
+.tc-locked img { filter: grayscale(1) brightness(0.65); }
+.tc-locked .tc-rank { color: #999; }
+.tc-open, .tc-partial { border-color: #1eff00; }
+.tc-open .tc-rank, .tc-partial .tc-rank { color: #1eff00; border-color: #1eff00; }
+.tc-maxed { border-color: #ffd100; }
+.tc-maxed .tc-rank { color: #ffd100; border-color: #ffd100; }
+.tc-talent:hover { box-shadow: 0 0 6px 1px rgba(255, 255, 255, 0.45); }
+
+/* Prerequisite arrows: a grid item spanning from the prerequisite to the talent it unlocks */
+.tc-arrow { position: relative; z-index: 0; pointer-events: none; --tc-arrow: #6b6b6b; }
+.tc-arrow-on { --tc-arrow: #ffd100; }
+.tc-arrow::before, .tc-arrow::after { content: ""; position: absolute; }
+.tc-arrow-down::before { left: calc(50% - 2px); width: 4px; top: 44px; bottom: 52px; background: var(--tc-arrow); }
+.tc-arrow-down::after { left: calc(50% - 7px); bottom: 44px; border: 7px solid transparent; border-bottom: 0; border-top: 8px solid var(--tc-arrow); }
+.tc-arrow-right::before { top: calc(50% - 2px); height: 4px; left: 44px; right: 52px; background: var(--tc-arrow); }
+.tc-arrow-right::after { top: calc(50% - 7px); right: 44px; border: 7px solid transparent; border-right: 0; border-left: 8px solid var(--tc-arrow); }
+
+.tc-source { flex-basis: 100%; margin: 0.25rem 0 0; font-size: 0.75rem; color: var(--subtle); }
+
+.tc-tooltip {
+  position: absolute; z-index: 30; width: 18rem; max-width: calc(100vw - 16px); padding: 0.45rem 0.6rem;
+  background: rgba(8, 12, 28, 0.96); color: #fff; border: 1px solid #8c8c8c; border-radius: 4px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.5); font-size: 0.82rem; line-height: 1.35; pointer-events: none;
+}
+.tc-tooltip p { margin: 0 0 0.3rem; }
+.tc-tooltip p:last-child { margin-bottom: 0; }
+.tc-tooltip .tc-tip-name { font-size: 0.95rem; font-weight: 700; margin: 0; }
+.tc-tooltip .tc-tip-rank { color: #ccc; }
+.tc-tooltip .tc-tip-req { color: #ff4040; }
+.tc-tooltip .tc-tip-spell { color: #ccc; }
+.tc-tooltip p:not([class]) { color: #ffd100; }
+.tc-tooltip .tc-tip-next { color: #fff; margin-top: 0.4rem; }
+.tc-tooltip .tc-tip-hint { color: #1eff00; font-size: 0.75rem; }
+
+@media (max-width: 760px) {
+  .tc-actions { margin-left: 0; }
+  .tc-tree { max-width: none; }
+}
+
+/* Main page box (src/pages/Home.vue) */
+.mp-class-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 7rem), 1fr)); gap: 0.25rem 0.5rem; list-style: none; margin: 0.4rem 0 0; padding: 0; font-size: 0.85rem; }
+.mp-class-grid a { display: flex; align-items: center; gap: 0.4rem; }
+.mp-class-grid img { width: 28px; height: 28px; border: 1px solid #777; border-radius: 2px; }

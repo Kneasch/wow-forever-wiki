@@ -1,7 +1,7 @@
 # WoW Forever Wiki
 
 A static wiki generated from JSON research data with Vue. Every page is rendered to plain HTML at build time; readers get
-only two small scripts: the theme toggle and search (`site/assets/search.js`). The generated pages are not committed: GitHub Actions builds them.
+only two small scripts: the theme toggle and search (`site/assets/search.js`), plus the Talent calculator's own script on that page. The generated pages are not committed: GitHub Actions builds them.
 
 ```
 research/               the wiki's data: dungeon research, professions, camping, zone maps, patch notes (JSON)
@@ -12,7 +12,7 @@ src/layout/             header, sidebar, footer and the article frame
 src/lib/                helpers: slugs, the page model builders (doc.js), zone maps and pins (maps.js)
 src/build/              render.js (Vue -> HTML), build.js (dist/), check.js, the .vue loader
 site/assets/            static files copied as they are: CSS, theme script, icons, maps, pin sprite
-scripts/                fetch-*: refresh research data and images from Wowhead and the game client
+scripts/                fetch-*: refresh research data and images from Wowhead, wowforevertalent.com and the game client
 ```
 
 ### How a page is made
@@ -93,6 +93,17 @@ Class pages (the Classes hub and a page per class) are generated from `research/
 class page lists every ability at the level it is first learned and marks the ones that come from talents.
 `scripts/fetch-classes.js` refreshes the spell data from the Wowhead Forever tooltip API. All nine classes are done.
 See [research/classes/README.md](research/classes/README.md).
+
+## Talent calculator
+
+`/w/Talent_calculator` plans a talent build: a class drop-down with class icons and a level select (one point at level 10
+and one per level after, 51 at 60). The class decides which three trees are shown. Each row of a tree needs 5 more points
+in that tree, and a talent with an arrow into it needs the other talent at full rank. The build is kept in the URL
+(`?class=mage&level=60#<ranks>`), so it can be shared. The trees (positions, ranks, each rank's text, prerequisites)
+are in `research/talents/<class>.json`, saved from wowforevertalent.com by
+`NODE_USE_ENV_PROXY=1 node scripts/fetch-talents.js`. `src/data/talents.js` renders every class's trees into the page as
+static HTML, and `site/assets/talents.js` makes them work in the browser. A page source can add its own script to a
+page with `scripts: ['/assets/<file>.js']`.
 
 ## Zone maps
 
