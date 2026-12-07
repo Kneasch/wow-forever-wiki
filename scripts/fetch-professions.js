@@ -8,6 +8,7 @@
 //   nodes[]      object tooltip  -> name, required_skill, zone_id, zone, zone_level, spawn_count, coords
 //   materials[]  item tooltip    -> name, quality, icon, item_level, sell_price, max_stack, dropped_by
 //   recipes[]    spell tooltip   -> name, icon, reagents[], creates, tool_note
+//                (not for files with recipe_source "client": scripts/fetch-recipes.js writes those)
 //   camp[]       item tooltip    -> blueprint name, required_skill, drop source, effect, build reagents
 // Item icons are added to research/icons.json and downloaded to site/assets/icons/, like fetch-icons.js;
 // so are the profession icons named in research/professions/index.json.
@@ -146,7 +147,8 @@ async function refreshCamp(c, icons) {
     console.log(`${path.basename(file)}: ${d.nodes?.length || 0} nodes, ${d.materials?.length || 0} materials, ${d.recipes?.length || 0} recipes, ${d.camp?.length || 0} camp items`);
     await pool(d.nodes || [], refreshNode);
     await pool(d.materials || [], (m) => refreshMaterial(m, icons));
-    await pool(d.recipes || [], refreshRecipe);
+    // Production professions (recipe_source "client") get their recipes from scripts/fetch-recipes.js
+    if (d.recipe_source !== 'client') await pool(d.recipes || [], refreshRecipe);
     await pool(d.camp || [], (c) => refreshCamp(c, icons));
     d.fetched = new Date().toISOString().slice(0, 10);
     fs.writeFileSync(file, JSON.stringify(d, null, 2).replace(/\[\n\s+([\d.]+),\n\s+([\d.]+)\n\s+\]/g, '[$1, $2]') + '\n');

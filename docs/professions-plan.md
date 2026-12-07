@@ -172,7 +172,7 @@ guide or a manual pass.
 | Profession | Forever specifics found | Main research tasks |
 |---|---|---|
 | **Alchemy** | 57 new recipe items, including the Flasks of Natural Accuracy/Aggression/Precision/Swiftness (300) and Transmute Legionite (275: Heavy Thorium Bar + Fel Crystal). Fermenter, Alchemy Laboratory. | Transmute cooldowns; flask reagents (likely Marefoil, Demonsage, Death Lotus); Fermenter output |
-| **Blacksmithing** | 199 recipe items: early chain/plate sets (Veteran's/Guard's/Protector's/Acolyte's/Crusader's, 45-125); Sterling Silver and Hard Gold sets; level 300 Heavy Thorium and Azerothium plate (Heavy Thorium Bar ×14-18, Legionite Bar, Malleable Essence of Nature); Guardians of Hyjal reputation plans. Anvil, Master Forge. | Whether Armorsmith/Weaponsmith specialisations still exist; Master Forge recipes; what Golem Heart is for |
+| **Blacksmithing** (done: `research/professions/blacksmithing.json`, recipes from the Forever client tables) | 199 recipe items: early chain/plate sets (Veteran's/Guard's/Protector's/Acolyte's/Crusader's, 45-125); Sterling Silver and Hard Gold sets; level 300 Heavy Thorium and Azerothium plate (Heavy Thorium Bar ×14-18, Legionite Bar, Malleable Essence of Nature); Guardians of Hyjal reputation plans. Anvil, Master Forge. | Whether Armorsmith/Weaponsmith specialisations still exist; Master Forge recipes; what Golem Heart is for |
 | **Enchanting** | 69 formulas, including off-hand enchants and Guardians of Hyjal reputation formulas; gathering glove enchants (PTR only). Arcane Salvager, Arcane Forge. | Disenchant tables for new items (not on the tooltip API); what the Arcane Salvager does |
 | **Engineering** | 76 schematics, including a new SAF-T / EZ-Thro component line (5-57) and the Swiftfeather Arrow / Swiftstrike Shot ammo (300). Repair Bot, Anarchist's Workbench. | Whether Gnomish/Goblin specialisations still exist; what the new components are used for |
 | **Leatherworking** | 280 patterns, the most of any profession: reputation sets (Grovekeeper, Wildstalker, Spiritcaller, Grimstitch) and centaur patterns. Tanning Rack, Sewing Machine. | Elemental/Dragonscale/Tribal specialisations; Sewing Machine recipes |
@@ -192,7 +192,10 @@ guide or a manual pass.
    54 material pages); sidebar and main-page links; CI generates profession pages on every OS.
 2. **Herbalism, then Skinning.** Herbalism node data and pages are done (the object scan of 600000-720000 is finished). Skinning needs the "skill bracket by
    creature level" table instead of nodes. Finish the object scan of 610000-705000 first, to catch every new node.
-3. **Item registry** (the decision in §3), then **Alchemy and Blacksmithing**. They consume the Phase 2 materials and have
+3. **Item registry** (the decision in §3), then **Alchemy and Blacksmithing**. Blacksmithing is done without the
+   registry: its recipes come from the Forever client tables (`scripts/fetch-recipes.js`), which also give recipe skill-up
+   levels, and crafted items and plans link to a wiki page when one exists, else to Wowhead. The same script can serve
+   the other production professions by adding their skill line. They consume the Phase 2 materials and have
    the clearest Forever additions.
 4. **Remaining production professions:** Tailoring, Leatherworking, Engineering, Enchanting.
 5. **Secondary professions:** Fishing (done: pools reuse the node code), Cooking, First Aid.
