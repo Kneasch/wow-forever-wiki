@@ -19,6 +19,10 @@ const { zoneMap, zonePageFor, pinTypeFor } = require('../lib/maps');
 const D = require('../lib/doc');
 
 const Doc = () => require('../pages/Doc.vue');
+// Per-profession additions to the generated pages (src/data/professions/<profession>.js): extend(data, pages)
+const EXTEND = {
+  Skinning: require('./professions/skinning').extend,
+};
 const iconExists = (name) => !!name && fs.existsSync(path.join(ROOT, 'site', 'assets', 'icons', name + '.jpg'));
 const iconSeg = (name) => (iconExists(name) ? [D.icon(name)] : []);
 const newTags = (x) => [...(x?.new_in_forever ? [D.tag('New in Forever')] : []), ...(x?.scarce ? [D.tag('Scarce')] : [])];
@@ -381,7 +385,11 @@ function pages() {
   const all = index.groups.flatMap((g) => g.professions);
   // Every profession with a research file gets pages, so links to it are never broken
   const withPages = new Set(all.filter((p) => p.file).map((p) => p.name));
-  return [hub(index, withPages), ...all.filter((p) => p.file).flatMap((p) => profession(json(`professions/${p.file}`), withPages, index))];
+  return [hub(index, withPages), ...all.filter((p) => p.file).flatMap((p) => {
+    const data = json(`professions/${p.file}`);
+    const out = profession(data, withPages, index);
+    return EXTEND[p.name] ? EXTEND[p.name](data, out) : out;
+  })];
 }
 
 module.exports = { pages };

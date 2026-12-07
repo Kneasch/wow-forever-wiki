@@ -157,7 +157,13 @@ The research notes this section started from:
 - **Different from Mining:** there are no nodes. The source is skinnable creatures, with the skill needed set by creature
   level, as in Classic. There is no "skinned from" data on the tooltip API. Plan a table of skill brackets with
   recommended zones and beast families from guides, rather than per-mob pages.
-- **To find:** which mobs give Fel Hide, how Pristine materials drop, and what the Trapper's Workbench does.
+- **Done:** `research/professions/skinning.json` and `src/data/professions/skinning.js`. The profession page has a
+  "Skinning by creature level" section in place of nodes: the skill formula *(guides)*, six skill brackets with zones,
+  beasts and materials *(guides)*, and 104 example creatures whose level, family and main zone come from the Wowhead
+  npc tooltips. 31 leather, hide and scale pages, each with a "Skinned from" section; Camp Chair (20), Field Guide
+  and Trapper's Workbench; trainers *(guides)*. Fel Leather is left to Leatherworking.
+- **Still to find:** which mobs give Fel Hide (guides say Mount Hyjal), how Pristine materials drop, what the
+  Trapper's Workbench trap does and where its blueprint drops, and example creatures in Forever's new zones.
 
 ### Production
 
