@@ -2,6 +2,7 @@
 // Refresh profession research files from the Wowhead Forever tooltip API.
 // Usage: node scripts/fetch-professions.js [research/professions/mining.json ...]   (default: every file)
 // Node's built-in fetch ignores HTTPS_PROXY; behind a proxy run it with NODE_USE_ENV_PROXY=1 (Node >= 22.21).
+// FETCH_CONCURRENCY=2 lowers the number of requests in flight (default 6).
 //
 // Only fields that the tooltip API is authoritative for are overwritten. Hand-researched fields
 // (node contents, recipe skill levels, trainers, notes, sources) are left alone.
@@ -9,6 +10,7 @@
 //   materials[]  item tooltip    -> name, quality, icon, item_level, sell_price, max_stack, dropped_by
 //   recipes[]    spell tooltip   -> name, icon, reagents[], creates, tool_note
 //   camp[]       item tooltip    -> blueprint name, required_skill, drop source, effect, build reagents
+//   recipe_items[] item tooltip   -> pattern/plans name, quality, icon, required_skill, teaches_spell_id, creates, reagents, dropped_by
 // Item icons are added to research/icons.json and downloaded to site/assets/icons/, like fetch-icons.js;
 // so are the profession icons named in research/professions/index.json.
 const fs = require('fs');
@@ -35,7 +37,7 @@ async function get(url, as = 'json') {
     }
   }
 }
-async function pool(items, fn, n = 6) {
+async function pool(items, fn, n = Number(process.env.FETCH_CONCURRENCY) || 6) {
   const queue = [...items];
   await Promise.all(Array.from({ length: n }, async () => { while (queue.length) await fn(queue.shift()); }));
 }
@@ -136,6 +138,29 @@ async function refreshCamp(c, icons) {
   if (d.icon) icons[c.blueprint_item_id] = d.icon;
 }
 
+// A recipe item (Pattern:, Plans:, Formula: ...). When Wowhead knows the item it teaches, the tooltip embeds that
+// item's tooltip (quality-coloured link) and a "Requires <reagents>" list; otherwise only the teaching spell is given.
+async function refreshRecipeItem(r, icons) {
+  const d = await get(API('item', r.item_id));
+  if (!d || d.error) return console.warn(`  item ${r.item_id}: not found`);
+  const t = text(d.tooltip);
+  const skill = t.match(/Requires ([A-Za-z ]+) \((\d+)\)/);
+  const made = d.tooltip.match(/<span class="q(\d)"><a href="\/forever\/item=(\d+)[^"]*">([^<]+)<\/a><\/span>/);
+  const reagentHtml = (d.tooltip.match(/whtt-reagents">(.*?)<\/div>/s) || [])[1] || '';
+  Object.assign(r, {
+    name: d.name,
+    quality: QUALITY[d.quality] ?? null,
+    icon: d.icon || null,
+    required_skill: skill ? Number(skill[2]) : null,
+    teaches_spell_id: Number((d.tooltip.match(/\/forever\/spell=(\d+)/) || [])[1]) || null,
+    binds_on_pickup: /Binds when picked up/.test(t),
+    creates: made ? { name: text(made[3]), item_id: Number(made[2]), quality: QUALITY[Number(made[1])] ?? null } : null,
+    reagents: itemLinks(reagentHtml),
+    dropped_by: droppedBy(d.tooltip),
+  });
+  if (d.icon) icons[r.item_id] = d.icon;
+}
+
 (async () => {
   const files = process.argv.slice(2).length
     ? process.argv.slice(2)
@@ -148,6 +173,7 @@ async function refreshCamp(c, icons) {
     await pool(d.materials || [], (m) => refreshMaterial(m, icons));
     await pool(d.recipes || [], refreshRecipe);
     await pool(d.camp || [], (c) => refreshCamp(c, icons));
+    await pool(d.recipe_items || [], (r) => refreshRecipeItem(r, icons));
     d.fetched = new Date().toISOString().slice(0, 10);
     fs.writeFileSync(file, JSON.stringify(d, null, 2).replace(/\[\n\s+([\d.]+),\n\s+([\d.]+)\n\s+\]/g, '[$1, $2]') + '\n');
   }
