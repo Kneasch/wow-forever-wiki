@@ -363,7 +363,7 @@
       "skill_basis": null,
       "source": {
         "type": "unknown",
-        "note": "No recipe item for it was found in items 248000-290500, so it is probably taught by the trainer. The skill it needs is not on the tooltip API."
+        "note": "None of the 9 First Aid recipe items teaches it, so it is probably taught by the trainer. The skill it needs is not on the tooltip API."
       },
       "new_in_forever": true,
       "name": "Minor Healing Potion",
@@ -398,7 +398,7 @@
       "skill_basis": null,
       "source": {
         "type": "unknown",
-        "note": "No recipe item for it was found in items 248000-290500, so it is probably taught by the trainer. The skill it needs is not on the tooltip API."
+        "note": "None of the 9 First Aid recipe items teaches it, so it is probably taught by the trainer. The skill it needs is not on the tooltip API."
       },
       "new_in_forever": true,
       "name": "Lesser Healing Potion",
@@ -433,7 +433,7 @@
       "skill_basis": null,
       "source": {
         "type": "unknown",
-        "note": "No recipe item for it was found in items 248000-290500, so it is probably taught by the trainer. The skill it needs is not on the tooltip API."
+        "note": "None of the 9 First Aid recipe items teaches it, so it is probably taught by the trainer. The skill it needs is not on the tooltip API."
       },
       "new_in_forever": true,
       "name": "Healing Potion",
@@ -503,7 +503,7 @@
       "skill_basis": null,
       "source": {
         "type": "unknown",
-        "note": "No recipe item for it was found in items 248000-290500, so it is probably taught by the trainer. The skill it needs is not on the tooltip API."
+        "note": "None of the 9 First Aid recipe items teaches it, so it is probably taught by the trainer. The skill it needs is not on the tooltip API."
       },
       "new_in_forever": true,
       "name": "Simple Poultice",
@@ -538,7 +538,7 @@
       "skill_basis": "guides",
       "source": {
         "type": "unknown",
-        "note": "No recipe item found in items 248000-290500, so probably the trainer. Skill 120 is what several fan guides give; not on the tooltip API."
+        "note": "None of the 9 First Aid recipe items teaches it, so probably the trainer. Skill 120 is what several fan guides give; not on the tooltip API."
       },
       "new_in_forever": true,
       "name": "Woolen Tourniquet",
@@ -1452,7 +1452,7 @@
     {
       "name": "Wowhead Forever tooltip API",
       "url": "https://nether.wowhead.com/forever/tooltip/",
-      "used_for": "rank, recipe and camp spells and items: reagents, results, heal amounts, use requirements, recipe item skill requirements (items 248000-290500 read in full for new Forever First Aid items)"
+      "used_for": "rank, recipe and camp spells and items: reagents, results, heal amounts, use requirements, recipe item skill requirements. New First Aid items were found by reading items 248000-265320 and 272941-274030 (plus 279940-279968); the 9 First Aid recipe items found match the count from the earlier full 248000-290500 scan in docs/professions-plan.md"
     },
     {
       "name": "WoW Forever hotfixes, 1 December 2026",
@@ -1479,7 +1479,8 @@
     "What the Toxin Study and Plague Doctor's Laboratory hand out is only described in general terms on their tooltips.",
     "Recipe skill-up colours (orange/yellow/green/grey thresholds) are not on the tooltip API, so the recipe tables show no skill-up bar.",
     "Healing potions (item pages owned by Alchemy), cloth (Tailoring), spices (Cooking), herbs (Herbalism), leather (Skinning), thread (Tailoring), vials (Alchemy), Elemental Water (Fishing) and the drinks used in poultices get no pages from First Aid; they are linked only when their owner's research file gives them a page. Whether Alchemy still makes healing potions in Forever is for the Alchemy research to confirm.",
-    "Manuals and other recipe items have no item pages (they would overlap the planned item registry); they link to Wowhead."
+    "Manuals and other recipe items have no item pages (they would overlap the planned item registry); they link to Wowhead.",
+    "Items 265321-290500 (apart from the camp feature items) were not re-read for this file. All 9 First Aid recipe items are accounted for, but a new First Aid product or reagent without a recipe item in that range would have been missed."
   ],
   "fetched": "2026-12-07",
   "forever_summary": "Forever widens First Aid beyond bandages. It now makes the healing potions (Minor to Major Healing Potion, from vials, spices and herbs), poultices that cure diseases, tourniquets that cure bleeds and a new Potent Anti-Venom. Nine new manuals that drop from mobs teach the higher ones. Bandages heal about 25% more than in Classic, after the 1 December 2026 hotfix.",
