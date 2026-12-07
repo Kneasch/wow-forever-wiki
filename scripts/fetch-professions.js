@@ -2,6 +2,7 @@
 // Refresh profession research files from the Wowhead Forever tooltip API.
 // Usage: node scripts/fetch-professions.js [research/professions/mining.json ...]   (default: every file)
 // Node's built-in fetch ignores HTTPS_PROXY; behind a proxy run it with NODE_USE_ENV_PROXY=1 (Node >= 22.21).
+// FETCH_CONCURRENCY=2 lowers the number of requests in flight (default 6).
 //
 // Only fields that the tooltip API is authoritative for are overwritten. Hand-researched fields
 // (node contents, recipe skill levels, trainers, notes, sources) are left alone.
@@ -9,6 +10,7 @@
 //   materials[]  item tooltip    -> name, quality, icon, item_level, sell_price, max_stack, dropped_by
 //   recipes[]    spell tooltip   -> name, icon, reagents[], creates, tool_note
 //   camp[]       item tooltip    -> blueprint name, required_skill, drop source, effect, build reagents
+//   creatures[]  npc tooltip     -> name, level_min, level_max, classification, type, family, zone_id, zone, spawn_count (Skinning)
 // Item icons are added to research/icons.json and downloaded to site/assets/icons/, like fetch-icons.js;
 // so are the profession icons named in research/professions/index.json.
 const fs = require('fs');
@@ -35,7 +37,7 @@ async function get(url, as = 'json') {
     }
   }
 }
-async function pool(items, fn, n = 6) {
+async function pool(items, fn, n = Number(process.env.FETCH_CONCURRENCY) || 6) {
   const queue = [...items];
   await Promise.all(Array.from({ length: n }, async () => { while (queue.length) await fn(queue.shift()); }));
 }
@@ -136,6 +138,27 @@ async function refreshCamp(c, icons) {
   if (d.icon) icons[c.blueprint_item_id] = d.icon;
 }
 
+// Skinnable creatures (Skinning): level, creature type and family, and the zone with the most spawns
+async function refreshCreature(c) {
+  const d = await get(API('npc', c.npc_id));
+  if (!d || d.error) return console.warn(`  npc ${c.npc_id}: not found`);
+  const t = text(d.tooltip);
+  const lv = t.match(/Level (\d+)(?: - (\d+))? ([A-Za-z ]+?) \((\w+)\)/);
+  const zid = d.map?.zone ?? null;
+  const coords = Object.values(d.map?.coords || {}).flat();
+  Object.assign(c, {
+    name: d.name,
+    level_min: lv ? Number(lv[1]) : null,
+    level_max: lv ? Number(lv[2] || lv[1]) : null,
+    type: lv ? lv[3].trim() : null,
+    classification: lv ? lv[4] : null,
+    family: ((t.replace(/\s+/g, ' ').match(/\(\w+\)(.*)$/) || [])[1] || '').trim() || null,
+    zone_id: zid,
+    zone: zid ? (await zone(zid)).name : null,
+    spawn_count: coords.length || null,
+  });
+}
+
 (async () => {
   const files = process.argv.slice(2).length
     ? process.argv.slice(2)
@@ -148,6 +171,7 @@ async function refreshCamp(c, icons) {
     await pool(d.materials || [], (m) => refreshMaterial(m, icons));
     await pool(d.recipes || [], refreshRecipe);
     await pool(d.camp || [], (c) => refreshCamp(c, icons));
+    await pool(d.creatures || [], refreshCreature);
     d.fetched = new Date().toISOString().slice(0, 10);
     fs.writeFileSync(file, JSON.stringify(d, null, 2).replace(/\[\n\s+([\d.]+),\n\s+([\d.]+)\n\s+\]/g, '[$1, $2]') + '\n');
   }
