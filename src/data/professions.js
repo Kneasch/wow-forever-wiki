@@ -17,6 +17,7 @@ const { json, ROOT } = require('./research');
 const { cap, article, wowhead } = require('../lib/wiki');
 const { zoneMap, zonePageFor, pinTypeFor } = require('../lib/maps');
 const D = require('../lib/doc');
+const { production } = require('./crafting');
 
 const Doc = () => require('../pages/Doc.vue');
 const iconExists = (name) => !!name && fs.existsSync(path.join(ROOT, 'site', 'assets', 'icons', name + '.jpg'));
@@ -30,7 +31,7 @@ const KIND_WORD = { ore: 'ore', stone: 'stone', gem: 'gem', bar: 'metal bar', he
 const MATERIAL_KINDS = ['ore', 'stone', 'gem', 'bar', 'herb', 'seed', 'fish', 'catch'];
 const KIND_PLURAL = { fish: 'fish', catch: 'other catches' }; // otherwise the kind word plus "s"
 
-function profession(p, withPages, index) {
+function profession(p, withPages, index, elsewhere = () => []) {
   const P = p.profession;
   const out = [];
   const mat = new Map(p.materials.map((m) => [m.item_id, m]));
@@ -153,6 +154,8 @@ function profession(p, withPages, index) {
         camp.length && { ul: camp.map((c) => [D.link(P), ' camp: ', D.b(c.name), ' needs ', ...D.join(c.build_reagents.map(counted))]) },
       ]));
     }
+    // Recipes of production professions that use it (Blacksmithing uses Copper Bar)
+    sections.push(...elsewhere(m.item_id));
     return { how, sections };
   };
   const byName = new Map(p.materials.map((m) => [m.name, m]));
@@ -381,17 +384,36 @@ function pages() {
   const all = index.groups.flatMap((g) => g.professions);
   // Every profession with a research file gets pages, so links to it are never broken
   const withPages = new Set(all.filter((p) => p.file).map((p) => p.name));
-  // A profession can have its own module in src/data/professions/<file name>.js. It either builds all of its
-  // pages itself (exports pages) or adds to the pages of the shared renderer (exports extend).
-  const build = (p) => {
-    const data = json(`professions/${p.file}`);
-    const own = path.join(__dirname, 'professions', p.file.replace(/\.json$/, '.js'));
+  const files = all.filter((p) => p.file).map((p) => json(`professions/${p.file}`));
+  // Production professions with client recipes (Blacksmithing) are made by src/data/crafting.js. Their items link
+  // to the material pages of the gathering professions, and to dungeon item and boss pages, when there is one.
+  const materialPage = new Map();
+  for (const f of files) for (const m of f.materials || []) materialPage.set(m.item_id, { title: m.name, profession: f.profession });
+  const titles = new Set(require('./dungeons').pages().map((x) => x.title));
+  const made = files.filter((f) => f.recipe_source === 'client').map((f) => ({ f, ...production(f, { withPages, index, materialPage, titles }) }));
+  // A material's "Used in Blacksmithing" section
+  const elsewhere = (id) => made.flatMap(({ f, usesOf, recipeUseRow, RECIPES }) => {
+    const u = usesOf(id);
+    return u.length ? [D.section(`Used_in_${f.profession.replace(/ /g, '_')}`, `Used in ${f.profession}`, [
+      { p: [`${u.length} `, D.link(f.profession), ` recipe${u.length === 1 ? ' uses' : 's use'} it. See `, D.link(RECIPES), ' for their other reagents.'] },
+      D.table(['Recipe', 'Skill-up', 'Count'], u.map(recipeUseRow)),
+    ])] : [];
+  });
+  // Any other profession can have its own module in src/data/professions/<file name>.js. It either builds all of
+  // its pages itself (exports pages) or adds to the pages of the shared renderer (exports extend).
+  const fileOf = new Map(all.filter((p) => p.file).map((p) => [p.name, p.file]));
+  const build = (data) => {
+    const own = path.join(__dirname, 'professions', fileOf.get(data.profession).replace(/\.json$/, '.js'));
     const mod = fs.existsSync(own) ? require(own) : {};
     if (mod.pages) return mod.pages(data, withPages, index);
-    const out = profession(data, withPages, index);
+    const out = profession(data, withPages, index, elsewhere);
     return mod.extend ? mod.extend(data, out) : out;
   };
-  return [hub(index, withPages), ...all.filter((p) => p.file).flatMap(build)];
+  return [
+    hub(index, withPages),
+    ...files.filter((f) => f.recipe_source !== 'client').flatMap(build),
+    ...made.flatMap((x) => x.pages),
+  ];
 }
 
 module.exports = { pages };

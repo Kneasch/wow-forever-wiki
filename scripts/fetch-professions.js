@@ -9,6 +9,7 @@
 //   nodes[]      object tooltip  -> name, required_skill, zone_id, zone, zone_level, spawn_count, coords
 //   materials[]  item tooltip    -> name, quality, icon, item_level, sell_price, max_stack, dropped_by
 //   recipes[]    spell tooltip   -> name, icon, reagents[], creates, tool_note
+//                (not for files with recipe_source "client": scripts/fetch-recipes.js writes those)
 //   camp[]       item tooltip    -> blueprint name, required_skill, drop source, effect, build reagents
 //   creatures[]  npc tooltip     -> name, level_min, level_max, classification, type, family, zone_id, zone, spawn_count (Skinning)
 //   recipe_items[] item tooltip  -> name, quality, icon, item_level, required_skill, required_reputation, teaches,
@@ -209,7 +210,8 @@ async function refreshCreature(c) {
     await pool(d.nodes || [], refreshNode);
     await pool(d.materials || [], (m) => refreshMaterial(m, icons, !!d.material_use_text));
     await pool(d.recipe_items || [], (r) => refreshRecipeItem(r, icons));
-    await pool(d.recipes || [], refreshRecipe);
+    // Production professions with recipe_source "client" get their recipes from scripts/fetch-recipes.js
+    if (d.recipe_source !== 'client') await pool(d.recipes || [], refreshRecipe);
     await pool(d.camp || [], (c) => refreshCamp(c, icons));
     await pool(d.creatures || [], refreshCreature);
     d.fetched = new Date().toISOString().slice(0, 10);

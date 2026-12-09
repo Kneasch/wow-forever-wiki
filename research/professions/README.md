@@ -16,12 +16,14 @@ profession is in [docs/professions-plan.md](../../docs/professions-plan.md).
 | `enchanting.json` | Enchanting: ranks, the Classic disenchanting table, 225 recipes (Classic and Forever, reagents and rods from spell tooltips), 69 Forever formula items, materials (dusts, essences, shards, rods, oils, wands, new crafted items), camp features, sources, conflicts and gaps. Its pages come from `src/data/professions/enchanting.js`. |
 | `leatherworking.json` | Leatherworking: 496 recipes (6 starter, 80 trainer, 410 from pattern items, 280 new in Forever), specialisations, armor kits, Fel Leather, camp features, reagent items, sources, conflicts and gaps. Built by hand-assembled scripts from cached tooltips; 12 Adaptive patterns have no spell tooltip yet. |
 | `cooking.json` | Cooking: 4 ranks, 105 recipes (36 Forever recipe items with skill levels and drop sources, 69 Classic spells without skill levels), 79 ingredient and dish items, 5 camp features, sources, conflicts and gaps. Pages are written by `src/data/professions/cooking.js`. |
+| `blacksmithing.json` | Blacksmithing: 423 recipes from the Forever client (197 new in Forever) with skill-up colours, reagents, stations and plans; every item they make or use; specialisations, camp features, sources and gaps. See [Production professions](#production-professions). |
 | `object-scan.json` | Every gathering object (herb, mining node, fishing pool, chest) found by scanning object IDs on the tooltip API. Herbalism and Fishing start from it; chests are not used yet. See [Finding objects](#finding-objects). |
 
 ## Commands
 
 ```bash
 NODE_USE_ENV_PROXY=1 node scripts/fetch-professions.js     # refresh every file from Wowhead (NODE_USE_ENV_PROXY only behind a proxy)
+NODE_USE_ENV_PROXY=1 node scripts/fetch-recipes.js blacksmithing   # recipes of a production profession from the Forever client
 node scripts/fetch-professions.js research/professions/mining.json
 FETCH_CONCURRENCY=2 node scripts/fetch-professions.js research/professions/enchanting.json   # fewer parallel requests (default 6)
 npm run dev                                                # see the pages live while editing
@@ -103,3 +105,32 @@ requests at 6 at a time.
 
 A page title must not also be a dungeon item: the build (`collectPages()` in `src/build/render.js`) stops with an error
 when two page sources would write the same page.
+
+## Production professions
+
+A production profession's file has `recipe_source: "client"`. Its `recipes[]`, `items{}` and `client` are written by
+`scripts/fetch-recipes.js`, and `scripts/fetch-professions.js` then only refreshes its camp features. The recipes come
+from the Forever client's own tables on wago.tools (product `wowf`), which answer what the tooltip API cannot:
+
+| Client table | Gives |
+|---|---|
+| `SkillLineAbility` | every spell of the skill line (Blacksmithing is 164); the skill where a recipe turns yellow and grey (green is halfway); recipes known from the start |
+| `SpellName`, `SpellEffect`, `SpellReagents` | name, created item and count, reagents and counts |
+| `SpellTotems`, `SpellCastingRequirements` | the tool (Blacksmith Hammer) and station (Anvil, Master Forge, Black Anvil) |
+| `ItemEffect`, `ItemXItemEffect` | which items teach the recipe: the plans |
+| `Item` | slot and armor or weapon type of what is made, for the recipe categories |
+
+The Wowhead Forever tooltip API adds item names, quality, icons and item levels, and for plans their required skill,
+specialisation (`requires_spec`), drop source (`dropped_by`) and any reputation or quest line (`note`).
+
+- `recipes[]`: `{ spell_id, name, learned: start|trainer|plans, required_skill, skill_up: { yellow, green, grey },
+  station, tool, reagents: [{ item_id, count }], creates: { item_id, count }, plans: [item_id], new_in_forever }`.
+  `required_skill` is the lowest skill of the recipe's plans. The client does not say what skill a trainer asks for, so
+  it is `null` for most trainer recipes.
+- `items{}`: item ID -> `{ name, quality, icon, item_level, slot?, type?, category }`, plus the plan fields above.
+- `client`: the build, and the recipes left out (below).
+
+The client still carries recipes from other Classic versions. A recipe is kept when its spell ID is 1230000 or above
+(Forever's own), or when it is a Classic recipe (below 400000) whose created item is on Wowhead Forever and, if plans
+teach it, one of its plans is too. Season of Discovery recipes (400000-1229999) are counted in `client` and left out;
+Classic recipes left out are listed in `client.classic_left_out` and named on the profession page.
