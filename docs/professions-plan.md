@@ -182,7 +182,7 @@ guide or a manual pass.
 
 | Profession | Pages | Forever specifics / tasks |
 |---|---|---|
-| **Cooking** | Cooking; recipe tables by skill; ingredients | 36 new recipes (e.g. Sweetpaw Jam, Barkskin Burrow reputation); new fruits (Shiny Green Apple to Hyjal Berries, item levels 5-55) and fruit pulps; four camp features, the most of any profession |
+| **Cooking** | Cooking; recipe tables by skill; ingredients. Done: see `research/professions/cooking.json` (36 Forever recipes, 69 Classic recipes without skill levels, 79 ingredient and dish pages, 5 camp features; renderer in `src/data/professions/cooking.js`). Classic skill levels, trainers and fruit sources are still open. | 36 new recipes (e.g. Sweetpaw Jam, Barkskin Burrow reputation); new fruits (Shiny Green Apple to Hyjal Berries, item levels 5-55) and fruit pulps; four camp features, the most of any profession |
 | **First Aid** | First Aid; bandage table | 9 new recipes; Toxin Study and Plague Doctor's Laboratory; check whether anti-venoms changed |
 | **Fishing** | Fishing; fish items; pools as nodes. Done: see `research/professions/fishing.json`. Object tooltips give no pool zones or coordinates (the plan assumed they did), so pools have no maps. | Only one new raw fish (Whimsyfin 251524) was found in items 248000-290500; Seasonal Fish Steaks 273295 is a Cooking reagent. Camp features: Fish Bowl (20), Fishing Rack (140), Fishing Hut (300). Zone fishing skill requirements and pool locations still need a guide or the Wowhead object pages |
 

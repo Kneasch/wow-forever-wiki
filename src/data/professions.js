@@ -381,7 +381,9 @@ function pages() {
   const all = index.groups.flatMap((g) => g.professions);
   // Every profession with a research file gets pages, so links to it are never broken
   const withPages = new Set(all.filter((p) => p.file).map((p) => p.name));
-  return [hub(index, withPages), ...all.filter((p) => p.file).flatMap((p) => profession(json(`professions/${p.file}`), withPages, index))];
+  // Professions whose pages differ from the gathering layout have their own module in src/data/professions/
+  const custom = { Cooking: () => require('./professions/cooking').cooking };
+  return [hub(index, withPages), ...all.filter((p) => p.file).flatMap((p) => (custom[p.name] ? custom[p.name]() : profession)(json(`professions/${p.file}`), withPages, index))];
 }
 
 module.exports = { pages };

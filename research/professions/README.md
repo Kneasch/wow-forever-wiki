@@ -9,6 +9,7 @@ profession is in [docs/professions-plan.md](../../docs/professions-plan.md).
 | `mining.json` | Mining: ranks, nodes, materials, smelting, camp features, sources, conflicts and gaps. |
 | `herbalism.json` | Herbalism: ranks, herb nodes, herbs and seeds, camp features, quest objects, sources and gaps. No recipes. |
 | `fishing.json` | Fishing: 24 pool objects, 25 fish and 1 other catch (Elemental Water), camp features, other items, sources and gaps. Pools have no skill or locations on the tooltip API, so they have no maps. |
+| `cooking.json` | Cooking: 4 ranks, 105 recipes (36 Forever recipe items with skill levels and drop sources, 69 Classic spells without skill levels), 79 ingredient and dish items, 5 camp features, sources, conflicts and gaps. Pages are written by `src/data/professions/cooking.js`. |
 | `object-scan.json` | Every gathering object (herb, mining node, fishing pool, chest) found by scanning object IDs on the tooltip API. Herbalism and Fishing start from it; chests are not used yet. See [Finding objects](#finding-objects). |
 
 ## Commands
