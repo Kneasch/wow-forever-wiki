@@ -39,7 +39,7 @@ function titlesElsewhere(self) {
   for (const x of index.groups.flatMap((g) => g.professions)) {
     if (!x.file || x.name === self) continue;
     const f = json(`professions/${x.file}`);
-    for (const m of f.materials || []) if (m.name) otherTitles.add(m.name);
+    for (const m of f.materials || []) if (m.page !== false && m.name) otherTitles.add(m.name);
     for (const n of f.nodes || []) if (n.name) otherTitles.add(n.name);
   }
   return otherTitles;

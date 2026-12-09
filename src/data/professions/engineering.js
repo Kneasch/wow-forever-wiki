@@ -42,7 +42,7 @@ function knownTitles(index) {
   for (const p of index.groups.flatMap((g) => g.professions).filter((x) => x.file)) {
     titles.add(p.name);
     const d = json(`professions/${p.file}`);
-    for (const m of d.materials || []) if (m.name) titles.add(m.name);
+    for (const m of d.materials || []) if (m.page !== false && m.name) titles.add(m.name);
     for (const n of d.nodes || []) if (n.name) titles.add(n.name);
   }
   return titles;

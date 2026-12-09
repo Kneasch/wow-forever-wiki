@@ -59,7 +59,7 @@ function cooking(p, withPages, index) {
   const others = new Map();
   for (const x of index.groups.flatMap((g) => g.professions).filter((x) => x.file && x.name !== P)) {
     const f = json(`professions/${x.file}`);
-    for (const m of f.materials || []) others.set(m.item_id, { name: m.name, icon: m.icon, quality: m.quality });
+    for (const m of f.materials || []) if (m.page !== false) others.set(m.item_id, { name: m.name, icon: m.icon, quality: m.quality });
   }
   const link = (id, name, icon) => {
     const m = mat.get(id);

@@ -41,7 +41,7 @@ function professionTitles(index) {
   for (const x of index.groups.flatMap((g) => g.professions).filter((x) => x.file)) {
     titles.add(x.name);
     const f = json(`professions/${x.file}`);
-    for (const m of f.materials || []) titles.add(m.name);
+    for (const m of f.materials || []) if (m.page !== false) titles.add(m.name);
     for (const n of f.nodes || []) titles.add(n.name);
   }
   return titles;
