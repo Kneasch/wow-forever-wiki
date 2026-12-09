@@ -16,7 +16,7 @@
       "title": "Production professions",
       "blurb": "Production professions turn materials into gear, consumables and tools.",
       "professions": [
-        { "name": "Alchemy", "file": null, "icon": "trade_alchemy", "spell_id": 2259, "summary": "Potions, elixirs, flasks and transmutes.", "feeds": [], "camp": ["Fermenter (140)", "Alchemy Laboratory (300)"] },
+        { "name": "Alchemy", "file": "alchemy.json", "icon": "trade_alchemy", "spell_id": 2259, "summary": "Potions, elixirs, flasks and transmutes.", "feeds": [], "camp": ["Mana Well (20)", "Fermenter (140)", "Alchemy Laboratory (300)"] },
         { "name": "Blacksmithing", "file": null, "icon": "trade_blacksmithing", "spell_id": 2018, "summary": "Mail and plate armor, weapons, and sharpening stones.", "feeds": [], "camp": ["Anvil (140)", "Master Forge (300)"] },
         { "name": "Enchanting", "file": null, "icon": "trade_engraving", "spell_id": 7411, "summary": "Permanent enchants on gear, from materials got by disenchanting.", "feeds": [], "camp": ["Arcane Salvager (140)", "Arcane Forge (300)"] },
         { "name": "Engineering", "file": null, "icon": "trade_engineering", "spell_id": 4036, "summary": "Gadgets, explosives, scopes, ammunition and goggles.", "feeds": [], "camp": ["Repair Bot (140)", "Anarchist's Workbench (300)"] },
