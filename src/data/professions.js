@@ -381,7 +381,11 @@ function pages() {
   const all = index.groups.flatMap((g) => g.professions);
   // Every profession with a research file gets pages, so links to it are never broken
   const withPages = new Set(all.filter((p) => p.file).map((p) => p.name));
-  return [hub(index, withPages), ...all.filter((p) => p.file).flatMap((p) => profession(json(`professions/${p.file}`), withPages, index))];
+  // A profession with its own module (src/data/professions/<file name>.js) renders its pages there
+  const own = (file) => path.join(__dirname, 'professions', file.replace(/\.json$/, '.js'));
+  return [hub(index, withPages), ...all.filter((p) => p.file).flatMap((p) => (fs.existsSync(own(p.file))
+    ? require(own(p.file)).pages(json(`professions/${p.file}`), withPages, index)
+    : profession(json(`professions/${p.file}`), withPages, index)))];
 }
 
 module.exports = { pages };

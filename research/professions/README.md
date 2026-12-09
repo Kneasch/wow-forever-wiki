@@ -9,6 +9,7 @@ profession is in [docs/professions-plan.md](../../docs/professions-plan.md).
 | `mining.json` | Mining: ranks, nodes, materials, smelting, camp features, sources, conflicts and gaps. |
 | `herbalism.json` | Herbalism: ranks, herb nodes, herbs and seeds, camp features, quest objects, sources and gaps. No recipes. |
 | `fishing.json` | Fishing: 24 pool objects, 25 fish and 1 other catch (Elemental Water), camp features, other items, sources and gaps. Pools have no skill or locations on the tooltip API, so they have no maps. |
+| `engineering.json` | Engineering: ranks, Gnomish/Goblin specialisations (guides), recipes (Forever and Classic schematics with the skill from the schematic item; trainer recipes with the skill from warcraft.wiki.gg), parts, camp features, sources, conflicts and gaps. Rendered by `src/data/professions/engineering.js`; `scripts/fetch-engineering.js` refreshes the schematic fields after `fetch-professions.js`. Recipe extra fields: `schematic_item_id`, `schematic`, `source` (trainer/schematic/quest), `source_note`, `specialisation`, `new_in_forever`, `tools[]`. |
 | `object-scan.json` | Every gathering object (herb, mining node, fishing pool, chest) found by scanning object IDs on the tooltip API. Herbalism and Fishing start from it; chests are not used yet. See [Finding objects](#finding-objects). |
 
 ## Commands

@@ -35,7 +35,7 @@ async function get(url, as = 'json') {
     }
   }
 }
-async function pool(items, fn, n = 6) {
+async function pool(items, fn, n = Number(process.env.FETCH_CONCURRENCY) || 6) {
   const queue = [...items];
   await Promise.all(Array.from({ length: n }, async () => { while (queue.length) await fn(queue.shift()); }));
 }
