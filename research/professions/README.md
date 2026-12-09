@@ -9,6 +9,7 @@ profession is in [docs/professions-plan.md](../../docs/professions-plan.md).
 | `mining.json` | Mining: ranks, nodes, materials, smelting, camp features, sources, conflicts and gaps. |
 | `herbalism.json` | Herbalism: ranks, herb nodes, herbs and seeds, camp features, quest objects, sources and gaps. No recipes. |
 | `fishing.json` | Fishing: 24 pool objects, 25 fish and 1 other catch (Elemental Water), camp features, other items, sources and gaps. Pools have no skill or locations on the tooltip API, so they have no maps. |
+| `enchanting.json` | Enchanting: ranks, the Classic disenchanting table, 225 recipes (Classic and Forever, reagents and rods from spell tooltips), 69 Forever formula items, materials (dusts, essences, shards, rods, oils, wands, new crafted items), camp features, sources, conflicts and gaps. Its pages come from `src/data/professions/enchanting.js`. |
 | `object-scan.json` | Every gathering object (herb, mining node, fishing pool, chest) found by scanning object IDs on the tooltip API. Herbalism and Fishing start from it; chests are not used yet. See [Finding objects](#finding-objects). |
 
 ## Commands
@@ -16,6 +17,7 @@ profession is in [docs/professions-plan.md](../../docs/professions-plan.md).
 ```bash
 NODE_USE_ENV_PROXY=1 node scripts/fetch-professions.js     # refresh every file from Wowhead (NODE_USE_ENV_PROXY only behind a proxy)
 node scripts/fetch-professions.js research/professions/mining.json
+FETCH_CONCURRENCY=2 node scripts/fetch-professions.js research/professions/enchanting.json   # fewer parallel requests (default 6)
 npm run dev                                                # see the pages live while editing
 ```
 
@@ -29,7 +31,7 @@ written by hand and the script leaves it alone.
 |---|---|---|
 | `nodes[]` | `object/<id>` | `name`, `required_skill`, `zone_id`, `zone`, `zone_level`, `spawn_count`, `coords` |
 | `materials[]` | `item/<id>` | `name`, `quality`, `icon`, `item_level`, `sell_price`, `max_stack`, `dropped_by` |
-| `recipes[]` | `spell/<id>` | `name`, `icon`, `reagents[]`, `creates`, `description` |
+| `recipes[]` | `spell/<id>` | `name`, `icon`, `reagents[]`, `creates`, `description`, `tools[]` (only when the spell lists tools, such as an enchanting rod) |
 | `camp[]` | `item/<blueprint id>` | `blueprint`, `name`, `required_skill`, `blueprint_source`, `effect`, `build_reagents[]` |
 
 Limits of the tooltip API, which decide what has to be researched by hand:
@@ -69,6 +71,11 @@ other_items[], skill_up_rule, sources[], conflicts[], gaps[], fetched`. Herbalis
   (things fished up that are not fish, such as Elemental Water) get their own tables.
 - `quest_objects[]` (Herbalism): objects that need the profession but are not nodes, such as Gloom Weed. Recorded, no pages.
 - `recipes[]`: `{ spell_id, required_skill, skill_basis }` plus the fetched fields.
+- Enchanting (`enchanting.json`, rendered by `src/data/professions/enchanting.js`) adds: `recipes[].skill_basis`
+  `"formula"` (skill from the Forever formula item) or `"classic"`, `recipes[].source_note`, `recipes[].new_in_forever`;
+  `formulas[]` (`{ item_id, name, quality, required_skill, spell_id, teaches, reputation, dropped_by }`, read from the item
+  tooltips by the research scan, not by the fetch script); `disenchanting` (the Classic table, by item-level band);
+  materials kinds `dust|essence|shard|rod|oil|wand|reagent|crafted` with an optional `disenchant` note; `camp_notes[]`.
 - `recipes_unresearched[]`: recipes that guides describe but whose spell is not on the tooltip API yet:
   `{ name, required_skill, reagent_item_ids, creates_item_id, note }`.
 - `camp[]`: `{ blueprint_item_id, placed_item_id, kind: blueprint|item, note?, effect_note? }` plus the fetched fields.

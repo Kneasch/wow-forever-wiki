@@ -35,7 +35,8 @@ async function get(url, as = 'json') {
     }
   }
 }
-async function pool(items, fn, n = 6) {
+// FETCH_CONCURRENCY lowers the number of parallel requests (default 6), e.g. when other scans are running
+async function pool(items, fn, n = Number(process.env.FETCH_CONCURRENCY) || 6) {
   const queue = [...items];
   await Promise.all(Array.from({ length: n }, async () => { while (queue.length) await fn(queue.shift()); }));
 }
@@ -107,12 +108,16 @@ async function refreshRecipe(r) {
   const reagentHtml = (d.tooltip.match(/Reagents:<br \/><div class="indent[^"]*">(.*?)<\/div>/s) || [])[1] || '';
   const made = d.tooltip.match(/<span class="q\d"><a href="\/forever\/item=(\d+)[^"]*">([^<]+)<\/a><\/span>(?:\s*\((\d+)\))?/);
   const desc = (d.tooltip.match(/<div class="q">(.*?)<\/div>/s) || [])[1] || '';
+  // Tools such as an enchanting rod ("Tools:" block), written only when the spell has some
+  const toolHtml = (d.tooltip.match(/Tools:<br \/><div class="indent[^"]*">(.*?)<\/div>/s) || [])[1] || '';
+  const tools = [...toolHtml.matchAll(/<a [^>]*>([^<]+)<\/a>/g)].map((m) => text(m[1]));
   Object.assign(r, {
     name: d.name,
     icon: d.icon || null,
     reagents: itemLinks(reagentHtml),
     creates: made ? { name: text(made[2]), item_id: Number(made[1]), count: made[3] ? Number(made[3]) : 1 } : null,
     description: text(desc).replace(/\s+/g, ' ').trim() || null,
+    ...(tools.length ? { tools } : {}),
   });
 }
 
