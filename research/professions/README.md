@@ -9,6 +9,7 @@ profession is in [docs/professions-plan.md](../../docs/professions-plan.md).
 | `mining.json` | Mining: ranks, nodes, materials, smelting, camp features, sources, conflicts and gaps. |
 | `herbalism.json` | Herbalism: ranks, herb nodes, herbs and seeds, camp features, quest objects, sources and gaps. No recipes. |
 | `fishing.json` | Fishing: 24 pool objects, 25 fish and 1 other catch (Elemental Water), camp features, other items, sources and gaps. Pools have no skill or locations on the tooltip API, so they have no maps. |
+| `leatherworking.json` | Leatherworking: 496 recipes (6 starter, 80 trainer, 410 from pattern items, 280 new in Forever), specialisations, armor kits, Fel Leather, camp features, reagent items, sources, conflicts and gaps. Built by hand-assembled scripts from cached tooltips; 12 Adaptive patterns have no spell tooltip yet. |
 | `object-scan.json` | Every gathering object (herb, mining node, fishing pool, chest) found by scanning object IDs on the tooltip API. Herbalism and Fishing start from it; chests are not used yet. See [Finding objects](#finding-objects). |
 
 ## Commands

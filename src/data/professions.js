@@ -381,7 +381,15 @@ function pages() {
   const all = index.groups.flatMap((g) => g.professions);
   // Every profession with a research file gets pages, so links to it are never broken
   const withPages = new Set(all.filter((p) => p.file).map((p) => p.name));
-  return [hub(index, withPages), ...all.filter((p) => p.file).flatMap((p) => profession(json(`professions/${p.file}`), withPages, index))];
+  return [hub(index, withPages), ...all.filter((p) => p.file).flatMap((p) => (custom(p.file) || profession)(json(`professions/${p.file}`), withPages, index))];
+}
+
+// A profession can bring its own page generator, src/data/professions/<research file name>.js (e.g.
+// leatherworking.js for leatherworking.json), exporting pages(data, withPages, index). Production professions
+// use this: they have recipes instead of nodes.
+function custom(file) {
+  const f = path.join(__dirname, 'professions', file.replace(/\.json$/, '.js'));
+  return fs.existsSync(f) ? require(f).pages : null;
 }
 
 module.exports = { pages };
