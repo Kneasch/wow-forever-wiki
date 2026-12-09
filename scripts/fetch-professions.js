@@ -11,7 +11,8 @@
 //   recipes[]    spell tooltip   -> name, icon, reagents[], creates, tool_note
 //   camp[]       item tooltip    -> blueprint name, required_skill, drop source, effect, build reagents
 //   creatures[]  npc tooltip     -> name, level_min, level_max, classification, type, family, zone_id, zone, spawn_count (Skinning)
-//   recipe_items[] item tooltip  -> name, quality, icon, item_level, required_skill, required_reputation, teaches, sell_price, dropped_by
+//   recipe_items[] item tooltip  -> name, quality, icon, item_level, required_skill, required_reputation, teaches,
+//                                   teaches_spell_id, binds_on_pickup, creates, reagents, sell_price, dropped_by
 // With "material_use_text": true at the top of a file, materials[] also get use (the item's "Use:" text) and
 // use_requires (the profession skill needed to use it), for consumables such as bandages.
 // Item icons are added to research/icons.json and downloaded to site/assets/icons/, like fetch-icons.js;
@@ -114,6 +115,8 @@ async function refreshRecipeItem(r, icons) {
   const d = await get(API('item', r.item_id));
   if (!d || d.error) return console.warn(`  item ${r.item_id}: not found`);
   const t = text(d.tooltip);
+  const made = d.tooltip.match(/<span class="q(\d)"><a href="\/forever\/item=(\d+)[^"]*">([^<]+)<\/a><\/span>/);
+  const reagentHtml = (d.tooltip.match(/whtt-reagents">(.*?)<\/div>/s) || [])[1] || '';
   Object.assign(r, {
     name: d.name,
     quality: QUALITY[d.quality] ?? null,
@@ -122,6 +125,11 @@ async function refreshRecipeItem(r, icons) {
     required_skill: Number((t.match(/Requires [A-Za-z ]+ \((\d+)\)/) || [])[1]) || null,
     required_reputation: (t.match(/Requires ([A-Z][A-Za-z' ]+ - (?:Friendly|Honored|Revered|Exalted))/) || [])[1] || null,
     teaches: (t.match(/Use: ([^\n]*)/) || [])[1]?.trim() || null,
+    teaches_spell_id: Number((d.tooltip.match(/\/forever\/spell=(\d+)/) || [])[1]) || null,
+    binds_on_pickup: /Binds when picked up/.test(t),
+    // When Wowhead knows the item a recipe teaches, the tooltip embeds that item (quality-coloured link) and its reagents
+    creates: made ? { name: text(made[3]), item_id: Number(made[2]), quality: QUALITY[Number(made[1])] ?? null } : null,
+    reagents: itemLinks(reagentHtml),
     sell_price: money(d.tooltip),
     dropped_by: droppedBy(d.tooltip),
   });

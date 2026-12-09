@@ -182,7 +182,7 @@ guide or a manual pass.
 | **Enchanting** | 69 formulas, including off-hand enchants and Guardians of Hyjal reputation formulas; gathering glove enchants (PTR only). Arcane Salvager, Arcane Forge. | Disenchant tables for new items (not on the tooltip API); what the Arcane Salvager does |
 | **Engineering** | 76 schematics, including a new SAF-T / EZ-Thro component line (5-57) and the Swiftfeather Arrow / Swiftstrike Shot ammo (300). Repair Bot, Anarchist's Workbench. | Whether Gnomish/Goblin specialisations still exist; what the new components are used for |
 | **Leatherworking** | 280 patterns, the most of any profession: reputation sets (Grovekeeper, Wildstalker, Spiritcaller, Grimstitch) and centaur patterns. Tanning Rack, Sewing Machine. | Elemental/Dragonscale/Tribal specialisations; Sewing Machine recipes |
-| **Tailoring** | 186 patterns (Manaflare, Conviction, Demonheart sets; Eternity Cloth 274165). Spinning Wheel, Loom. | Cloth specialisations (Mooncloth and so on); the new dyes (Cerulean, Magenta, Viridian) |
+| **Tailoring** (done: see `research/professions/tailoring.json`) | 186 patterns confirmed (dyed armor families, reagent bags, Stormsewn, Adaptive, Venomspew/Swarmtender's, Manaflare, Conviction and Demonheart sets); 226 Classic recipes still on Forever; 36 material pages (cloth incl. Eternity Cloth, bolts, thread, spider silk, dyes incl. Cerulean, Magenta, Viridian). No specialisation spells on Forever. | Still open: trainer skill levels on Forever; sources of 162 patterns with no drop; which recipes need the Loom and what the Spinning Wheel makes; Adaptive pattern results |
 
 ### Secondary
 

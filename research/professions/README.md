@@ -11,6 +11,7 @@ profession is in [docs/professions-plan.md](../../docs/professions-plan.md).
 | `fishing.json` | Fishing: 24 pool objects, 25 fish and 1 other catch (Elemental Water), camp features, other items, sources and gaps. Pools have no skill or locations on the tooltip API, so they have no maps. |
 | `skinning.json` | Skinning: ranks, the skill-by-creature-level formula and skill brackets (zones, beasts, materials; from guides), 104 example creatures checked on Wowhead, 31 leathers, hides and scales, camp features, trainers (guides), sources, conflicts and gaps. No nodes or recipes; extra rendering in `src/data/professions/skinning.js`. |
 | `first-aid.json` | First Aid: 27 recipes (14 new in Forever: healing potions, poultices, tourniquets, Potent Anti-Venom), the recipe items that teach them (`recipe_items[]`), 25 products and venom sacs (`material_use_text` adds each item's Use text), camp features, sources, conflicts and gaps. No nodes. Pages come from `src/data/professions/first-aid.js`. |
+| `tailoring.json` | Tailoring: 234 Classic recipe spells, 226 still making an item (spell tooltips, Classic skill from AtlasLoot Classic data), 337 pattern items (151 Classic, 186 new in Forever; `recipe_items[]`), 36 materials (cloth, bolts, thread, spider silk, dyes), camp features, sources, conflicts and gaps. Rendered by `src/data/professions/tailoring.js`. |
 | `object-scan.json` | Every gathering object (herb, mining node, fishing pool, chest) found by scanning object IDs on the tooltip API. Herbalism and Fishing start from it; chests are not used yet. See [Finding objects](#finding-objects). |
 
 ## Commands
@@ -75,6 +76,10 @@ other_items[], skill_up_rule, sources[], conflicts[], gaps[], fetched`. Herbalis
 - `recipes[]`: `{ spell_id, required_skill, skill_basis }` plus the fetched fields.
 - `recipes_unresearched[]`: recipes that guides describe but whose spell is not on the tooltip API yet:
   `{ name, required_skill, reagent_item_ids, creates_item_id, note }`.
+- `recipe_items[]` (production professions): `{ item_id, new_in_forever, classic_spell_id? }` plus the fetched `name, quality, icon,
+  required_skill, teaches_spell_id, binds_on_pickup, creates, reagents[], dropped_by`. A pattern item gives the Forever skill level.
+- A profession with its own renderer has `src/data/professions/<file name>.js` exporting `pages(data, withPages, index)`;
+  `src/data/professions.js` uses it instead of the gathering renderer.
 - `camp[]`: `{ blueprint_item_id, placed_item_id, kind: blueprint|item, note?, effect_note? }` plus the fetched fields.
   `effect_note` replaces the fetched effect when Wowhead's text is broken (the Lodestone's bonus does not render).
 
