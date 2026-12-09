@@ -20,7 +20,7 @@
         { "name": "Blacksmithing", "file": null, "icon": "trade_blacksmithing", "spell_id": 2018, "summary": "Mail and plate armor, weapons, and sharpening stones.", "feeds": [], "camp": ["Anvil (140)", "Master Forge (300)"] },
         { "name": "Enchanting", "file": "enchanting.json", "icon": "trade_engraving", "spell_id": 7411, "summary": "Permanent enchants on gear, from materials got by disenchanting.", "feeds": [], "camp": ["Arcane Salvager (140)", "Arcane Forge (300)"] },
         { "name": "Engineering", "file": null, "icon": "trade_engineering", "spell_id": 4036, "summary": "Gadgets, explosives, scopes, ammunition and goggles.", "feeds": [], "camp": ["Repair Bot (140)", "Anarchist's Workbench (300)"] },
-        { "name": "Leatherworking", "file": null, "icon": "inv_misc_armorkit_17", "spell_id": 2108, "summary": "Leather and mail armor and armor kits.", "feeds": [], "camp": ["Tanning Rack (125)", "Sewing Machine (300)"] },
+        { "name": "Leatherworking", "file": "leatherworking.json", "icon": "inv_misc_armorkit_17", "spell_id": 2108, "summary": "Leather and mail armor and armor kits.", "feeds": [], "camp": ["Tanning Rack (125)", "Sewing Machine (300)"] },
         { "name": "Tailoring", "file": "tailoring.json", "icon": "trade_tailoring", "spell_id": 3908, "summary": "Cloth armor and bags.", "feeds": [], "camp": ["Spinning Wheel (140)", "Loom (300)"] }
       ]
     },
