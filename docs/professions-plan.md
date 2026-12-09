@@ -157,7 +157,13 @@ The research notes this section started from:
 - **Different from Mining:** there are no nodes. The source is skinnable creatures, with the skill needed set by creature
   level, as in Classic. There is no "skinned from" data on the tooltip API. Plan a table of skill brackets with
   recommended zones and beast families from guides, rather than per-mob pages.
-- **To find:** which mobs give Fel Hide, how Pristine materials drop, and what the Trapper's Workbench does.
+- **Done:** `research/professions/skinning.json` and `src/data/professions/skinning.js`. The profession page has a
+  "Skinning by creature level" section in place of nodes: the skill formula *(guides)*, six skill brackets with zones,
+  beasts and materials *(guides)*, and 104 example creatures whose level, family and main zone come from the Wowhead
+  npc tooltips. 31 leather, hide and scale pages, each with a "Skinned from" section; Camp Chair (20), Field Guide
+  and Trapper's Workbench; trainers *(guides)*. Fel Leather is left to Leatherworking.
+- **Still to find:** which mobs give Fel Hide (guides say Mount Hyjal), how Pristine materials drop, what the
+  Trapper's Workbench trap does and where its blueprint drops, and example creatures in Forever's new zones.
 
 ### Production
 
@@ -171,19 +177,19 @@ guide or a manual pass.
 
 | Profession | Forever specifics found | Main research tasks |
 |---|---|---|
-| **Alchemy** | 57 new recipe items, including the Flasks of Natural Accuracy/Aggression/Precision/Swiftness (300) and Transmute Legionite (275: Heavy Thorium Bar + Fel Crystal). Fermenter, Alchemy Laboratory. | Transmute cooldowns; flask reagents (likely Marefoil, Demonsage, Death Lotus); Fermenter output |
+| **Alchemy** (done: see `research/professions/alchemy.json`) | 172 recipes (66 new in Forever, incl. the Flasks of Natural Accuracy/Aggression/Precision/Swiftness and Transmute Legionite); 175 material pages; Fermenter, Alchemy Laboratory. | Still open: trainers and costs; recipe item vendors; Classic healing potion recipes vs Discolored ones; Fermenter output |
 | **Blacksmithing** (done: `research/professions/blacksmithing.json`, recipes from the Forever client tables) | 199 recipe items: early chain/plate sets (Veteran's/Guard's/Protector's/Acolyte's/Crusader's, 45-125); Sterling Silver and Hard Gold sets; level 300 Heavy Thorium and Azerothium plate (Heavy Thorium Bar ×14-18, Legionite Bar, Malleable Essence of Nature); Guardians of Hyjal reputation plans. Anvil, Master Forge. | Whether Armorsmith/Weaponsmith specialisations still exist; Master Forge recipes; what Golem Heart is for |
-| **Enchanting** | 69 formulas, including off-hand enchants and Guardians of Hyjal reputation formulas; gathering glove enchants (PTR only). Arcane Salvager, Arcane Forge. | Disenchant tables for new items (not on the tooltip API); what the Arcane Salvager does |
-| **Engineering** | 76 schematics, including a new SAF-T / EZ-Thro component line (5-57) and the Swiftfeather Arrow / Swiftstrike Shot ammo (300). Repair Bot, Anarchist's Workbench. | Whether Gnomish/Goblin specialisations still exist; what the new components are used for |
-| **Leatherworking** | 280 patterns, the most of any profession: reputation sets (Grovekeeper, Wildstalker, Spiritcaller, Grimstitch) and centaur patterns. Tanning Rack, Sewing Machine. | Elemental/Dragonscale/Tribal specialisations; Sewing Machine recipes |
-| **Tailoring** | 186 patterns (Manaflare, Conviction, Demonheart sets; Eternity Cloth 274165). Spinning Wheel, Loom. | Cloth specialisations (Mooncloth and so on); the new dyes (Cerulean, Magenta, Viridian) |
+| **Enchanting** | Done: see `research/professions/enchanting.json`. 69 formula items (off-hand, necklace and new weapon/bracer/glove enchants, staves, wands, relics, Heart of the Mountain trinkets); 21 need Friendly or Honored reputation with a faction the tooltips do not name (Lotus Claw 274424: Barkskin Burrow). 177 PTR-only enchant scroll items (273458-273635, incl. the gathering glove enchants 273493, 273524 and Lotus Claw 274426) list every enchant spell under its Forever name. New vendor reagent Mote of Magic (247786). Arcane Salvager, Arcane Forge. | Still open: disenchant tables for Forever items (not on the tooltip API); the Arcane Salvager bonus; which recipes need the Arcane Forge; the reputation factions; Classic recipe sources and trainers |
+| **Engineering** | 76 schematics, including a new SAF-T / EZ-Thro component line (5-57) and the Swiftfeather Arrow / Swiftstrike Shot ammo (300). Repair Bot, Anarchist's Workbench. Done: see `research/professions/engineering.json` (231 recipes, 51 parts, 3 camp features). | Gnomish/Goblin specialisations still exist (one guide, not confirmed on Wowhead). 29 recipes on warcraft.wiki.gg's list have no spell yet; Classic skills and sources are from warcraft.wiki.gg; which recipes need the Workbench is unknown |
+| **Leatherworking** (done: see `research/professions/leatherworking.json`) | 496 recipes (6 starter, 80 trainer, 410 from pattern items; 280 new in Forever): reputation sets (Grovekeeper, Wildstalker, Spiritcaller, Grimstitch) and centaur patterns; Fel Leather; 24 material pages. Tanning Rack, Sewing Machine. | Still open: Elemental/Dragonscale/Tribal specialisations on Forever; Sewing Machine recipes; how Fel Leather is made; the 12 Adaptive patterns; reputation factions |
+| **Tailoring** (done: see `research/professions/tailoring.json`) | 186 patterns confirmed (dyed armor families, reagent bags, Stormsewn, Adaptive, Venomspew/Swarmtender's, Manaflare, Conviction and Demonheart sets); 226 Classic recipes still on Forever; 36 material pages (cloth incl. Eternity Cloth, bolts, thread, spider silk, dyes incl. Cerulean, Magenta, Viridian). No specialisation spells on Forever. | Still open: trainer skill levels on Forever; sources of 162 patterns with no drop; which recipes need the Loom and what the Spinning Wheel makes; Adaptive pattern results |
 
 ### Secondary
 
 | Profession | Pages | Forever specifics / tasks |
 |---|---|---|
-| **Cooking** | Cooking; recipe tables by skill; ingredients | 36 new recipes (e.g. Sweetpaw Jam, Barkskin Burrow reputation); new fruits (Shiny Green Apple to Hyjal Berries, item levels 5-55) and fruit pulps; four camp features, the most of any profession |
-| **First Aid** | First Aid; bandage table | 9 new recipes; Toxin Study and Plague Doctor's Laboratory; check whether anti-venoms changed |
+| **Cooking** | Cooking; recipe tables by skill; ingredients. Done: see `research/professions/cooking.json` (36 Forever recipes, 69 Classic recipes without skill levels, 79 ingredient and dish pages, 5 camp features; renderer in `src/data/professions/cooking.js`). Classic skill levels, trainers and fruit sources are still open. | 36 new recipes (e.g. Sweetpaw Jam, Barkskin Burrow reputation); new fruits (Shiny Green Apple to Hyjal Berries, item levels 5-55) and fruit pulps; four camp features, the most of any profession |
+| **First Aid** | Done: see `research/professions/first-aid.json`. First Aid page (recipes by skill bracket, bandage, anti-venom, poultice and tourniquet tables), 25 item pages (bandages, anti-venoms, poultices, tourniquets, venom sacs) | The 9 new recipe items are manuals 255723-255731 (mob drops). Forever moves the healing potions to First Aid (Minor to Major, 6 recipes, spells 1244431-1244436) and adds poultices (cure disease), tourniquets (cure bleed) and Potent Anti-Venom (level 45, from the new Swollen Venom Sac); 14 new recipes in all. The Classic anti-venoms keep their reagents; the Powerful Anti-Venom recipe now makes 3. Bandages heal about 25% more (1 Dec 2026 hotfix). Still open: skill levels of 4 trainer recipes, trainers, vendors, venom sac drops |
 | **Fishing** | Fishing; fish items; pools as nodes. Done: see `research/professions/fishing.json`. Object tooltips give no pool zones or coordinates (the plan assumed they did), so pools have no maps. | Only one new raw fish (Whimsyfin 251524) was found in items 248000-290500; Seasonal Fish Steaks 273295 is a Cooking reagent. Camp features: Fish Bowl (20), Fishing Rack (140), Fishing Hut (300). Zone fishing skill requirements and pool locations still need a guide or the Wowhead object pages |
 
 ## 5. Phases

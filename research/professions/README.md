@@ -9,7 +9,15 @@ profession is in [docs/professions-plan.md](../../docs/professions-plan.md).
 | `mining.json` | Mining: ranks, nodes, materials, smelting, camp features, sources, conflicts and gaps. |
 | `herbalism.json` | Herbalism: ranks, herb nodes, herbs and seeds, camp features, quest objects, sources and gaps. No recipes. |
 | `fishing.json` | Fishing: 24 pool objects, 25 fish and 1 other catch (Elemental Water), camp features, other items, sources and gaps. Pools have no skill or locations on the tooltip API, so they have no maps. |
+| `skinning.json` | Skinning: ranks, the skill-by-creature-level formula and skill brackets (zones, beasts, materials; from guides), 104 example creatures checked on Wowhead, 31 leathers, hides and scales, camp features, trainers (guides), sources, conflicts and gaps. No nodes or recipes; extra rendering in `src/data/professions/skinning.js`. |
+| `first-aid.json` | First Aid: 27 recipes (14 new in Forever: healing potions, poultices, tourniquets, Potent Anti-Venom), the recipe items that teach them (`recipe_items[]`), 25 products and venom sacs (`material_use_text` adds each item's Use text), camp features, sources, conflicts and gaps. No nodes. Pages come from `src/data/professions/first-aid.js`. |
+| `tailoring.json` | Tailoring: 234 Classic recipe spells, 226 still making an item (spell tooltips, Classic skill from AtlasLoot Classic data), 337 pattern items (151 Classic, 186 new in Forever; `recipe_items[]`), 36 materials (cloth, bolts, thread, spider silk, dyes), camp features, sources, conflicts and gaps. Rendered by `src/data/professions/tailoring.js`. |
+| `alchemy.json` | Alchemy: 172 recipes (66 new in Forever) with reagents, results and skill levels, 175 materials, camp features, sources, conflicts and gaps. Rendered by `src/data/professions/alchemy.js`. |
+| `enchanting.json` | Enchanting: ranks, the Classic disenchanting table, 225 recipes (Classic and Forever, reagents and rods from spell tooltips), 69 Forever formula items, materials (dusts, essences, shards, rods, oils, wands, new crafted items), camp features, sources, conflicts and gaps. Its pages come from `src/data/professions/enchanting.js`. |
+| `leatherworking.json` | Leatherworking: 496 recipes (6 starter, 80 trainer, 410 from pattern items, 280 new in Forever), specialisations, armor kits, Fel Leather, camp features, reagent items, sources, conflicts and gaps. Built by hand-assembled scripts from cached tooltips; 12 Adaptive patterns have no spell tooltip yet. |
+| `cooking.json` | Cooking: 4 ranks, 105 recipes (36 Forever recipe items with skill levels and drop sources, 69 Classic spells without skill levels), 79 ingredient and dish items, 5 camp features, sources, conflicts and gaps. Pages are written by `src/data/professions/cooking.js`. |
 | `blacksmithing.json` | Blacksmithing: 423 recipes from the Forever client (197 new in Forever) with skill-up colours, reagents, stations and plans; every item they make or use; specialisations, camp features, sources and gaps. See [Production professions](#production-professions). |
+| `engineering.json` | Engineering: ranks, Gnomish/Goblin specialisations (guides), recipes (Forever and Classic schematics with the skill from the schematic item; trainer recipes with the skill from warcraft.wiki.gg), parts, camp features, sources, conflicts and gaps. Rendered by `src/data/professions/engineering.js`; `scripts/fetch-engineering.js` refreshes the schematic fields after `fetch-professions.js`. Recipe extra fields: `schematic_item_id`, `schematic`, `source` (trainer/schematic/quest), `source_note`, `specialisation`, `new_in_forever`, `tools[]`. |
 | `object-scan.json` | Every gathering object (herb, mining node, fishing pool, chest) found by scanning object IDs on the tooltip API. Herbalism and Fishing start from it; chests are not used yet. See [Finding objects](#finding-objects). |
 
 ## Commands
@@ -18,6 +26,7 @@ profession is in [docs/professions-plan.md](../../docs/professions-plan.md).
 NODE_USE_ENV_PROXY=1 node scripts/fetch-professions.js     # refresh every file from Wowhead (NODE_USE_ENV_PROXY only behind a proxy)
 NODE_USE_ENV_PROXY=1 node scripts/fetch-recipes.js blacksmithing   # recipes of a production profession from the Forever client
 node scripts/fetch-professions.js research/professions/mining.json
+FETCH_CONCURRENCY=2 node scripts/fetch-professions.js research/professions/enchanting.json   # fewer parallel requests (default 6)
 npm run dev                                                # see the pages live while editing
 ```
 
@@ -31,8 +40,10 @@ written by hand and the script leaves it alone.
 |---|---|---|
 | `nodes[]` | `object/<id>` | `name`, `required_skill`, `zone_id`, `zone`, `zone_level`, `spawn_count`, `coords` |
 | `materials[]` | `item/<id>` | `name`, `quality`, `icon`, `item_level`, `sell_price`, `max_stack`, `dropped_by` |
-| `recipes[]` | `spell/<id>` | `name`, `icon`, `reagents[]`, `creates`, `description` |
+| `recipes[]` | `spell/<id>` | `name`, `icon`, `reagents[]`, `creates`, `description`, `tools[]` (only when the spell lists tools, such as an enchanting rod) |
 | `camp[]` | `item/<blueprint id>` | `blueprint`, `name`, `required_skill`, `blueprint_source`, `effect`, `build_reagents[]` |
+| `creatures[]` (Skinning) | `npc/<id>` | `name`, `level_min`, `level_max`, `type`, `classification`, `family`, `zone_id`, `zone`, `spawn_count` |
+| `recipe_items[]` | `item/<id>` | `name`, `quality`, `icon`, `item_level`, `required_skill`, `required_reputation`, `teaches`, `sell_price`, `dropped_by` |
 
 Limits of the tooltip API, which decide what has to be researched by hand:
 
@@ -71,8 +82,17 @@ other_items[], skill_up_rule, sources[], conflicts[], gaps[], fetched`. Herbalis
   (things fished up that are not fish, such as Elemental Water) get their own tables.
 - `quest_objects[]` (Herbalism): objects that need the profession but are not nodes, such as Gloom Weed. Recorded, no pages.
 - `recipes[]`: `{ spell_id, required_skill, skill_basis }` plus the fetched fields.
+- Enchanting (`enchanting.json`, rendered by `src/data/professions/enchanting.js`) adds: `recipes[].skill_basis`
+  `"formula"` (skill from the Forever formula item) or `"classic"`, `recipes[].source_note`, `recipes[].new_in_forever`;
+  `formulas[]` (`{ item_id, name, quality, required_skill, spell_id, teaches, reputation, dropped_by }`, read from the item
+  tooltips by the research scan, not by the fetch script); `disenchanting` (the Classic table, by item-level band);
+  materials kinds `dust|essence|shard|rod|oil|wand|reagent|crafted` with an optional `disenchant` note; `camp_notes[]`.
 - `recipes_unresearched[]`: recipes that guides describe but whose spell is not on the tooltip API yet:
   `{ name, required_skill, reagent_item_ids, creates_item_id, note }`.
+- `recipe_items[]` (production professions): `{ item_id, new_in_forever, classic_spell_id? }` plus the fetched `name, quality, icon,
+  required_skill, teaches_spell_id, binds_on_pickup, creates, reagents[], dropped_by`. A pattern item gives the Forever skill level.
+- A profession with its own renderer has `src/data/professions/<file name>.js` exporting `pages(data, withPages, index)`;
+  `src/data/professions.js` uses it instead of the gathering renderer.
 - `camp[]`: `{ blueprint_item_id, placed_item_id, kind: blueprint|item, note?, effect_note? }` plus the fetched fields.
   `effect_note` replaces the fetched effect when Wowhead's text is broken (the Lodestone's bonus does not render).
 

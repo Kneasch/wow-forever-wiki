@@ -388,7 +388,7 @@ function pages() {
   // Production professions with client recipes (Blacksmithing) are made by src/data/crafting.js. Their items link
   // to the material pages of the gathering professions, and to dungeon item and boss pages, when there is one.
   const materialPage = new Map();
-  for (const f of files) for (const m of f.materials || []) materialPage.set(m.item_id, { title: m.name, profession: f.profession });
+  for (const f of files) for (const m of f.materials || []) if (m.page !== false) materialPage.set(m.item_id, { title: m.name, profession: f.profession });
   const titles = new Set(require('./dungeons').pages().map((x) => x.title));
   const made = files.filter((f) => f.recipe_source === 'client').map((f) => ({ f, ...production(f, { withPages, index, materialPage, titles }) }));
   // A material's "Used in Blacksmithing" section
@@ -399,9 +399,19 @@ function pages() {
       D.table(['Recipe', 'Skill-up', 'Count'], u.map(recipeUseRow)),
     ])] : [];
   });
+  // Any other profession can have its own module in src/data/professions/<file name>.js. It either builds all of
+  // its pages itself (exports pages) or adds to the pages of the shared renderer (exports extend).
+  const fileOf = new Map(all.filter((p) => p.file).map((p) => [p.name, p.file]));
+  const build = (data) => {
+    const own = path.join(__dirname, 'professions', fileOf.get(data.profession).replace(/\.json$/, '.js'));
+    const mod = fs.existsSync(own) ? require(own) : {};
+    if (mod.pages) return mod.pages(data, withPages, index);
+    const out = profession(data, withPages, index, elsewhere);
+    return mod.extend ? mod.extend(data, out) : out;
+  };
   return [
     hub(index, withPages),
-    ...files.filter((f) => f.recipe_source !== 'client').flatMap((f) => profession(f, withPages, index, elsewhere)),
+    ...files.filter((f) => f.recipe_source !== 'client').flatMap(build),
     ...made.flatMap((x) => x.pages),
   ];
 }

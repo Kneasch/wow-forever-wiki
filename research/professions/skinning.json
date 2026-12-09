@@ -1,0 +1,2250 @@
+{
+  "profession": "Skinning",
+  "kind": "gathering",
+  "game_version": "WoW Forever",
+  "icon": "inv_misc_pelt_wolf_01",
+  "summary": "Skinners take leather, hides and scales from the corpses of beasts and some other creatures. Leatherworking uses nearly all of it. Forever adds Fel Hide and three scarce materials: Pristine Leather, Pristine Hide and Pristine Scale.",
+  "gather_verb": "Skinning",
+  "ranks": [
+    {
+      "rank": "Apprentice",
+      "spell_id": 8613,
+      "max_skill": 75,
+      "requires_skill": null,
+      "requires_level": null,
+      "basis": "Max skill from the Forever spell tooltip (\"Gives a potential skinning skill of 75\")."
+    },
+    {
+      "rank": "Journeyman",
+      "spell_id": 8617,
+      "max_skill": 150,
+      "requires_skill": 50,
+      "requires_level": 10,
+      "basis": "Max skill from the Forever spell tooltip. Skill and level requirements are the Classic values, not yet confirmed for Forever."
+    },
+    {
+      "rank": "Expert",
+      "spell_id": 8618,
+      "max_skill": 225,
+      "requires_skill": 125,
+      "requires_level": 20,
+      "basis": "Max skill from the Forever spell tooltip. Skill and level requirements are the Classic values, not yet confirmed for Forever."
+    },
+    {
+      "rank": "Artisan",
+      "spell_id": 10768,
+      "max_skill": 300,
+      "requires_skill": 200,
+      "requires_level": 35,
+      "basis": "Max skill from the Forever spell tooltip. Skill and level requirements are the Classic values, not yet confirmed for Forever."
+    }
+  ],
+  "tools": [
+    {
+      "name": "Skinning Knife",
+      "item_id": 7005,
+      "note": "Needed to skin (the Forever Skinning spell tooltips say \"Requires a Skinning Knife\"). Fan guides say it only has to be in your bags. Sold by trade supplies vendors."
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Skinning",
+      "spell_id": 8613,
+      "note": "Skin the corpse of a looted beast. The cast takes 2 seconds at Apprentice, 2.5 at Journeyman and 3 at Expert and Artisan (Forever spell tooltips)."
+    }
+  ],
+  "nodes": [],
+  "nodes_contents_basis": "",
+  "skill_formula": {
+    "rule": [
+      {
+        "levels": "1–10",
+        "skill": "1"
+      },
+      {
+        "levels": "11–20",
+        "skill": "(level − 10) × 10"
+      },
+      {
+        "levels": "21 and up",
+        "skill": "level × 5"
+      }
+    ],
+    "basis": "guides",
+    "note": "The skill needed to skin a creature depends on its level, as in Classic. This is the Classic formula as given by warcraft.wiki.gg's Forever page; it is not on the tooltip API. A level 60 creature needs 300."
+  },
+  "skill_brackets": [
+    {
+      "skill_from": 1,
+      "skill_to": 75,
+      "creature_levels": "1–15",
+      "zones_horde": [
+        "Durotar",
+        "Mulgore",
+        "Tirisfal Glades"
+      ],
+      "zones_alliance": [
+        "Elwynn Forest",
+        "Dun Morogh",
+        "Teldrassil"
+      ],
+      "zones_both": [
+        "Zephras Isle"
+      ],
+      "beasts": "Boars, wolves, tallstriders (plainstriders), scorpids, raptors, cats, bats, bears",
+      "materials": [
+        2934,
+        2318,
+        783
+      ],
+      "creatures": [
+        1984,
+        3098,
+        2955,
+        299,
+        1512,
+        3124,
+        1513,
+        2958,
+        2956,
+        3099,
+        524,
+        1131,
+        3121,
+        2957,
+        822,
+        1554,
+        3123,
+        118
+      ],
+      "note": "Learn Journeyman Skinning from a trainer at 50 (Classic rule). Guides name Thuwd in Orgrimmar and Helene Peltskinner in Goldshire."
+    },
+    {
+      "skill_from": 75,
+      "skill_to": 115,
+      "creature_levels": "10–20",
+      "zones_horde": [
+        "The Barrens",
+        "Silverpine Forest"
+      ],
+      "zones_alliance": [
+        "Darkshore",
+        "Loch Modan",
+        "Westfall",
+        "Redridge Mountains"
+      ],
+      "zones_both": [],
+      "beasts": "Tallstriders, cats (Savannah Prowlers, Moonstalkers), zhevras, raptors, hyenas, bears, boars, crocolisks",
+      "materials": [
+        2318,
+        783,
+        2319,
+        249427
+      ],
+      "creatures": [
+        3244,
+        3415,
+        2163,
+        2321,
+        833,
+        1186,
+        1190,
+        3242,
+        3255,
+        2069,
+        1693,
+        3425,
+        3241,
+        4127,
+        2165,
+        2237,
+        3416,
+        2323,
+        213
+      ],
+      "note": "Learn Expert Skinning at 125. Guides name Dranh at Camp Taurajo (The Barrens) and Jayla in Ashenvale."
+    },
+    {
+      "skill_from": 115,
+      "skill_to": 150,
+      "creature_levels": "20–30",
+      "zones_horde": [],
+      "zones_alliance": [],
+      "zones_both": [
+        "The Barrens",
+        "Wetlands",
+        "Hillsbrad Foothills",
+        "Ashenvale",
+        "Duskwood",
+        "Redridge Mountains"
+      ],
+      "beasts": "Raptors, bears, wolves, mountain lions, crocolisks, wind serpents",
+      "materials": [
+        2319,
+        4232,
+        4234,
+        249427
+      ],
+      "creatures": [
+        3424,
+        3809,
+        2351,
+        1417,
+        1020,
+        1015,
+        3824,
+        2384,
+        1016,
+        1022,
+        2356,
+        1018,
+        4124
+      ],
+      "note": null
+    },
+    {
+      "skill_from": 150,
+      "skill_to": 205,
+      "creature_levels": "30–40",
+      "zones_horde": [],
+      "zones_alliance": [],
+      "zones_both": [
+        "Thousand Needles",
+        "Arathi Highlands",
+        "Desolace",
+        "Alterac Mountains",
+        "Stranglethorn Vale",
+        "Swamp of Sorrows",
+        "Riverglades",
+        "Dustwallow Marsh",
+        "Badlands"
+      ],
+      "beasts": "Cats (tigers, panthers), raptors, crocolisks, turtles, basilisks, coyotes; in the Riverglades tallstriders, lions, coyotes, crabs, buzzards, vipers and crocolisks",
+      "materials": [
+        4234,
+        4235,
+        4304,
+        8167
+      ],
+      "creatures": [
+        683,
+        1150,
+        2408,
+        2559,
+        682,
+        736,
+        2560,
+        1085,
+        4729,
+        686,
+        2731,
+        684,
+        2732,
+        4344,
+        2729
+      ],
+      "note": "Learn Artisan Skinning at 200. Fan guides recommend the Riverglades (new in Forever) for Heavy Leather."
+    },
+    {
+      "skill_from": 205,
+      "skill_to": 260,
+      "creature_levels": "40–50",
+      "zones_horde": [],
+      "zones_alliance": [],
+      "zones_both": [
+        "Feralas",
+        "Tanaris",
+        "The Hinterlands",
+        "Searing Gorge",
+        "Azshara"
+      ],
+      "beasts": "Bears, wolves, hippogryphs, basilisks, scorpids, hyenas, raptors, gorillas; yetis and owlbeasts (humanoids that guides say can be skinned)",
+      "materials": [
+        4304,
+        8169,
+        8170,
+        8154,
+        8167,
+        8165,
+        249428
+      ],
+      "creatures": [
+        687,
+        1557,
+        4345,
+        5422,
+        5268,
+        5425,
+        5419,
+        5300,
+        2927,
+        5423,
+        5272,
+        5304,
+        2928,
+        5426,
+        2925,
+        5420,
+        2929,
+        2926,
+        8959,
+        8956,
+        5990,
+        6505,
+        5274,
+        5992,
+        5985
+      ],
+      "note": null
+    },
+    {
+      "skill_from": 260,
+      "skill_to": 300,
+      "creature_levels": "50–60",
+      "zones_horde": [],
+      "zones_alliance": [],
+      "zones_both": [
+        "Un'Goro Crater",
+        "Blasted Lands",
+        "Felwood",
+        "Western Plaguelands",
+        "Azshara",
+        "Winterspring",
+        "Silithus",
+        "Eastern Plaguelands",
+        "Mount Hyjal"
+      ],
+      "beasts": "Diemetradons, devilsaurs, gorillas, bears, yetis, chimaeras, frostsabers, owls, scorpids; demons such as plaguehounds and fel hounds",
+      "materials": [
+        8170,
+        8171,
+        15408,
+        15417,
+        15419,
+        15422,
+        15423,
+        248824,
+        249429
+      ],
+      "creatures": [
+        9162,
+        6514,
+        9163,
+        6513,
+        7444,
+        8596,
+        7455,
+        11735,
+        9164,
+        7458,
+        7430,
+        7431,
+        8598,
+        7432
+      ],
+      "note": "Fan guides say Mount Hyjal (bears, stags, turtles, fel hounds, chimaeras, hippogryphs) gives Rugged Leather and the new Fel Hide and Fel Leather."
+    }
+  ],
+  "skill_brackets_basis": "The skill ranges, creature levels, zones and beast families are from fan guides (Warcraft Tavern, Method), not from Wowhead. Each example creature was checked on the Wowhead Forever tooltip API for its name, level, type, family and the zone where it spawns most; the skill shown for it uses the formula above. The materials column is what guides and Classic say each level range gives, not confirmed for Forever.",
+  "creatures": [
+    {
+      "npc_id": 1984,
+      "name": "Young Thistle Boar",
+      "level_min": 1,
+      "level_max": 2,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Boar",
+      "zone_id": 141,
+      "zone": "Teldrassil",
+      "spawn_count": 29
+    },
+    {
+      "npc_id": 3098,
+      "name": "Mottled Boar",
+      "level_min": 1,
+      "level_max": 2,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Boar",
+      "zone_id": 14,
+      "zone": "Durotar",
+      "spawn_count": 51
+    },
+    {
+      "npc_id": 2955,
+      "name": "Plainstrider",
+      "level_min": 1,
+      "level_max": 2,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Tallstrider",
+      "zone_id": 215,
+      "zone": "Mulgore",
+      "spawn_count": 41
+    },
+    {
+      "npc_id": 299,
+      "name": "Young Wolf",
+      "level_min": 1,
+      "level_max": 1,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Wolf",
+      "zone_id": 12,
+      "zone": "Elwynn Forest",
+      "spawn_count": 27
+    },
+    {
+      "npc_id": 1512,
+      "name": "Duskbat",
+      "level_min": 1,
+      "level_max": 2,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Bat",
+      "zone_id": 85,
+      "zone": "Tirisfal Glades",
+      "spawn_count": 33
+    },
+    {
+      "npc_id": 3124,
+      "name": "Scorpid Worker",
+      "level_min": 3,
+      "level_max": 3,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Scorpid",
+      "zone_id": 14,
+      "zone": "Durotar",
+      "spawn_count": 58
+    },
+    {
+      "npc_id": 1513,
+      "name": "Mangy Duskbat",
+      "level_min": 3,
+      "level_max": 4,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Bat",
+      "zone_id": 85,
+      "zone": "Tirisfal Glades",
+      "spawn_count": 33
+    },
+    {
+      "npc_id": 2958,
+      "name": "Prairie Wolf",
+      "level_min": 5,
+      "level_max": 6,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Wolf",
+      "zone_id": 215,
+      "zone": "Mulgore",
+      "spawn_count": 56
+    },
+    {
+      "npc_id": 2956,
+      "name": "Adult Plainstrider",
+      "level_min": 6,
+      "level_max": 7,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Tallstrider",
+      "zone_id": 215,
+      "zone": "Mulgore",
+      "spawn_count": 80
+    },
+    {
+      "npc_id": 3099,
+      "name": "Dire Mottled Boar",
+      "level_min": 6,
+      "level_max": 7,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Boar",
+      "zone_id": 14,
+      "zone": "Durotar",
+      "spawn_count": 15
+    },
+    {
+      "npc_id": 524,
+      "name": "Rockhide Boar",
+      "level_min": 7,
+      "level_max": 8,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Boar",
+      "zone_id": 12,
+      "zone": "Elwynn Forest",
+      "spawn_count": 41
+    },
+    {
+      "npc_id": 1131,
+      "name": "Winter Wolf",
+      "level_min": 7,
+      "level_max": 8,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Wolf",
+      "zone_id": 1,
+      "zone": "Dun Morogh",
+      "spawn_count": 35
+    },
+    {
+      "npc_id": 3121,
+      "name": "Durotar Tiger",
+      "level_min": 7,
+      "level_max": 8,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 14,
+      "zone": "Durotar",
+      "spawn_count": 34
+    },
+    {
+      "npc_id": 2957,
+      "name": "Elder Plainstrider",
+      "level_min": 8,
+      "level_max": 9,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Tallstrider",
+      "zone_id": 215,
+      "zone": "Mulgore",
+      "spawn_count": 62
+    },
+    {
+      "npc_id": 822,
+      "name": "Young Forest Bear",
+      "level_min": 8,
+      "level_max": 9,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Bear",
+      "zone_id": 12,
+      "zone": "Elwynn Forest",
+      "spawn_count": 49
+    },
+    {
+      "npc_id": 1554,
+      "name": "Vampiric Duskbat",
+      "level_min": 8,
+      "level_max": 9,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Bat",
+      "zone_id": 85,
+      "zone": "Tirisfal Glades",
+      "spawn_count": 121
+    },
+    {
+      "npc_id": 3123,
+      "name": "Bloodtalon Scythemaw",
+      "level_min": 8,
+      "level_max": 10,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Raptor",
+      "zone_id": 14,
+      "zone": "Durotar",
+      "spawn_count": 40
+    },
+    {
+      "npc_id": 118,
+      "name": "Prowler",
+      "level_min": 9,
+      "level_max": 10,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Wolf",
+      "zone_id": 12,
+      "zone": "Elwynn Forest",
+      "spawn_count": 34
+    },
+    {
+      "npc_id": 3244,
+      "name": "Greater Plainstrider",
+      "level_min": 11,
+      "level_max": 12,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Tallstrider",
+      "zone_id": 17,
+      "zone": "The Barrens",
+      "spawn_count": 51
+    },
+    {
+      "npc_id": 3415,
+      "name": "Savannah Huntress",
+      "level_min": 11,
+      "level_max": 12,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 17,
+      "zone": "The Barrens",
+      "spawn_count": 36
+    },
+    {
+      "npc_id": 2163,
+      "name": "Thistle Bear",
+      "level_min": 11,
+      "level_max": 12,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Bear",
+      "zone_id": 148,
+      "zone": "Darkshore",
+      "spawn_count": 97
+    },
+    {
+      "npc_id": 2321,
+      "name": "Foreststrider Fledgling",
+      "level_min": 11,
+      "level_max": 13,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Tallstrider",
+      "zone_id": 148,
+      "zone": "Darkshore",
+      "spawn_count": 83
+    },
+    {
+      "npc_id": 833,
+      "name": "Coyote Packleader",
+      "level_min": 11,
+      "level_max": 12,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Wolf",
+      "zone_id": 40,
+      "zone": "Westfall",
+      "spawn_count": 34
+    },
+    {
+      "npc_id": 1186,
+      "name": "Elder Black Bear",
+      "level_min": 11,
+      "level_max": 12,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Bear",
+      "zone_id": 38,
+      "zone": "Loch Modan",
+      "spawn_count": 113
+    },
+    {
+      "npc_id": 1190,
+      "name": "Mountain Boar",
+      "level_min": 10,
+      "level_max": 11,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Boar",
+      "zone_id": 38,
+      "zone": "Loch Modan",
+      "spawn_count": 29
+    },
+    {
+      "npc_id": 3242,
+      "name": "Zhevra Runner",
+      "level_min": 13,
+      "level_max": 14,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": null,
+      "zone_id": 17,
+      "zone": "The Barrens",
+      "spawn_count": 94
+    },
+    {
+      "npc_id": 3255,
+      "name": "Sunscale Screecher",
+      "level_min": 13,
+      "level_max": 15,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Raptor",
+      "zone_id": 17,
+      "zone": "The Barrens",
+      "spawn_count": 151
+    },
+    {
+      "npc_id": 2069,
+      "name": "Moonstalker",
+      "level_min": 14,
+      "level_max": 15,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 148,
+      "zone": "Darkshore",
+      "spawn_count": 129
+    },
+    {
+      "npc_id": 1693,
+      "name": "Loch Crocolisk",
+      "level_min": 14,
+      "level_max": 15,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Crocolisk",
+      "zone_id": 38,
+      "zone": "Loch Modan",
+      "spawn_count": 63
+    },
+    {
+      "npc_id": 3425,
+      "name": "Savannah Prowler",
+      "level_min": 14,
+      "level_max": 15,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 17,
+      "zone": "The Barrens",
+      "spawn_count": 26
+    },
+    {
+      "npc_id": 3241,
+      "name": "Savannah Patriarch",
+      "level_min": 15,
+      "level_max": 16,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 17,
+      "zone": "The Barrens",
+      "spawn_count": 17
+    },
+    {
+      "npc_id": 4127,
+      "name": "Hecklefang Hyena",
+      "level_min": 15,
+      "level_max": 16,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Hyena",
+      "zone_id": 17,
+      "zone": "The Barrens",
+      "spawn_count": 157
+    },
+    {
+      "npc_id": 2165,
+      "name": "Grizzled Thistle Bear",
+      "level_min": 16,
+      "level_max": 17,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Bear",
+      "zone_id": 148,
+      "zone": "Darkshore",
+      "spawn_count": 53
+    },
+    {
+      "npc_id": 2237,
+      "name": "Moonstalker Sire",
+      "level_min": 17,
+      "level_max": 18,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 148,
+      "zone": "Darkshore",
+      "spawn_count": 111
+    },
+    {
+      "npc_id": 3416,
+      "name": "Savannah Matriarch",
+      "level_min": 17,
+      "level_max": 18,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 17,
+      "zone": "The Barrens",
+      "spawn_count": 15
+    },
+    {
+      "npc_id": 2323,
+      "name": "Giant Foreststrider",
+      "level_min": 17,
+      "level_max": 19,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Tallstrider",
+      "zone_id": 148,
+      "zone": "Darkshore",
+      "spawn_count": 39
+    },
+    {
+      "npc_id": 213,
+      "name": "Starving Dire Wolf",
+      "level_min": 19,
+      "level_max": 20,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Wolf",
+      "zone_id": 10,
+      "zone": "Duskwood",
+      "spawn_count": 223
+    },
+    {
+      "npc_id": 3424,
+      "name": "Thunderhawk Cloudscraper",
+      "level_min": 20,
+      "level_max": 22,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Wind Serpent",
+      "zone_id": 17,
+      "zone": "The Barrens",
+      "spawn_count": 14
+    },
+    {
+      "npc_id": 3809,
+      "name": "Ashenvale Bear",
+      "level_min": 21,
+      "level_max": 22,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Bear",
+      "zone_id": 331,
+      "zone": "Ashenvale",
+      "spawn_count": 162
+    },
+    {
+      "npc_id": 2351,
+      "name": "Gray Bear",
+      "level_min": 21,
+      "level_max": 22,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Bear",
+      "zone_id": 267,
+      "zone": "Hillsbrad Foothills",
+      "spawn_count": 130
+    },
+    {
+      "npc_id": 1417,
+      "name": "Young Wetlands Crocolisk",
+      "level_min": 21,
+      "level_max": 22,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Crocolisk",
+      "zone_id": 11,
+      "zone": "Wetlands",
+      "spawn_count": 204
+    },
+    {
+      "npc_id": 1020,
+      "name": "Mottled Raptor",
+      "level_min": 22,
+      "level_max": 23,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Raptor",
+      "zone_id": 11,
+      "zone": "Wetlands",
+      "spawn_count": 47
+    },
+    {
+      "npc_id": 1015,
+      "name": "Highland Raptor",
+      "level_min": 23,
+      "level_max": 24,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Raptor",
+      "zone_id": 11,
+      "zone": "Wetlands",
+      "spawn_count": 38
+    },
+    {
+      "npc_id": 3824,
+      "name": "Ghostpaw Howler",
+      "level_min": 23,
+      "level_max": 24,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Wolf",
+      "zone_id": 331,
+      "zone": "Ashenvale",
+      "spawn_count": 42
+    },
+    {
+      "npc_id": 2384,
+      "name": "Starving Mountain Lion",
+      "level_min": 23,
+      "level_max": 24,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 267,
+      "zone": "Hillsbrad Foothills",
+      "spawn_count": 264
+    },
+    {
+      "npc_id": 1016,
+      "name": "Highland Lashtail",
+      "level_min": 24,
+      "level_max": 25,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Raptor",
+      "zone_id": 11,
+      "zone": "Wetlands",
+      "spawn_count": 28
+    },
+    {
+      "npc_id": 1022,
+      "name": "Mottled Scytheclaw",
+      "level_min": 25,
+      "level_max": 26,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Raptor",
+      "zone_id": 11,
+      "zone": "Wetlands",
+      "spawn_count": 39
+    },
+    {
+      "npc_id": 2356,
+      "name": "Elder Gray Bear",
+      "level_min": 25,
+      "level_max": 26,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Bear",
+      "zone_id": 267,
+      "zone": "Hillsbrad Foothills",
+      "spawn_count": 145
+    },
+    {
+      "npc_id": 1018,
+      "name": "Highland Razormaw",
+      "level_min": 27,
+      "level_max": 28,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Raptor",
+      "zone_id": 11,
+      "zone": "Wetlands",
+      "spawn_count": 40
+    },
+    {
+      "npc_id": 4124,
+      "name": "Needles Cougar",
+      "level_min": 27,
+      "level_max": 28,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 400,
+      "zone": "Thousand Needles",
+      "spawn_count": 219
+    },
+    {
+      "npc_id": 683,
+      "name": "Young Panther",
+      "level_min": 30,
+      "level_max": 31,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 33,
+      "zone": "Stranglethorn Vale",
+      "spawn_count": 48
+    },
+    {
+      "npc_id": 1150,
+      "name": "River Crocolisk",
+      "level_min": 30,
+      "level_max": 31,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Crocolisk",
+      "zone_id": 33,
+      "zone": "Stranglethorn Vale",
+      "spawn_count": 22
+    },
+    {
+      "npc_id": 2408,
+      "name": "Snapjaw",
+      "level_min": 30,
+      "level_max": 31,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Turtle",
+      "zone_id": 36,
+      "zone": "Alterac Mountains",
+      "spawn_count": 89
+    },
+    {
+      "npc_id": 2559,
+      "name": "Highland Strider",
+      "level_min": 30,
+      "level_max": 31,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Raptor",
+      "zone_id": 45,
+      "zone": "Arathi Highlands",
+      "spawn_count": 250
+    },
+    {
+      "npc_id": 682,
+      "name": "Stranglethorn Tiger",
+      "level_min": 32,
+      "level_max": 33,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 33,
+      "zone": "Stranglethorn Vale",
+      "spawn_count": 68
+    },
+    {
+      "npc_id": 736,
+      "name": "Panther",
+      "level_min": 32,
+      "level_max": 33,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 33,
+      "zone": "Stranglethorn Vale",
+      "spawn_count": 42
+    },
+    {
+      "npc_id": 2560,
+      "name": "Highland Thrasher",
+      "level_min": 33,
+      "level_max": 34,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Raptor",
+      "zone_id": 45,
+      "zone": "Arathi Highlands",
+      "spawn_count": 164
+    },
+    {
+      "npc_id": 1085,
+      "name": "Elder Stranglethorn Tiger",
+      "level_min": 34,
+      "level_max": 35,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 33,
+      "zone": "Stranglethorn Vale",
+      "spawn_count": 26
+    },
+    {
+      "npc_id": 4729,
+      "name": "Hulking Gritjaw Basilisk",
+      "level_min": 35,
+      "level_max": 36,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": null,
+      "zone_id": 405,
+      "zone": "Desolace",
+      "spawn_count": 53
+    },
+    {
+      "npc_id": 686,
+      "name": "Lashtail Raptor",
+      "level_min": 35,
+      "level_max": 36,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Raptor",
+      "zone_id": 33,
+      "zone": "Stranglethorn Vale",
+      "spawn_count": 42
+    },
+    {
+      "npc_id": 2731,
+      "name": "Ridge Stalker",
+      "level_min": 36,
+      "level_max": 37,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 3,
+      "zone": "Badlands",
+      "spawn_count": 47
+    },
+    {
+      "npc_id": 684,
+      "name": "Shadowmaw Panther",
+      "level_min": 37,
+      "level_max": 38,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 33,
+      "zone": "Stranglethorn Vale",
+      "spawn_count": 111
+    },
+    {
+      "npc_id": 2732,
+      "name": "Ridge Huntress",
+      "level_min": 38,
+      "level_max": 39,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 3,
+      "zone": "Badlands",
+      "spawn_count": 105
+    },
+    {
+      "npc_id": 4344,
+      "name": "Mottled Drywallow Crocolisk",
+      "level_min": 38,
+      "level_max": 39,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Crocolisk",
+      "zone_id": 15,
+      "zone": "Dustwallow Marsh",
+      "spawn_count": 107
+    },
+    {
+      "npc_id": 2729,
+      "name": "Elder Crag Coyote",
+      "level_min": 39,
+      "level_max": 40,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Wolf",
+      "zone_id": 3,
+      "zone": "Badlands",
+      "spawn_count": 256
+    },
+    {
+      "npc_id": 687,
+      "name": "Jungle Stalker",
+      "level_min": 40,
+      "level_max": 41,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Raptor",
+      "zone_id": 33,
+      "zone": "Stranglethorn Vale",
+      "spawn_count": 66
+    },
+    {
+      "npc_id": 1557,
+      "name": "Elder Mistvale Gorilla",
+      "level_min": 40,
+      "level_max": 41,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Gorilla",
+      "zone_id": 33,
+      "zone": "Stranglethorn Vale",
+      "spawn_count": 36
+    },
+    {
+      "npc_id": 4345,
+      "name": "Drywallow Daggermaw",
+      "level_min": 40,
+      "level_max": 41,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Crocolisk",
+      "zone_id": 15,
+      "zone": "Dustwallow Marsh",
+      "spawn_count": 100
+    },
+    {
+      "npc_id": 5422,
+      "name": "Scorpid Hunter",
+      "level_min": 40,
+      "level_max": 41,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Scorpid",
+      "zone_id": 440,
+      "zone": "Tanaris",
+      "spawn_count": 58
+    },
+    {
+      "npc_id": 5268,
+      "name": "Ironfur Bear",
+      "level_min": 41,
+      "level_max": 42,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Bear",
+      "zone_id": 357,
+      "zone": "Feralas",
+      "spawn_count": 109
+    },
+    {
+      "npc_id": 5425,
+      "name": "Starving Blisterpaw",
+      "level_min": 41,
+      "level_max": 42,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Hyena",
+      "zone_id": 440,
+      "zone": "Tanaris",
+      "spawn_count": 156
+    },
+    {
+      "npc_id": 5419,
+      "name": "Glasshide Basilisk",
+      "level_min": 42,
+      "level_max": 43,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": null,
+      "zone_id": 440,
+      "zone": "Tanaris",
+      "spawn_count": 110
+    },
+    {
+      "npc_id": 5300,
+      "name": "Frayfeather Hippogryph",
+      "level_min": 43,
+      "level_max": 44,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": null,
+      "zone_id": 357,
+      "zone": "Feralas",
+      "spawn_count": 14
+    },
+    {
+      "npc_id": 2927,
+      "name": "Vicious Owlbeast",
+      "level_min": 42,
+      "level_max": 43,
+      "type": "Humanoid",
+      "classification": "Normal",
+      "family": null,
+      "zone_id": 47,
+      "zone": "The Hinterlands",
+      "spawn_count": 135
+    },
+    {
+      "npc_id": 5423,
+      "name": "Scorpid Tail Lasher",
+      "level_min": 43,
+      "level_max": 44,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Scorpid",
+      "zone_id": 440,
+      "zone": "Tanaris",
+      "spawn_count": 63
+    },
+    {
+      "npc_id": 5272,
+      "name": "Grizzled Ironfur Bear",
+      "level_min": 44,
+      "level_max": 45,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Bear",
+      "zone_id": 357,
+      "zone": "Feralas",
+      "spawn_count": 43
+    },
+    {
+      "npc_id": 5304,
+      "name": "Frayfeather Stagwing",
+      "level_min": 44,
+      "level_max": 45,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": null,
+      "zone_id": 357,
+      "zone": "Feralas",
+      "spawn_count": 23
+    },
+    {
+      "npc_id": 2928,
+      "name": "Primitive Owlbeast",
+      "level_min": 44,
+      "level_max": 45,
+      "type": "Humanoid",
+      "classification": "Normal",
+      "family": null,
+      "zone_id": 47,
+      "zone": "The Hinterlands",
+      "spawn_count": 95
+    },
+    {
+      "npc_id": 5426,
+      "name": "Blisterpaw Hyena",
+      "level_min": 44,
+      "level_max": 45,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Hyena",
+      "zone_id": 440,
+      "zone": "Tanaris",
+      "spawn_count": 58
+    },
+    {
+      "npc_id": 2925,
+      "name": "Silvermane Howler",
+      "level_min": 45,
+      "level_max": 46,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Wolf",
+      "zone_id": 47,
+      "zone": "The Hinterlands",
+      "spawn_count": 150
+    },
+    {
+      "npc_id": 5420,
+      "name": "Glasshide Gazer",
+      "level_min": 45,
+      "level_max": 46,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": null,
+      "zone_id": 440,
+      "zone": "Tanaris",
+      "spawn_count": 44
+    },
+    {
+      "npc_id": 2929,
+      "name": "Savage Owlbeast",
+      "level_min": 46,
+      "level_max": 47,
+      "type": "Humanoid",
+      "classification": "Normal",
+      "family": null,
+      "zone_id": 47,
+      "zone": "The Hinterlands",
+      "spawn_count": 152
+    },
+    {
+      "npc_id": 2926,
+      "name": "Silvermane Stalker",
+      "level_min": 47,
+      "level_max": 48,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Wolf",
+      "zone_id": 47,
+      "zone": "The Hinterlands",
+      "spawn_count": 169
+    },
+    {
+      "npc_id": 8959,
+      "name": "Felpaw Wolf",
+      "level_min": 47,
+      "level_max": 48,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Wolf",
+      "zone_id": 361,
+      "zone": "Felwood",
+      "spawn_count": 63
+    },
+    {
+      "npc_id": 8956,
+      "name": "Angerclaw Bear",
+      "level_min": 47,
+      "level_max": 48,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Bear",
+      "zone_id": 361,
+      "zone": "Felwood",
+      "spawn_count": 93
+    },
+    {
+      "npc_id": 5990,
+      "name": "Redstone Basilisk",
+      "level_min": 47,
+      "level_max": 48,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": null,
+      "zone_id": 4,
+      "zone": "Blasted Lands",
+      "spawn_count": 51
+    },
+    {
+      "npc_id": 6505,
+      "name": "Ravasaur",
+      "level_min": 48,
+      "level_max": 49,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": null,
+      "zone_id": 490,
+      "zone": "Un'Goro Crater",
+      "spawn_count": 134
+    },
+    {
+      "npc_id": 5274,
+      "name": "Ironfur Patriarch",
+      "level_min": 48,
+      "level_max": 49,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Bear",
+      "zone_id": 357,
+      "zone": "Feralas",
+      "spawn_count": 47
+    },
+    {
+      "npc_id": 5992,
+      "name": "Ashmane Boar",
+      "level_min": 48,
+      "level_max": 49,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Boar",
+      "zone_id": 4,
+      "zone": "Blasted Lands",
+      "spawn_count": 47
+    },
+    {
+      "npc_id": 5985,
+      "name": "Snickerfang Hyena",
+      "level_min": 49,
+      "level_max": 50,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Hyena",
+      "zone_id": 4,
+      "zone": "Blasted Lands",
+      "spawn_count": 46
+    },
+    {
+      "npc_id": 9162,
+      "name": "Young Diemetradon",
+      "level_min": 49,
+      "level_max": 50,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": null,
+      "zone_id": 490,
+      "zone": "Un'Goro Crater",
+      "spawn_count": 85
+    },
+    {
+      "npc_id": 6514,
+      "name": "Un'Goro Gorilla",
+      "level_min": 50,
+      "level_max": 51,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Gorilla",
+      "zone_id": 490,
+      "zone": "Un'Goro Crater",
+      "spawn_count": 39
+    },
+    {
+      "npc_id": 9163,
+      "name": "Diemetradon",
+      "level_min": 51,
+      "level_max": 52,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": null,
+      "zone_id": 490,
+      "zone": "Un'Goro Crater",
+      "spawn_count": 165
+    },
+    {
+      "npc_id": 6513,
+      "name": "Un'Goro Stomper",
+      "level_min": 51,
+      "level_max": 52,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Gorilla",
+      "zone_id": 490,
+      "zone": "Un'Goro Crater",
+      "spawn_count": 38
+    },
+    {
+      "npc_id": 7444,
+      "name": "Shardtooth Bear",
+      "level_min": 53,
+      "level_max": 54,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Bear",
+      "zone_id": 618,
+      "zone": "Winterspring",
+      "spawn_count": 87
+    },
+    {
+      "npc_id": 8596,
+      "name": "Plaguehound Runt",
+      "level_min": 53,
+      "level_max": 54,
+      "type": "Demon",
+      "classification": "Normal",
+      "family": "Demon",
+      "zone_id": 139,
+      "zone": "Eastern Plaguelands",
+      "spawn_count": 292
+    },
+    {
+      "npc_id": 7455,
+      "name": "Winterspring Owl",
+      "level_min": 54,
+      "level_max": 56,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Bird of Prey",
+      "zone_id": 618,
+      "zone": "Winterspring",
+      "spawn_count": 75
+    },
+    {
+      "npc_id": 11735,
+      "name": "Stonelash Scorpid",
+      "level_min": 54,
+      "level_max": 55,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Scorpid",
+      "zone_id": 1377,
+      "zone": "Silithus",
+      "spawn_count": 221
+    },
+    {
+      "npc_id": 9164,
+      "name": "Elder Diemetradon",
+      "level_min": 54,
+      "level_max": 55,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": null,
+      "zone_id": 490,
+      "zone": "Un'Goro Crater",
+      "spawn_count": 210
+    },
+    {
+      "npc_id": 7458,
+      "name": "Ice Thistle Yeti",
+      "level_min": 55,
+      "level_max": 56,
+      "type": "Humanoid",
+      "classification": "Normal",
+      "family": null,
+      "zone_id": 618,
+      "zone": "Winterspring",
+      "spawn_count": 46
+    },
+    {
+      "npc_id": 7430,
+      "name": "Frostsaber Cub",
+      "level_min": 55,
+      "level_max": 56,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 618,
+      "zone": "Winterspring",
+      "spawn_count": 25
+    },
+    {
+      "npc_id": 7431,
+      "name": "Frostsaber",
+      "level_min": 56,
+      "level_max": 57,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 618,
+      "zone": "Winterspring",
+      "spawn_count": 44
+    },
+    {
+      "npc_id": 8598,
+      "name": "Frenzied Plaguehound",
+      "level_min": 57,
+      "level_max": 58,
+      "type": "Demon",
+      "classification": "Normal",
+      "family": "Demon",
+      "zone_id": 139,
+      "zone": "Eastern Plaguelands",
+      "spawn_count": 46
+    },
+    {
+      "npc_id": 7432,
+      "name": "Frostsaber Stalker",
+      "level_min": 59,
+      "level_max": 60,
+      "type": "Beast",
+      "classification": "Normal",
+      "family": "Cat",
+      "zone_id": 618,
+      "zone": "Winterspring",
+      "spawn_count": 69
+    }
+  ],
+  "materials": [
+    {
+      "item_id": 2934,
+      "kind": "leather",
+      "note": "In Classic, skinning low-level beasts often gives scraps instead of leather; Light Leather is made from 3 of them by a Leatherworking recipe. Not confirmed for Forever.",
+      "name": "Ruined Leather Scraps",
+      "quality": "common",
+      "icon": "inv_misc_pelt_bear_ruin_05",
+      "item_level": 5,
+      "sell_price": "7c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 2318,
+      "kind": "leather",
+      "name": "Light Leather",
+      "quality": "common",
+      "icon": "inv_misc_leatherscrap_03",
+      "item_level": 10,
+      "sell_price": "15c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 783,
+      "kind": "hide",
+      "name": "Light Hide",
+      "quality": "common",
+      "icon": "inv_misc_pelt_wolf_ruin_02",
+      "item_level": 10,
+      "sell_price": "50c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 2319,
+      "kind": "leather",
+      "name": "Medium Leather",
+      "quality": "common",
+      "icon": "inv_misc_leatherscrap_05",
+      "item_level": 20,
+      "sell_price": "50c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 4232,
+      "kind": "hide",
+      "name": "Medium Hide",
+      "quality": "common",
+      "icon": "inv_misc_pelt_boar_ruin_02",
+      "item_level": 20,
+      "sell_price": "1s 25c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 4234,
+      "kind": "leather",
+      "name": "Heavy Leather",
+      "quality": "common",
+      "icon": "inv_misc_leatherscrap_07",
+      "item_level": 30,
+      "sell_price": "1s 50c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 4235,
+      "kind": "hide",
+      "name": "Heavy Hide",
+      "quality": "common",
+      "icon": "inv_misc_pelt_wolf_ruin_03",
+      "item_level": 30,
+      "sell_price": "2s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 4304,
+      "kind": "leather",
+      "name": "Thick Leather",
+      "quality": "common",
+      "icon": "inv_misc_leatherscrap_08",
+      "item_level": 40,
+      "sell_price": "3s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 8169,
+      "kind": "hide",
+      "name": "Thick Hide",
+      "quality": "common",
+      "icon": "inv_misc_pelt_bear_ruin_01",
+      "item_level": 40,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 8170,
+      "kind": "leather",
+      "name": "Rugged Leather",
+      "quality": "common",
+      "icon": "inv_misc_leatherscrap_02",
+      "item_level": 50,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 8171,
+      "kind": "hide",
+      "name": "Rugged Hide",
+      "quality": "common",
+      "icon": "inv_misc_pelt_bear_ruin_02",
+      "item_level": 50,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 248824,
+      "kind": "hide",
+      "new_in_forever": true,
+      "note": "One of Forever's new level 60 materials. Fan guides say it is skinned in Mount Hyjal, alongside Fel Leather; which creatures give it is not confirmed.",
+      "name": "Fel Hide",
+      "quality": "common",
+      "icon": "inv_misc_leatherscrap_13",
+      "item_level": 60,
+      "sell_price": "7s 50c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 249427,
+      "kind": "leather",
+      "new_in_forever": true,
+      "scarce": true,
+      "note": "Marked Scarce on Wowhead. Forever has three scarce materials per gathering profession, at item levels 25, 45 and 60; by name this is Skinning's level 25 one. Fan guides say scarce materials come from skinning as a bonus and are raised by the Bountiful Harvest legacy talent, and one guide reports it from beasts in Loch Modan and The Barrens. Not confirmed on Wowhead.",
+      "name": "Pristine Leather",
+      "quality": "uncommon",
+      "icon": "item_pristinehide",
+      "item_level": 25,
+      "sell_price": "1s 25c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 249428,
+      "kind": "hide",
+      "new_in_forever": true,
+      "scarce": true,
+      "note": "Marked Scarce on Wowhead. By name and item level (45) this is Skinning's second scarce material. Where it is skinned is not confirmed.",
+      "name": "Pristine Hide",
+      "quality": "uncommon",
+      "icon": "inv_leatherworking_90_leatherhide",
+      "item_level": 45,
+      "sell_price": "2s 50c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 249429,
+      "kind": "scale",
+      "new_in_forever": true,
+      "scarce": true,
+      "note": "Marked Scarce on Wowhead. By name and item level (60) this is Skinning's third scarce material. Where it is skinned is not confirmed.",
+      "name": "Pristine Scale",
+      "quality": "uncommon",
+      "icon": "inv_misc_monsterscales_09",
+      "item_level": 60,
+      "sell_price": "3s 75c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 8154,
+      "kind": "scale",
+      "note": "In Classic, skinned from scorpids (for example in Tanaris and the Badlands). Not confirmed for Forever.",
+      "name": "Scorpid Scale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_02",
+      "item_level": 45,
+      "sell_price": "2s 50c",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 8167,
+      "kind": "scale",
+      "note": "In Classic, skinned from turtles (for example on the coast of The Hinterlands and Feralas). Not confirmed for Forever.",
+      "name": "Turtle Scale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_11",
+      "item_level": 35,
+      "sell_price": "1s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 8165,
+      "kind": "scale",
+      "note": "In Classic, skinned from dragonkin such as whelps and drakes in the Swamp of Sorrows and Dustwallow Marsh. Not confirmed for Forever.",
+      "name": "Worn Dragonscale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_17",
+      "item_level": 45,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15408,
+      "kind": "scale",
+      "note": "In Classic, skinned from high-level scorpids in Silithus and the Burning Steppes. Not confirmed for Forever.",
+      "name": "Heavy Scorpid Scale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_03",
+      "item_level": 55,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15412,
+      "kind": "scale",
+      "note": "In Classic, skinned from green dragonkin (for example in the Swamp of Sorrows and the Emerald Dream portals). Not confirmed for Forever.",
+      "name": "Green Dragonscale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_11",
+      "item_level": 50,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15415,
+      "kind": "scale",
+      "note": "In Classic, skinned from blue dragonkin in Azshara and Winterspring. Not confirmed for Forever.",
+      "name": "Blue Dragonscale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_09",
+      "item_level": 50,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15416,
+      "kind": "scale",
+      "note": "In Classic, skinned from black dragonkin in the Burning Steppes and Searing Gorge. Not confirmed for Forever.",
+      "name": "Black Dragonscale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_07",
+      "item_level": 55,
+      "sell_price": "10s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15414,
+      "kind": "scale",
+      "note": "In Classic, skinned from red dragonkin in the Burning Steppes. Not confirmed for Forever.",
+      "name": "Red Dragonscale",
+      "quality": "common",
+      "icon": "inv_misc_monsterscales_15",
+      "item_level": 60,
+      "sell_price": "15s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15410,
+      "kind": "scale",
+      "note": "In Classic, skinned from Onyxia. Wowhead lists it as dropped by Onyxia.",
+      "name": "Scale of Onyxia",
+      "quality": "rare",
+      "icon": "inv_misc_monsterscales_07",
+      "item_level": 60,
+      "sell_price": "50s",
+      "max_stack": 20,
+      "dropped_by": {
+        "npc": "Onyxia",
+        "drop_chance_pct": 3.7
+      }
+    },
+    {
+      "item_id": 15417,
+      "kind": "leather",
+      "note": "In Classic, skinned from devilsaurs in Un'Goro Crater. Not confirmed for Forever.",
+      "name": "Devilsaur Leather",
+      "quality": "common",
+      "icon": "inv_misc_pelt_03",
+      "item_level": 50,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15419,
+      "kind": "leather",
+      "note": "In Classic, skinned from bears in Winterspring and Felwood. Fan guides name Winterspring bears for it in Forever.",
+      "name": "Warbear Leather",
+      "quality": "common",
+      "icon": "inv_misc_pelt_bear_ruin_05",
+      "item_level": 50,
+      "sell_price": "6s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15422,
+      "kind": "leather",
+      "note": "In Classic, skinned from frostsabers in Winterspring. Not confirmed for Forever.",
+      "name": "Frostsaber Leather",
+      "quality": "common",
+      "icon": "inv_misc_pelt_06",
+      "item_level": 50,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 15423,
+      "kind": "leather",
+      "note": "In Classic, skinned from chimaeras in Winterspring, Azshara and Feralas. Fan guides name Winterspring chimaeras for it in Forever.",
+      "name": "Chimera Leather",
+      "quality": "common",
+      "icon": "inv_misc_leatherscrap_01",
+      "item_level": 50,
+      "sell_price": "5s",
+      "max_stack": 20,
+      "dropped_by": {
+        "npc": "Brumeran",
+        "drop_chance_pct": 1.27
+      }
+    },
+    {
+      "item_id": 17012,
+      "kind": "leather",
+      "note": "In Classic, skinned from Core Hounds in Molten Core. Not confirmed for Forever.",
+      "name": "Core Leather",
+      "quality": "common",
+      "icon": "inv_ammo_firetar",
+      "item_level": 60,
+      "sell_price": "10s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 19767,
+      "kind": "leather",
+      "note": "In Classic, skinned from bats in Zul'Gurub. Not confirmed for Forever.",
+      "name": "Primal Bat Leather",
+      "quality": "common",
+      "icon": "inv_misc_pelt_01",
+      "item_level": 60,
+      "sell_price": "20s",
+      "max_stack": 20,
+      "dropped_by": null
+    },
+    {
+      "item_id": 19768,
+      "kind": "leather",
+      "note": "In Classic, skinned from tigers in Zul'Gurub. Not confirmed for Forever.",
+      "name": "Primal Tiger Leather",
+      "quality": "common",
+      "icon": "inv_misc_pelt_04",
+      "item_level": 60,
+      "sell_price": "20s",
+      "max_stack": 20,
+      "dropped_by": null
+    }
+  ],
+  "recipes": [],
+  "recipes_unresearched": [],
+  "materials_note": "Skinning has no recipes of its own. Leatherworking turns these into leather goods; its own reagents (cured hides, Fel Leather, armor kits) are on the Leatherworking pages. Fan guides say Fel Leather is also skinned in Mount Hyjal; it is left to Leatherworking here (see Research notes). Whelp, murloc and deviate scales drop from creatures rather than being skinned, so they are not listed.",
+  "camp": [
+    {
+      "blueprint_item_id": 279979,
+      "placed_item_id": 279979,
+      "kind": "item",
+      "note": "Camp Chair is the Skinning camp feature itself (not a blueprint). The Field Guide and Trapper's Workbench can be placed over it.",
+      "blueprint": "Camp Chair",
+      "name": "Camp Chair",
+      "required_skill": 20,
+      "blueprint_source": null,
+      "effect": "Assembles a camp chair that allows you and others sitting nearby to gain 2% increased critical strike chance with all spells and attacks, mutually exclusive with Moonkin Aura.",
+      "build_reagents": []
+    },
+    {
+      "blueprint_item_id": 273098,
+      "placed_item_id": 279969,
+      "kind": "blueprint",
+      "blueprint": "Blueprint: Field Guide",
+      "name": "Field Guide",
+      "required_skill": 140,
+      "blueprint_source": {
+        "npc": "Lady Anacondra",
+        "drop_chance_pct": 6.08
+      },
+      "effect": "Places a Field Guide that allows players to read it and gain Track Beasts, and provides all the benefits of a Camp Chair. Requires a Campfire nearby.",
+      "build_reagents": [
+        {
+          "name": "Medium Leather",
+          "item_id": 2319,
+          "count": 3
+        },
+        {
+          "name": "Slimy Murloc Scale",
+          "item_id": 5784,
+          "count": 2
+        },
+        {
+          "name": "Fine Thread",
+          "item_id": 2321,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "blueprint_item_id": 273109,
+      "placed_item_id": 279938,
+      "kind": "blueprint",
+      "note": "Wowhead lists no source for the blueprint. What the trap does is not known: one guide says it lets players craft traps for the open world, another guesses at Hunter-style traps.",
+      "blueprint": "Blueprint: Trapper's Workbench",
+      "name": "Trapper's Workbench",
+      "required_skill": 300,
+      "blueprint_source": null,
+      "effect": "Places a Trapper's Workbench containing 1 trap, and provides all the benefits of a Camp Chair. Requires a Campfire nearby.",
+      "build_reagents": [
+        {
+          "name": "Simple Wood",
+          "item_id": 4470,
+          "count": 2
+        },
+        {
+          "name": "Heavy Leather",
+          "item_id": 4234,
+          "count": 4
+        },
+        {
+          "name": "Iron Bar",
+          "item_id": 3575,
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "other_items": [
+    {
+      "item_id": 273054,
+      "name": "Cartilage Shapers",
+      "note": "Leather gloves, +4 Skinning (Wowhead: \"Increased Skinning + 4\"). Dropped by Lyn the Ignored."
+    },
+    {
+      "item_id": 273516,
+      "name": "Enchant Gloves - Skinning",
+      "note": "+5 Skinning. Wowhead marks it PTR only. Guides say Enchanting learns it at 200."
+    },
+    {
+      "item_id": 273619,
+      "name": "Enchant Gloves - Advanced Skinning",
+      "note": "+10 Skinning. Wowhead marks it PTR only. Guides say Enchanting learns it at 250."
+    },
+    {
+      "item_id": 274693,
+      "name": "Level 23 Skinning Supplies",
+      "note": "\"Contains skinning resources that would have been gathered by level 23.\" Probably part of a character boost; contents not listed."
+    },
+    {
+      "item_id": 274694,
+      "name": "Level 38 Skinning Supplies",
+      "note": "As above, for level 38."
+    },
+    {
+      "item_id": 274695,
+      "name": "Level 57 Skinning Supplies",
+      "note": "As above, for level 57."
+    },
+    {
+      "item_id": 274696,
+      "name": "Level 60 Skinning Supplies",
+      "note": "As above, for level 60."
+    }
+  ],
+  "skill_up_rule": "In Classic every successful skin of a creature that is not grey gives a skill point, with the chance falling as your skill passes the requirement. Not confirmed for Forever.",
+  "trainers_basis": "guides",
+  "trainers": [
+    {
+      "name": "Mendalass Tattermend",
+      "where": "Zephras Isle",
+      "faction": "both",
+      "ranks": "Apprentice"
+    },
+    {
+      "name": "Kagil",
+      "where": "Durotar",
+      "faction": "Horde",
+      "ranks": "Apprentice"
+    },
+    {
+      "name": "Nawka Wildsong",
+      "where": "Mulgore",
+      "faction": "Horde",
+      "ranks": "Apprentice"
+    },
+    {
+      "name": "Margaret Weaver",
+      "where": "Tirisfal Glades",
+      "faction": "Horde",
+      "ranks": "Apprentice"
+    },
+    {
+      "name": "Thuwd",
+      "where": "Orgrimmar",
+      "faction": "Horde",
+      "ranks": "All"
+    },
+    {
+      "name": "Mooranta",
+      "where": "Thunder Bluff",
+      "faction": "Horde",
+      "ranks": "All"
+    },
+    {
+      "name": "Killian Hagey",
+      "where": "Undercity",
+      "faction": "Horde",
+      "ranks": "All"
+    },
+    {
+      "name": "Dranh",
+      "where": "Camp Taurajo, The Barrens",
+      "faction": "Horde",
+      "ranks": "Up to Expert (guides)"
+    },
+    {
+      "name": "Kulleg Stonehorn",
+      "where": "Feralas",
+      "faction": "Horde",
+      "ranks": "All"
+    },
+    {
+      "name": "Riley Peltskinner",
+      "where": "Elwynn Forest",
+      "faction": "Alliance",
+      "ranks": "Apprentice"
+    },
+    {
+      "name": "Brighid Stormflayer",
+      "where": "Dun Morogh",
+      "faction": "Alliance",
+      "ranks": "Apprentice"
+    },
+    {
+      "name": "Terunne Bearshaper",
+      "where": "Teldrassil",
+      "faction": "Alliance",
+      "ranks": "Apprentice"
+    },
+    {
+      "name": "Helene Peltskinner",
+      "where": "Goldshire, Elwynn Forest",
+      "faction": "Alliance",
+      "ranks": "Up to Journeyman (guides)"
+    },
+    {
+      "name": "Maris Granger",
+      "where": "Stormwind City",
+      "faction": "Alliance",
+      "ranks": "All"
+    },
+    {
+      "name": "Balthus Stoneflayer",
+      "where": "Ironforge",
+      "faction": "Alliance",
+      "ranks": "All"
+    },
+    {
+      "name": "Eladriel",
+      "where": "Darnassus",
+      "faction": "Alliance",
+      "ranks": "All"
+    },
+    {
+      "name": "Jayla",
+      "where": "Ashenvale",
+      "faction": "Alliance",
+      "ranks": "All"
+    }
+  ],
+  "forever_changes": [
+    "Fel Hide (item level 60) is new. Fan guides say it is skinned in Mount Hyjal.",
+    "Three scarce materials: Pristine Leather (25), Pristine Hide (45) and Pristine Scale (60). Guides say the Bountiful Harvest legacy talent raises scarce yields by 20–100%.",
+    "Camp features: Camp Chair (20), Field Guide (140; grants Track Beasts) and Trapper's Workbench (300; contains a trap).",
+    "New skill items: Cartilage Shapers (+4), Enchant Gloves - Skinning (+5) and Advanced Skinning (+10). Guides also name a Keen Skinning Knife (+3) from the Horde quest \"Unwelcome Guests\" in The Barrens; it was not found on the tooltip API.",
+    "New zones to skin in: Zephras Isle (starting area), the Riverglades (levels 30–40) and Mount Hyjal (level 60)."
+  ],
+  "sources": [
+    {
+      "name": "Wowhead Forever tooltip API",
+      "url": "https://nether.wowhead.com/forever/tooltip/",
+      "used_for": "rank spells and max skill; item, blueprint and camp data; example creatures (npc tooltips: level, type, family, main zone). Items 248800-249500, 272941-274030, 274400-274700 and 279930-280000 were read in full for new Forever skinning items"
+    },
+    {
+      "name": "Warcraft Tavern: Skinning Overview",
+      "url": "https://www.warcrafttavern.com/forever/guides/skinning/",
+      "used_for": "skill brackets with zones, trainer ranks, legacy talents, skill items, camp features"
+    },
+    {
+      "name": "Method: Skinning in WoW Forever",
+      "url": "https://www.method.gg/wow-forever/skinning-in-wow-forever-leveling-guide-skinning-items-enchants-trainers",
+      "used_for": "levelling route and beasts, trainers and locations, skill items"
+    },
+    {
+      "name": "Method: Leather & Hide Farming Routes in WoW Forever",
+      "url": "https://www.method.gg/wow-forever/leather-farming-routes-in-wow-forever-best-farming-routes",
+      "used_for": "farming zones per leather type; Fel Hide and Fel Leather in Mount Hyjal"
+    },
+    {
+      "name": "warcraft.wiki.gg: Forever skinning techniques",
+      "url": "https://warcraft.wiki.gg/wiki/Forever_skinning_techniques",
+      "used_for": "skill-by-creature-level formula, Bountiful Harvest, skill items"
+    },
+    {
+      "name": "Web search summary (Mobalytics, expcarry and others)",
+      "url": "https://mobalytics.gg/wow-forever/guides/skinning-profession-guide",
+      "used_for": "Pristine Leather reported in Loch Modan and The Barrens (search snippet only)"
+    }
+  ],
+  "conflicts": [
+    "Fel Leather 248825: warcraft.wiki.gg and Method list it as skinned (Mount Hyjal), next to Fel Hide. On this wiki it belongs to the Leatherworking pages (it may also be made from Fel Hide); its tooltip has no source. Not listed as a Skinning material here.",
+    "Guides disagree on rank training: Method says Journeyman is learned at 50 and Expert at 125; Warcraft Tavern says to visit a trainer at 75. The Classic rule (train at 50, 125 and 200) is used on this page.",
+    "Guide brackets do not match the formula exactly: by the formula, Skinning 75 reaches level 17 creatures and 115 reaches level 23, while Warcraft Tavern gives levels 10–20 for 75–115."
+  ],
+  "gaps": [
+    "There is no \"skinned from\" data on the tooltip API, so which creatures give which leather, hide or scale is from guides and Classic.",
+    "Which creatures give Fel Hide, and how often, is not known beyond \"Mount Hyjal\" (guides).",
+    "How Pristine Leather, Hide and Scale drop (chance, creature levels) is not known. Their skill brackets here are inferred from item level 25, 45 and 60.",
+    "What the Trapper's Workbench trap does, and where its blueprint comes from (Wowhead lists no source).",
+    "Example creatures for the new zones (Zephras Isle, Riverglades, Mount Hyjal) are missing: their NPC IDs were not found.",
+    "The Keen Skinning Knife (+3, guides) was not found on the tooltip API, and \"Pelt Collecting For Beginners\" (a starting-area quest reward per Method) was not researched.",
+    "Trainers come from guides only; their NPC IDs and exact locations are not confirmed.",
+    "The skill formula and the rank training levels are the Classic values, not confirmed for Forever.",
+    "Raid leathers (Core Leather, Primal Bat and Tiger Leather, Scale of Onyxia) are listed by their Classic sources; whether those raids exist in Forever was not checked."
+  ],
+  "fetched": "2026-12-07"
+}
