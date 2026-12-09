@@ -15,6 +15,7 @@ profession is in [docs/professions-plan.md](../../docs/professions-plan.md).
 | `alchemy.json` | Alchemy: 172 recipes (66 new in Forever) with reagents, results and skill levels, 175 materials, camp features, sources, conflicts and gaps. Rendered by `src/data/professions/alchemy.js`. |
 | `enchanting.json` | Enchanting: ranks, the Classic disenchanting table, 225 recipes (Classic and Forever, reagents and rods from spell tooltips), 69 Forever formula items, materials (dusts, essences, shards, rods, oils, wands, new crafted items), camp features, sources, conflicts and gaps. Its pages come from `src/data/professions/enchanting.js`. |
 | `leatherworking.json` | Leatherworking: 496 recipes (6 starter, 80 trainer, 410 from pattern items, 280 new in Forever), specialisations, armor kits, Fel Leather, camp features, reagent items, sources, conflicts and gaps. Built by hand-assembled scripts from cached tooltips; 12 Adaptive patterns have no spell tooltip yet. |
+| `cooking.json` | Cooking: 4 ranks, 105 recipes (36 Forever recipe items with skill levels and drop sources, 69 Classic spells without skill levels), 79 ingredient and dish items, 5 camp features, sources, conflicts and gaps. Pages are written by `src/data/professions/cooking.js`. |
 | `object-scan.json` | Every gathering object (herb, mining node, fishing pool, chest) found by scanning object IDs on the tooltip API. Herbalism and Fishing start from it; chests are not used yet. See [Finding objects](#finding-objects). |
 
 ## Commands
