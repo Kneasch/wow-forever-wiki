@@ -11,6 +11,9 @@
 //   recipes[]    spell tooltip   -> name, icon, reagents[], creates, tool_note
 //   camp[]       item tooltip    -> blueprint name, required_skill, drop source, effect, build reagents
 //   creatures[]  npc tooltip     -> name, level_min, level_max, classification, type, family, zone_id, zone, spawn_count (Skinning)
+//   recipe_items[] item tooltip  -> name, quality, icon, item_level, required_skill, required_reputation, teaches, sell_price, dropped_by
+// With "material_use_text": true at the top of a file, materials[] also get use (the item's "Use:" text) and
+// use_requires (the profession skill needed to use it), for consumables such as bandages.
 // Item icons are added to research/icons.json and downloaded to site/assets/icons/, like fetch-icons.js;
 // so are the profession icons named in research/professions/index.json.
 const fs = require('fs');
@@ -86,7 +89,7 @@ async function refreshNode(n) {
   n.coords = coords;
 }
 
-async function refreshMaterial(m, icons) {
+async function refreshMaterial(m, icons, withUse = false) {
   const d = await get(API('item', m.item_id));
   if (!d || d.error) return console.warn(`  item ${m.item_id}: not found`);
   Object.assign(m, {
@@ -98,7 +101,31 @@ async function refreshMaterial(m, icons) {
     max_stack: Number((text(d.tooltip).match(/Max Stack: (\d+)/) || [])[1]) || null,
     dropped_by: droppedBy(d.tooltip),
   });
+  if (withUse) {
+    const t = text(d.tooltip);
+    m.use = (t.match(/Use: ([^\n]*)/) || [])[1]?.trim() || null;
+    m.use_requires = Number((t.match(/Requires [A-Za-z ]+ \((\d+)\)/) || [])[1]) || null;
+  }
   if (d.icon) icons[m.item_id] = d.icon;
+}
+
+// A recipe item (Manual:, Pattern:, a skill book): the skill and reputation it needs, and what it teaches
+async function refreshRecipeItem(r, icons) {
+  const d = await get(API('item', r.item_id));
+  if (!d || d.error) return console.warn(`  item ${r.item_id}: not found`);
+  const t = text(d.tooltip);
+  Object.assign(r, {
+    name: d.name,
+    quality: QUALITY[d.quality] ?? null,
+    icon: d.icon || null,
+    item_level: Number((d.tooltip.match(/<!--ilvl-->(\d+)/) || [])[1]) || null,
+    required_skill: Number((t.match(/Requires [A-Za-z ]+ \((\d+)\)/) || [])[1]) || null,
+    required_reputation: (t.match(/Requires ([A-Z][A-Za-z' ]+ - (?:Friendly|Honored|Revered|Exalted))/) || [])[1] || null,
+    teaches: (t.match(/Use: ([^\n]*)/) || [])[1]?.trim() || null,
+    sell_price: money(d.tooltip),
+    dropped_by: droppedBy(d.tooltip),
+  });
+  if (d.icon) icons[r.item_id] = d.icon;
 }
 
 async function refreshRecipe(r) {
@@ -168,7 +195,8 @@ async function refreshCreature(c) {
     const d = JSON.parse(fs.readFileSync(file, 'utf8'));
     console.log(`${path.basename(file)}: ${d.nodes?.length || 0} nodes, ${d.materials?.length || 0} materials, ${d.recipes?.length || 0} recipes, ${d.camp?.length || 0} camp items`);
     await pool(d.nodes || [], refreshNode);
-    await pool(d.materials || [], (m) => refreshMaterial(m, icons));
+    await pool(d.materials || [], (m) => refreshMaterial(m, icons, !!d.material_use_text));
+    await pool(d.recipe_items || [], (r) => refreshRecipeItem(r, icons));
     await pool(d.recipes || [], refreshRecipe);
     await pool(d.camp || [], (c) => refreshCamp(c, icons));
     await pool(d.creatures || [], refreshCreature);

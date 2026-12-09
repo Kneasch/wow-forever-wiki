@@ -19,10 +19,6 @@ const { zoneMap, zonePageFor, pinTypeFor } = require('../lib/maps');
 const D = require('../lib/doc');
 
 const Doc = () => require('../pages/Doc.vue');
-// Per-profession additions to the generated pages (src/data/professions/<profession>.js): extend(data, pages)
-const EXTEND = {
-  Skinning: require('./professions/skinning').extend,
-};
 const iconExists = (name) => !!name && fs.existsSync(path.join(ROOT, 'site', 'assets', 'icons', name + '.jpg'));
 const iconSeg = (name) => (iconExists(name) ? [D.icon(name)] : []);
 const newTags = (x) => [...(x?.new_in_forever ? [D.tag('New in Forever')] : []), ...(x?.scarce ? [D.tag('Scarce')] : [])];
@@ -385,11 +381,17 @@ function pages() {
   const all = index.groups.flatMap((g) => g.professions);
   // Every profession with a research file gets pages, so links to it are never broken
   const withPages = new Set(all.filter((p) => p.file).map((p) => p.name));
-  return [hub(index, withPages), ...all.filter((p) => p.file).flatMap((p) => {
+  // A profession can have its own module in src/data/professions/<file name>.js. It either builds all of its
+  // pages itself (exports pages) or adds to the pages of the shared renderer (exports extend).
+  const build = (p) => {
     const data = json(`professions/${p.file}`);
+    const own = path.join(__dirname, 'professions', p.file.replace(/\.json$/, '.js'));
+    const mod = fs.existsSync(own) ? require(own) : {};
+    if (mod.pages) return mod.pages(data, withPages, index);
     const out = profession(data, withPages, index);
-    return EXTEND[p.name] ? EXTEND[p.name](data, out) : out;
-  })];
+    return mod.extend ? mod.extend(data, out) : out;
+  };
+  return [hub(index, withPages), ...all.filter((p) => p.file).flatMap(build)];
 }
 
 module.exports = { pages };

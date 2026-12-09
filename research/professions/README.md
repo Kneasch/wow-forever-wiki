@@ -10,6 +10,7 @@ profession is in [docs/professions-plan.md](../../docs/professions-plan.md).
 | `herbalism.json` | Herbalism: ranks, herb nodes, herbs and seeds, camp features, quest objects, sources and gaps. No recipes. |
 | `fishing.json` | Fishing: 24 pool objects, 25 fish and 1 other catch (Elemental Water), camp features, other items, sources and gaps. Pools have no skill or locations on the tooltip API, so they have no maps. |
 | `skinning.json` | Skinning: ranks, the skill-by-creature-level formula and skill brackets (zones, beasts, materials; from guides), 104 example creatures checked on Wowhead, 31 leathers, hides and scales, camp features, trainers (guides), sources, conflicts and gaps. No nodes or recipes; extra rendering in `src/data/professions/skinning.js`. |
+| `first-aid.json` | First Aid: 27 recipes (14 new in Forever: healing potions, poultices, tourniquets, Potent Anti-Venom), the recipe items that teach them (`recipe_items[]`), 25 products and venom sacs (`material_use_text` adds each item's Use text), camp features, sources, conflicts and gaps. No nodes. Pages come from `src/data/professions/first-aid.js`. |
 | `object-scan.json` | Every gathering object (herb, mining node, fishing pool, chest) found by scanning object IDs on the tooltip API. Herbalism and Fishing start from it; chests are not used yet. See [Finding objects](#finding-objects). |
 
 ## Commands
@@ -33,6 +34,7 @@ written by hand and the script leaves it alone.
 | `recipes[]` | `spell/<id>` | `name`, `icon`, `reagents[]`, `creates`, `description` |
 | `camp[]` | `item/<blueprint id>` | `blueprint`, `name`, `required_skill`, `blueprint_source`, `effect`, `build_reagents[]` |
 | `creatures[]` (Skinning) | `npc/<id>` | `name`, `level_min`, `level_max`, `type`, `classification`, `family`, `zone_id`, `zone`, `spawn_count` |
+| `recipe_items[]` | `item/<id>` | `name`, `quality`, `icon`, `item_level`, `required_skill`, `required_reputation`, `teaches`, `sell_price`, `dropped_by` |
 
 Limits of the tooltip API, which decide what has to be researched by hand:
 
