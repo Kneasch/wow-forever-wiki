@@ -1,12 +1,145 @@
 {
   "topic_id": 2403040,
-  "title": "WoW: Forever Hotfixes - December 8, 2026",
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040",
+  "title": "WoW: Forever Hotfixes - December 9, 2026",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040",
   "kind": "hotfixes",
   "beta": false,
   "author": "Kaivax",
   "created_at": "2026-11-06T02:34:10.142Z",
   "entries": [
+    {
+      "date": "2026-12-09",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Dungeons",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Stratholme",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Premium Grimm Tobacco should now consistently spawn Ezra Grimm."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Grand Crusader Dathrohan should now always transform when his health reaches 40%."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items and Spells",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "The Warchief’s Blessing, Might of Stormwind, and Rallying Cry of the Dragonslayer world buffs now affect players in all capital cities (Orgrimmar, Undercity, Thunder Bluff, Stormwind, Ironforge, and Darnassus)."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Warchief’s Blessing and Might of Stormwind no longer affect players in Durotar, The Barrens, Elwynn Forest, Westfall, or Redridge Mountains."
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Developers’ notes: These adjustments stem from our goal of protecting and nurturing social experiences, leaning in on the shared moment of celebrating in capital cities where players naturally gather before heading off to their next adventure. We also want all of the cities to be relevant places for obtaining these powerful benefits - not just Stormwind and Orgrimmar. We also recognize that having the Warchief’s Blessing and Might of Stormwind",
+                          "i": true
+                        },
+                        " ",
+                        {
+                          "text": "go to the low-level human and orc zones in a realmless world meant that low-level characters were perpetually powered up in a way that trivialized the early leveling experience and could create pressure to level only in those zones. A new character can still travel to their nearby capital city to obtain this buff.",
+                          "i": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    "Darkmoon Faire Decks are now operational."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Professions",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Enchanting",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Enchant Bracer - Lesser Deflection and Enchant Necklace - Deflection now grant their stated +5 Defense (was incorrectly +2)."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "“The Man in the Iron Chains\" can now be handed in to Mason Connery at the entrance to Alcaz Prison after being freed from his cell near the final boss of the dungeon."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Paladin players may now purchase “The Bloody Missive” quest starter item from Bartender Lillian at the Theramore Inn if they fail to loot the item or lose the item after completing the quest “Elrick, Paladin of the Silver Hand”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Searing Gorge - Significantly reduced the time it takes for players to be eligible to loot the Twilight Artifact for the quest “Release Them”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Adjusted the respawn time for Magregan Deepshadow for “Amulet of Secrets”."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Improved the ability for Carved Figurine to be interactable by gamepad users on the quest “Wet Job”."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "post": 1,
