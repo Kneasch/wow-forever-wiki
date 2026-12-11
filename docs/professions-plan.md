@@ -194,7 +194,8 @@ guide or a manual pass.
    creature level" table instead of nodes. Finish the object scan of 610000-705000 first, to catch every new node.
 3. **Item registry** (the decision in §3), then **Alchemy and Blacksmithing**. Blacksmithing is done without the
    registry: its recipes come from the Forever client tables (`scripts/fetch-recipes.js`), which also give recipe skill-up
-   levels, and crafted items and plans link to a wiki page when one exists, else to Wowhead. The same script can serve
+   levels. Every crafted item and plan gets its own page from `src/data/crafting.js`, unless a dungeon item page has
+   the title already (six plans that drop in dungeons; their dungeon page links to the recipe instead). The same script can serve
    the other production professions by adding their skill line. They consume the Phase 2 materials and have
    the clearest Forever additions.
 4. **Remaining production professions:** Tailoring, Leatherworking, Engineering, Enchanting.
