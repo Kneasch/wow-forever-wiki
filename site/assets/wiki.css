@@ -441,6 +441,26 @@ a.q-rare, a.q-epic, a.q-uncommon, a.q-legendary { font-weight: 600; }
 .wow-tooltip .tt-green { color: #1eff00; }
 .wow-tooltip .tt-dim { color: #ffd100; }
 
+/* ---------- Filter buttons (FilterBar.vue, filters.js) ---------- */
+.filter-bar { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem 0.75rem; margin: 0.75rem 0; padding: 0.5rem 0.75rem;
+  background: var(--body-light); border: 1px solid var(--body-border); font-size: 0.85rem; }
+.filter-bar[hidden], .table-scroll[hidden], tr[hidden], h2[hidden], .toc li[hidden] { display: none; }
+.filter-label { font-weight: 600; }
+.filter-opts { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem; }
+.filter-opt { position: relative; cursor: pointer; }
+.filter-opt input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.filter-opt > span { display: inline-block; padding: 0.15rem 0.55rem; border: 1px solid var(--body-border); border-radius: 1rem;
+  background: var(--body-main); white-space: nowrap; }
+.filter-opt:hover > span { border-color: var(--link); }
+.filter-opt input:checked + span { background: var(--link); border-color: var(--link); color: var(--body-main); }
+.filter-opt input:focus-visible + span { outline: 2px solid var(--link); outline-offset: 2px; }
+.filter-sub > span { font-size: 0.8rem; }
+.filter-sub::before { content: "›"; color: var(--subtle); margin-right: 0.2rem; }
+.filter-count { color: var(--subtle); font-variant-numeric: tabular-nums; }
+.filter-opt input:checked + span .filter-count { color: inherit; opacity: 0.8; }
+.filter-status { color: var(--subtle); font-style: italic; }
+.filter-note { flex-basis: 100%; color: var(--subtle); font-size: 0.8rem; }
+
 /* ---------- Tables ---------- */
 .table-scroll { overflow-x: auto; max-width: 100%; }
 .wikitable {
@@ -454,6 +474,8 @@ a.q-rare, a.q-epic, a.q-uncommon, a.q-legendary { font-weight: 600; }
 .wikitable th, .wikitable td { border: 1px solid var(--body-border); padding: 0.35rem 0.6rem; text-align: left; }
 .wikitable th { background: var(--body-dark); font-weight: 600; white-space: nowrap; }
 .wikitable tbody tr:nth-child(even) td:not(.rarity) { background: var(--table-alt); }
+.wikitable.is-filtered tbody tr:nth-child(even) td:not(.rarity) { background: none; }
+.wikitable.is-filtered tbody tr.alt td:not(.rarity) { background: var(--table-alt); }
 .wikitable .nowrap { white-space: nowrap; }
 .wikitable .num { text-align: center; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .item-drops { min-width: 34rem; }

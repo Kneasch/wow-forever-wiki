@@ -9,6 +9,7 @@
     <ZoneMap v-else-if="bl.map" :map="bl.map" />
     <ColourKey v-else-if="bl.key" :kind="bl.key" />
     <Tooltip v-else-if="bl.tooltip" :lines="bl.tooltip" />
+    <FilterBar v-else-if="bl.filter" :f="bl.filter" />
   </template>
 </template>
 
@@ -21,6 +22,7 @@ export default {
     ZoneMap: require('./ZoneMap.vue'),
     ColourKey: require('./ColourKey.vue'),
     Tooltip: require('./Tooltip.vue'),
+    FilterBar: require('./FilterBar.vue'),
   },
   props: { blocks: { type: Array, required: true } },
 };
