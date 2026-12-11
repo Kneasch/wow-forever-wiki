@@ -81,7 +81,9 @@ Production professions take their recipes from the Forever client instead: `scri
 profession's skill line from the client tables on wago.tools (skill-up colours, reagents, results, stations and the
 plans that teach each recipe) and asks Wowhead for item names, icons and plan sources. `src/data/crafting.js` makes the
 profession page and a `<Profession> recipes` page from it. Blacksmithing is done this way (`/w/Blacksmithing`,
-`/w/Blacksmithing_recipes`), and the Mining material pages list the Blacksmithing recipes that use them.
+`/w/Blacksmithing_recipes`), and the Mining material pages list the Blacksmithing recipes that use them. A recipes page
+whose recipes need specializations has filter buttons for them (Armorsmith, Weaponsmith and its Swordsmith, Hammersmith
+and Axesmith paths, or no specialization), worked by `site/assets/filters.js`; the choice is kept in the URL (`?spec=swordsmith`).
 See [research/professions/README.md](research/professions/README.md) for the data, and
 [docs/professions-plan.md](docs/professions-plan.md) for the plan to cover every profession.
 

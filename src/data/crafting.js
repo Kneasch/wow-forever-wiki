@@ -26,6 +26,9 @@ const CATEGORIES = [
   { id: 'Parts', label: 'Parts, materials and other items', test: () => true },
 ];
 const SPEC_TAG = { Armorsmith: 'Armorsmith', Weaponsmith: 'Weaponsmith', 'Master Swordsmith': 'Swordsmith', 'Master Hammersmith': 'Hammersmith', 'Master Axesmith': 'Axesmith' };
+// Specialisations that are paths of another one (by tag): the recipes page's filter shows them under it
+const SPEC_PARENT = { Swordsmith: 'Weaponsmith', Hammersmith: 'Weaponsmith', Axesmith: 'Weaponsmith' };
+const specKey = (tag) => tag.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
 /**
  * ctx: { withPages, index, materialPage: item_id -> { title, profession }, titles: Set of other page titles }
@@ -84,10 +87,33 @@ function production(p, ctx) {
   const RECIPE_HEAD = ['Item', 'Learn', 'Skill-up', 'Reagents', 'Station', 'Learned from'];
 
   // ----- Recipes page -----
+  // Specialisation filter for the recipes page: every row carries data-spec (its specialisations' keys, or "none")
+  const specTags = (r) => specs(r).map((x) => SPEC_TAG[x] || x);
+  const rowSpec = (r) => ({ 'data-spec': specTags(r).map(specKey).join(' ') || 'none' });
+  const present = new Set(recipes.flatMap(specTags));
+  const order = [...(p.specializations || []).map((x) => SPEC_TAG[x.name] || x.name), ...present];
+  const tagsPresent = [...new Set(order)].filter((t) => present.has(t) || order.some((c) => SPEC_PARENT[c] === t && present.has(c)));
+  const countOf = (match) => recipes.filter((r) => !match.length || rowSpec(r)['data-spec'].split(' ').some((k) => match.includes(k))).length;
+  const option = (value, label, match, sub) => ({ value, label, match, count: countOf(match), ...(sub ? { sub: true } : {}) });
+  const specOptions = [option('all', 'All recipes', []), option('none', 'No specialization', ['none'])];
+  for (const t of tagsPresent.filter((t) => !SPEC_PARENT[t])) {
+    const kids = tagsPresent.filter((c) => SPEC_PARENT[c] === t);
+    specOptions.push(option(specKey(t), kids.length ? `${t} (all)` : t, [t, ...kids].map(specKey)));
+    if (kids.length && present.has(t)) specOptions.push(option(`${specKey(t)}-only`, `${t} only`, [specKey(t)], true));
+    for (const c of kids) specOptions.push(option(specKey(c), c, [specKey(c)], true));
+  }
+  const specFilter = present.size && {
+    filter: {
+      name: 'spec', label: 'Specialization:', options: specOptions,
+      note: tagsPresent.some((t) => SPEC_PARENT[t]) ? `${tagsPresent.filter((t) => SPEC_PARENT[t]).join(', ').replace(/, ([^,]*)$/, ' and $1')} are master paths of ${[...new Set(tagsPresent.map((t) => SPEC_PARENT[t]).filter(Boolean))].join(' and ')}, so they are listed under it.` : null,
+    },
+  };
+
   const byCategory = CATEGORIES.map((c) => ({ ...c, recipes: recipes.filter((r) => categoryOf(r) === c) })).filter((c) => c.recipes.length);
   const recipesPage = {
     title: RECIPES,
     component: Doc(),
+    ...(present.size ? { scripts: ['/assets/filters.js'] } : {}),
     props: {
       title: RECIPES, tab: 'List',
       intro: [
@@ -97,10 +123,12 @@ function production(p, ctx) {
           D.b('Skill-up'), ' shows the skill levels at which the recipe is orange, yellow, green and grey; those come from the Forever client. ',
           'Almost every recipe needs a ', ...itemSegs(5956), ' in your bags. ', D.b('Station'), ' is where it is made.',
         ] },
+        ...(specFilter ? [{ p: ['Recipes whose plans need a specialization are tagged with it. Use the buttons to show only the recipes of one specialization, such as ', D.b(specOptions[specOptions.length - 1].label), ', or only those anyone can learn. The choice is kept in the address (', D.i('?spec=…'), '), so a filtered list can be shared.'] }] : []),
         { key: 'skill' },
-      ],
+        specFilter,
+      ].filter(Boolean),
       toc: true,
-      sections: byCategory.map((c) => D.section(c.id, c.label, [D.table(RECIPE_HEAD, c.recipes.map(recipeRow))])),
+      sections: byCategory.map((c) => D.section(c.id, c.label, [D.table(RECIPE_HEAD, c.recipes.map(recipeRow), undefined, specFilter ? c.recipes.map(rowSpec) : undefined)])),
     },
   };
 
