@@ -1,12 +1,561 @@
 {
   "topic_id": 2403040,
-  "title": "WoW: Forever Hotfixes - December 9, 2026",
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040",
+  "title": "WoW: Forever Hotfixes - December 10, 2026",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040",
   "kind": "hotfixes",
   "beta": false,
   "author": "Kaivax",
   "created_at": "2026-11-06T02:34:10.142Z",
   "entries": [
+    {
+      "date": "2026-12-10",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Hunter",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue where Explosive Trap was not hitting consistently on targets."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed an issue where Explosive Trap was not able to be present on targets by multiple Hunters at the same time."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed an issue where Explosive Trap was not activating Entrapment."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed an issue where Frost Trap was not able to be present on targets by multiple Hunters at the same time."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dungeons and Raids",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Blackrock Spire",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Rend Blackhand, Pyroguard Emberseer, and Lord Valthalak are now classified as Elite."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Chromatic Elite Guards now respawn with General Drakkisath."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Ruins of Lordaeron",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Ghoul Plague has had its effect reduced."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Developers’ notes: We want WoW Forever raids to have a steady and satisfying difficulty curve. Raid encounters should generally be approachable for a wide variety of raid groups, particularly those who are experiencing success in endgame dungeons such as Upper Blackrock Spire, Stratholme, Scholomance, and Shaper’s Terrace. Being able to make appreciable progress through a large raid like Hyjal Summit or Barrow Deeps in your first foray into the dungeon should be the goal for those groups. Many of the early bosses in the raids simply do too much damage or have too much health, and the healing requirements are higher than we’d like.",
+                      "i": true
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Barrow Deeps",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "All enemies’ melee damage reduced by 25%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Deepfrost Webspinner’s Poison Spray damage reduced by 12%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Deepfrost Matriarch’s Poison Charge periodic damage now ticks less frequently."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Deepscar Wendigo’s Frost Breath damage reduced by 10%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Deepscar Brute’s War Stomp damage reduced by 30%, Cleave damage reduced by 40%, Cleave now chains to 3 targets (was 5), and Execute damage reduced by 30%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Deepscar Hunter’s Rend Flesh damage reduced by 10%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Chillhowl",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Health reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Blizzard damage reduced by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fixed an issue that was causing Stalagmite Upheaval hitting a player twice from a single cast."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Khalith the Dreadspinner",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Broodweaver Arrax health reduced by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Khalith the Dreadspinner health reduced by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Ruinous Blight initial hit damage reduced by 10%. Damage over time remains unchanged."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Amethrax",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Geode Pulse damage reduced by 10%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Elder Tangleclaw",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "All four totems (Earth, Fire, Wind, Water) health reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Elder Tangleclaw health reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Crushing Waters health reduced by 20%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Well of Sorrow",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Health reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Power Overwhelming damage reduced by 20% per stack."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Corrupted Tears health reduced by 20%."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Hyjal Summit",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "All enemies’ melee damage reduced by 25%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Snow Giant Frostbolt Volley now impacts 10 targets (was 15) and damage increased by 20%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Snow Giant Frostbolt Volley casts less frequently."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Snow Giant Frost Nova damage reduced by 50%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Bandalar",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Bandalar health reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Treants’ health reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Thorns aura damage reduced by 15%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Time-Lost Battalion",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Chaotic Attack damage reduced by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Phasic Rend damage reduced by 10%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Old Gloomlurker",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Mist-Forgotten Horrors health reduced by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Gruesome Wail damage reduced by 10%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Elder Minderel",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Ala’ro’s health reduced by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Elder Minderel’s health reduced by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Moonfire direct damage reduced by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Moonfire periodic damage reduced by 10%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Ancient of Decay",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Health reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Mycosis damage reduced by 20%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Gharalis",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Boiling Scream initial damage reduced by 10% and periodic damage reduced by 20%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Anara Chillwind",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Health reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Lunar Cascade damage reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Starfall impact time increased by 0.5 seconds."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Starfall now has a spell visual indicating its impact location."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Starfall now grabs the targets location when the cast completes and not slightly after."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Singularity periodic damage reduced by 20%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "The Wild King",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Dreamfall damage reduced by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fixed an issue that sometimes prevented the Wild King from casting Dreamfall or Convoke the Spirits."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Enemies",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Felbloood Scar - Ashen Acolyte will not always endlessly Shadow Bolt you from max range and should now have a chance to use additional spells in combat."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Riverglades - Reduced the amount of healing from the Murloc Tideskimmer’s Drink Healing Potion spell."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Riverglades - Added a 1.5 second cast time to the Murloc Tideskimmer’s Drink Healing Potion spell."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items and Spells",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "The Draconic Infused Emblem is now correctly unique-equipped."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Player versus Player",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Warsong Gulch",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Increased honor gained from capturing the flag to 180 (was 80)."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Searing Gorge - “Suntara Stones” will now abandon if the Singed Letter is deleted, and vice versa. The Singed Letter object near Dorius’ untimely demise is now available without having to escort Dorius to said demise first, if you have previously done so."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "post": 1,
