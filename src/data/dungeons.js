@@ -95,6 +95,20 @@ function pages() {
   };
   const LOOT_HEAD = ['Item', 'Slot', 'Type', 'Rarity'];
 
+  // Plans that drop in dungeons: the recipe each teaches, from the production professions' client recipes
+  // (src/data/crafting.js gives the made item its page), so the plan's page links to it
+  const teaches = new Map(); // plan name -> { profession, item, skill }
+  for (const prof of json('professions/index.json').groups.flatMap((g) => g.professions).filter((x) => x.file)) {
+    const f = json(`professions/${prof.file}`);
+    if (f.recipe_source !== 'client') continue;
+    for (const r of f.recipes) {
+      for (const id of r.plans) {
+        const plan = f.items[id];
+        if (plan) teaches.set(plan.name, { profession: f.profession, item: f.items[r.creates.item_id].name, skill: plan.required_skill });
+      }
+    }
+  }
+
   // ---------- Item page ----------
   function itemPage(orig) {
     let it = best(orig);
@@ -165,6 +179,7 @@ function pages() {
           D.b(it.name), ` is ${article(knownQuality || words[0] || 'item')} `, ...desc,
           `${it.required_level != null ? ` that requires level ${it.required_level}` : ''}. `, ...where,
           ...(isQuestItem ? [' It is a quest item.'] : []),
+          ...(teaches.has(it.name) ? (({ profession, item, skill }) => [' It teaches the ', D.link(profession), ' recipe for ', D.link(item), skill ? ` (${profession} ${skill})` : '', '.'])(teaches.get(it.name)) : []),
         ] }],
         sections: [
           D.section('Tooltip', 'Tooltip', [{ tooltip }]),

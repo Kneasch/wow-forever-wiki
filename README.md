@@ -80,7 +80,11 @@ Profession pages (the Professions hub, Mining, every mining node and every ore, 
 Production professions take their recipes from the Forever client instead: `scripts/fetch-recipes.js` reads the
 profession's skill line from the client tables on wago.tools (skill-up colours, reagents, results, stations and the
 plans that teach each recipe) and asks Wowhead for item names, icons and plan sources. `src/data/crafting.js` makes the
-profession page and a `<Profession> recipes` page from it. Blacksmithing is done this way (`/w/Blacksmithing`,
+profession page, a `<Profession> recipes` page, and a page for every crafted item (its stats and tooltip, recipe,
+skill-up, the plans that teach it, its item set and the recipes that use it) and every plan (what it teaches, the skill
+and specialization it needs and where it drops). The item stats come from each item's Wowhead tooltip, parsed by
+`scripts/fetch-recipes.js`. Only reagents with no wiki page (cloth, leather, elemental and other items from professions
+not done yet) link to Wowhead. Blacksmithing is done this way (`/w/Blacksmithing`,
 `/w/Blacksmithing_recipes`), and the Mining material pages list the Blacksmithing recipes that use them. A recipes page
 whose recipes need specializations has filter buttons for them (Armorsmith, Weaponsmith and its Swordsmith, Hammersmith
 and Axesmith paths, or no specialization), worked by `site/assets/filters.js`; the choice is kept in the URL (`?spec=swordsmith`).

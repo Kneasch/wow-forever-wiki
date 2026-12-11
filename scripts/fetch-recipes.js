@@ -7,7 +7,8 @@
 // Writes these fields of research/professions/<profession>.json and leaves every other field alone:
 //   recipes[]   every recipe of the profession's skill line that is in Forever (see inForever below)
 //   items{}     every item the recipes make or use, and every plan: name, quality, icon, item level,
-//               slot and type (from the client Item table)
+//               slot and type (from the client Item table); the items recipes make also get what their
+//               tooltip shows (see parseTooltip), for their wiki pages
 //   client      the client build the recipes came from, and the client recipes left out
 // Item icons are added to research/icons.json and downloaded to site/assets/icons/, like fetch-professions.js.
 //
@@ -89,7 +90,7 @@ async function latestBuild() {
   return builds.wowf[0].version;
 }
 
-const text = (html) => html.replace(/<br\s*\/?>/g, '\n').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+const text = (html) => html.replace(/<br\s*\/?>/g, '\n').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 // Item class/subclass/inventory type from the client Item table, as words
 const SLOTS = { 1: 'Head', 2: 'Neck', 3: 'Shoulder', 5: 'Chest', 6: 'Waist', 7: 'Legs', 8: 'Feet', 9: 'Wrist', 10: 'Hands', 11: 'Finger', 13: 'One-Hand', 14: 'Off Hand', 15: 'Ranged', 16: 'Back', 17: 'Two-Hand', 20: 'Chest', 21: 'Main Hand', 22: 'Off Hand', 23: 'Held In Off-hand', 25: 'Thrown' };
 const ARMOR = { 0: 'Miscellaneous', 1: 'Cloth', 2: 'Leather', 3: 'Mail', 4: 'Plate', 6: 'Shield' };
@@ -103,6 +104,49 @@ function kindOf(it) {
   if (cls === 7) return { category: 'trade', slot: null, type: null };
   if (cls === 9) return { category: 'recipe', slot: null, type: null };
   return { category: 'other', slot: null, type: null };
+}
+
+// What an item's Wowhead tooltip shows, as data: binding, armor, weapon damage, stats, effects, set, ...
+// Only the fields the tooltip has are set. sell_price is in copper.
+function parseTooltip(html) {
+  const out = {};
+  const num = (re) => { const m = html.match(re); return m ? Number(m[1]) : null; };
+  // The item set: name, pieces and bonuses; cut out before the line-by-line pass
+  const set = html.match(/<a href="\/forever\/item-set=(\d+)[^"]*"[^>]*>([^<]+)<\/a> \(0\/(\d+)\)/);
+  if (set) {
+    out.set = {
+      id: Number(set[1]), name: set[2],
+      pieces: [...html.matchAll(/<!--si(\d+)--><a [^>]*>([^<]+)<\/a>/g)].map((m) => ({ item_id: Number(m[1]), name: m[2] })),
+      bonuses: [...html.matchAll(/\((\d+)\) Set\s*:\s*(.+?)<\/span>/g)].map((m) => ({ pieces: Number(m[1]), text: text(m[2]).trim() })),
+    };
+    html = html.replace(/<br \/><span class="q"><a href="\/forever\/item-set=[\s\S]*?(?=<br><!--pvpEquip-->|<!--pvpEquip-->)/, '');
+  }
+  const copper = (num(/moneygold">(\d+)/) || 0) * 10000 + (num(/moneysilver">(\d+)/) || 0) * 100 + (num(/moneycopper">(\d+)/) || 0);
+  const lines = text(html.replace(/\s*\n\s*/g, '').replace(/<table/g, '\n<table').replace(/<\/(td|th)>/g, '\t').replace(/<\/(tr|div|table)>/g, '\n').replace(/<div[^>]*>/g, '\n'))
+    .split('\n').map((l) => l.replace(/\t+/g, '\t').trim().replace(/^\t|\t$/g, '')).filter(Boolean);
+  const stats = [], effects = [];
+  for (const l of lines.slice(1)) {
+    let m;
+    if (/^Item Level/.test(l) || /^Sell Price/.test(l) || l === 'Crafting Reagent' || l === 'Crafted') continue;
+    else if (/^Binds /.test(l)) out.binding = l;
+    else if (/^Unique/.test(l)) out.unique = l;
+    else if ((m = l.match(/^([\d.]+) - ([\d.]+) Damage\s*Speed ([\d.]+)/))) out.weapon = { damage_min: Number(m[1]), damage_max: Number(m[2]), speed: Number(m[3]) };
+    else if ((m = l.match(/^\(([\d.]+) damage per second\)/))) out.weapon = { ...out.weapon, dps: Number(m[1]) };
+    else if ((m = l.match(/^(\d+) Armor$/))) out.armor = Number(m[1]);
+    else if ((m = l.match(/^Durability \d+ \/ (\d+)/))) out.durability = Number(m[1]);
+    else if ((m = l.match(/^Requires Level (\d+)/))) out.required_level = Number(m[1]);
+    else if ((m = l.match(/^Max Stack: (\d+)/))) out.max_stack = Number(m[1]);
+    else if ((m = l.match(/^Classes: (.+)/))) out.classes = m[1].split(/,\s*/);
+    else if (/^(Equip|Use|Chance on hit):/.test(l)) effects.push(l);
+    else if (/^".*"$/.test(l)) out.description = l.slice(1, -1);
+    else if (/\t/.test(l)) continue; // slot and type: from the client Item table
+    else if (/^Requires /.test(l)) out.requires = [...(out.requires || []), l];
+    else stats.push(l);
+  }
+  if (stats.length) out.stats = stats;
+  if (effects.length) out.effects = effects;
+  if (copper) out.sell_price = copper;
+  return out;
 }
 
 async function fetchProfession(prof, build, icons) {
@@ -176,6 +220,7 @@ async function fetchProfession(prof, build, icons) {
 
   // Items: names, quality and icons from Wowhead; plans also give their required skill and source
   const ids = new Set(recipes.flatMap((r) => [r.creates.item_id, ...r.reagents.map((x) => x.item_id), ...r.plans]));
+  const madeIds = new Set(recipes.map((r) => r.creates.item_id));
   const items = {};
   let done = 0;
   await pool([...ids], async (id) => {
@@ -193,6 +238,7 @@ async function fetchProfession(prof, build, icons) {
       ...(k.slot ? { slot: k.slot } : {}),
       ...(k.type ? { type: k.type } : {}),
       category: k.category,
+      ...(madeIds.has(id) ? parseTooltip(html) : {}),
     };
     if (/^(Plans|Schematic|Pattern|Formula|Recipe|Manual): /.test(t.name)) {
       // The plan's own part of the tooltip ends where the taught item's starts
