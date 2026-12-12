@@ -10,6 +10,7 @@
     <ColourKey v-else-if="bl.key" :kind="bl.key" />
     <Tooltip v-else-if="bl.tooltip" :lines="bl.tooltip" />
     <FilterBar v-else-if="bl.filter" :f="bl.filter" />
+    <GearPicker v-else-if="bl.gear" :g="bl.gear" />
   </template>
 </template>
 
@@ -23,6 +24,7 @@ export default {
     ColourKey: require('./ColourKey.vue'),
     Tooltip: require('./Tooltip.vue'),
     FilterBar: require('./FilterBar.vue'),
+    GearPicker: require('./GearPicker.vue'),
   },
   props: { blocks: { type: Array, required: true } },
 };

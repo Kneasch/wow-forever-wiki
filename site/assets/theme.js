@@ -1,6 +1,7 @@
 // Theme toggle: auto (follow OS) -> light -> dark -> auto. Choice saved in localStorage.
 (function () {
   var root = document.documentElement;
+  root.classList.add('js'); // scripts run: page scripts' controls can hide what they replace (see .gear-panel in wiki.css)
   var order = ['auto', 'light', 'dark'];
   function get() { try { return localStorage.getItem('theme') || 'auto'; } catch (e) { return 'auto'; } }
   function apply(t) {

@@ -787,3 +787,15 @@ a.q-rare, a.q-epic, a.q-uncommon, a.q-legendary { font-weight: 600; }
 .mp-class-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 7rem), 1fr)); gap: 0.25rem 0.5rem; list-style: none; margin: 0.4rem 0 0; padding: 0; font-size: 0.85rem; }
 .mp-class-grid a { display: flex; align-items: center; gap: 0.4rem; }
 .mp-class-grid img { width: 28px; height: 28px; border: 1px solid #777; border-radius: 2px; }
+
+/* ---------- Best in slot gear (src/components/GearPicker.vue, site/assets/gear.js) ----------
+   Without JavaScript every spec and level table is shown; with it (html.js, set by theme.js), only the chosen one. */
+.gear-controls { align-items: center; }
+.gear-controls[hidden] { display: none; }
+.gear-controls .tc-field select { min-width: 8rem; }
+.gear-spec-icon { margin-left: auto; border: 1px solid #555; border-radius: 3px; }
+.gear-classes { font-size: 0.9rem; }
+.js .gear-panel:not(.is-shown) { display: none; }
+.gear-panel h3 { margin-top: 0.5rem; }
+.gear-table td:nth-child(5) { font-size: 0.85rem; }
+.gear-table td:last-child { font-size: 0.85rem; min-width: 16rem; }
