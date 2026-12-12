@@ -1,0 +1,241 @@
+{
+  "topic_id": 2447984,
+  "title": "WoW Forever Class Tuning Incoming - December 15",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
+  "kind": "announcement",
+  "beta": false,
+  "author": "Kaivax",
+  "created_at": "2026-12-12T05:55:21.708Z",
+  "entries": [
+    {
+      "date": "2026-12-11",
+      "post": 1,
+      "intro": [
+        [
+          "With scheduled weekly maintenance next week, we’re looking improve the healing of three classes who have fallen behind in group content at max level."
+        ],
+        [
+          "We’re working on shoring up Warrior performance, especially in PvP situations where several spells are underperforming. With scheduled weekly maintenance next week, we’ll make the following changes."
+        ]
+      ],
+      "sections": [
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Paladin",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Holy Shock base healing (before spell power) increased by 100%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Oath of Light bonus to Holy Shock increased by 74%, making the bonus at max level 600 (was 345). Bonus to Flash of Light increased by 100%, making the bonus at max level 350 (was 175). Oath of Light no longer has a Mana cost."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Infusion of Light no longer has charges and now reduces the cast time of Holy Light by 1 second for the full 15 seconds."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Illumination now refunds 70% of the base mana cost of Flash of Light, Holy Light, Light’s Vigil, or Holy Shock (was a 50% mana refund)."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Light’s Vigil (all ranks) mana cost reduced by 20%."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Priest",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Soul Warding mana discount to Power Word: Shield increased to 60% (was 15%)."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Penance base healing increased by 100%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Power Infusion now also always applies its effect to the Priest as well as the Priest’s target."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Power Word: Shield now receives the benefits of Power Infusion."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Shaman",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Riptide cooldown reduced to 8 seconds (was 12), and its benefit from spell power increased to 20% per tick (was 10%)."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Riptide now has an initial tick on application, and its bonus to Chain Heal is increased to 50% (was 25%)."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Purification now also reduces the cast time of Healing Wave and Chain Heal by 0.1/0.2/0.3/0.4/0.5 seconds."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Tidal Focus mana reduction to healing spells is now 2/4/6/8/10% (was 1/2/3/4/5%)."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Mana Tide Totem mana granted increased by 25%."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "p": [
+                "We’ll confirm in ",
+                {
+                  "text": "the hotfixes update post",
+                  "href": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/"
+                },
+                " once the changes are live."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Warrior",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Arms",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Spearing Strike now generates 15 Rage (was a 15 Rage cost)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Spearing Strike now generates 15 Rage (was a 15 Rage cost)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Spearing Strike now also deals its increased damage against targets that have an active Physical damage Absorb (e.g. Ice Barrier, Mana Shield, Power Word: Shield, or Templar’s Bulwark)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Mortal Strike now deals 150% Weapon damage (Was 100%)."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Fury",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Enrage now provides a 30% chance to deal 2/4/6/8/10% increased Physical damage after being the victim of any damaging attack and a 100% chance to deal 5/10/15/20/25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 seconds."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            {
+                              "text": "Developers’ notes: Enrage from being critically struck is only overwritten by the weaker Enrage if the remaining duration is less than 3 seconds. This is to prevent a situation where a Warrior gets a 25% increase and then immediately overwrites it with a 10% increase.",
+                              "i": true
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Protection",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Iron Will changed to a 3-point talent granting 5/10/15% duration reduction to Fear and Stun effects (was a 5-point talent granting 3/6/9/12/15% duration reduction)."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "p": [
+                "We’ll confirm in ",
+                {
+                  "text": "the hotfixes update post",
+                  "href": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/"
+                },
+                " once the changes are live."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
