@@ -1,7 +1,7 @@
 // Class pages from research/classes/*.json, as JSON page models for src/pages/Doc.vue:
 //   Classes   hub listing every class (research/classes/index.json); classes without a research file are not written yet
 //   <Class>   e.g. Warlock: every ability by the level it is first learned, with talent abilities marked,
-//             the talent abilities by tree, and what Forever changed
+//             the talent abilities by tree, best in slot gear by spec and level (src/data/gear.js), and what Forever changed
 // Spell data comes from scripts/fetch-classes.js (Wowhead Forever tooltip API) plus hand-written fields
 // (tab, talent row, notes). See research/classes/README.md.
 const fs = require('fs');
@@ -10,6 +10,7 @@ const { json, ROOT } = require('./research');
 const { wowhead, plural } = require('../lib/wiki');
 const D = require('../lib/doc');
 const { patchSection } = require('./patch-notes');
+const { gearSection } = require('./gear');
 
 const Doc = () => require('../pages/Doc.vue');
 const iconExists = (name) => !!name && fs.existsSync(path.join(ROOT, 'site', 'assets', 'icons', name + '.jpg'));
@@ -42,6 +43,7 @@ function classPage(c, idx) {
   return {
     title: C,
     component: Doc(),
+    scripts: ['/assets/gear.js'],
     props: {
       title: C, tab: 'Class', toc: true,
       infobox: {
@@ -58,6 +60,7 @@ function classPage(c, idx) {
       intro: [
         { p: [D.b(C), ' is a ', D.link('Classes', null, 'class'), ` in WoW Forever. ${c.summary}`] },
         { p: ['This page is a simple overview of the abilities a ', C, ' gets and the level each is first available at. Abilities that come from the talent trees rather than a class trainer are marked ', D.b('Talent'), '.'] },
+        { p: ['The ', D.link(C, null, 'Best in slot gear', 'Best_in_slot_gear'), ' section lists the best gear for each spec every five levels, with where each item drops or how it is made.'] },
       ],
       sections: [
         D.section('Abilities_by_level', 'Abilities by level', [
@@ -84,6 +87,7 @@ function classPage(c, idx) {
           (c.passive_talents || []).length && { p: ['Passive talents are not abilities and are left out of the tables, apart from these new ones:'] },
           (c.passive_talents || []).length && { ul: c.passive_talents.map((t) => [...spellSegs(t), ` (${t.tree}, ${ROW_WORD(t.row)}, level ${t.level}): ${t.note}`]) },
         ]),
+        gearSection(C),
         changes.length && D.section('Changes', 'Changes in Forever', [{ ul: changes.map((x) => [x]) }]),
         patchSection(C),
         D.section('Research_notes', 'Research notes', [
@@ -102,7 +106,7 @@ function hub(index, written) {
     component: Doc(),
     props: {
       title: 'Classes', tab: 'Guide',
-      intro: [{ p: [D.b('Classes'), ' decide which abilities, armour and roles a character has. WoW Forever has the nine classes of Classic. Each class page lists its abilities by the level they are learned, with the ones that come from talents marked.'] }, { p: ['To plan a build, use the ', D.link('Talent calculator'), '.'] }],
+      intro: [{ p: [D.b('Classes'), ' decide which abilities, armour and roles a character has. WoW Forever has the nine classes of Classic. Each class page lists its abilities by the level they are learned, with the ones that come from talents marked, and the best in slot gear for each spec every five levels.'] }, { p: ['To plan a build, use the ', D.link('Talent calculator'), '.'] }],
       sections: [D.section('List', 'List of classes', [
         D.table(['Class', 'Role', 'Summary'], index.classes.map((x) => [
           D.cell([...iconSeg(x.icon), ...(written.has(x.name) ? [D.link(x.name)] : [x.name, ' ', D.unknown('(page not written yet)')])]),

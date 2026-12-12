@@ -1,7 +1,7 @@
 # WoW Forever Wiki
 
 A static wiki generated from JSON research data with Vue. Every page is rendered to plain HTML at build time; readers get
-only two small scripts: the theme toggle and search (`site/assets/search.js`), plus the Talent calculator's own script on that page. The generated pages are not committed: GitHub Actions builds them.
+only two small scripts: the theme toggle and search (`site/assets/search.js`), plus the Talent calculator's own script on that page and the gear picker (`site/assets/gear.js`) on class pages. The generated pages are not committed: GitHub Actions builds them.
 
 ```
 research/               the wiki's data: dungeon research, professions, camping, zone maps, patch notes (JSON)
@@ -104,6 +104,13 @@ Class pages (the Classes hub and a page per class) are generated from `research/
 class page lists every ability at the level it is first learned and marks the ones that come from talents.
 `scripts/fetch-classes.js` refreshes the spell data from the Wowhead Forever tooltip API. All nine classes are done.
 See [research/classes/README.md](research/classes/README.md).
+
+Each class page also has a **Best in slot gear** section: Class, Spec and Level drop-downs (levels 15 to 60 in steps of
+five) that show the best gear for that spec and level, slot by slot, with where each item drops or how it is made.
+`src/data/gear.js` works the lists out from the wiki's own item data (dungeon drops and Blacksmithing items), scoring
+each item with the spec's stat weights in `research/gear/specs.json`. Every spec and level is rendered into the page as
+a table; `site/assets/gear.js` shows the drop-downs and the chosen table, and keeps the choice in the URL
+(`/w/Mage?spec=frost&level=30#Best_in_slot_gear`). See [research/gear/README.md](research/gear/README.md).
 
 ## Talent calculator
 

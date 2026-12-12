@@ -25,6 +25,7 @@
 //                                           filter buttons for a page script (site/assets/filters.js): each option
 //                                           shows the table rows whose data-<name> holds one of the words in match
 //                                           (empty match: every row); sub indents an option under the one before
+//   { gear: {...} }                         best in slot gear picker (src/data/gear.js, src/components/GearPicker.vue)
 //   { map: zoneMap(...) }                   zone map with pins (src/lib/maps.js)
 //   { key: 'skill' | 'rarity' }             colour keys
 //   { tooltip: [line] }                     item tooltip (src/components/Tooltip.vue)

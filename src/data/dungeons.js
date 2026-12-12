@@ -280,4 +280,4 @@ function pages() {
   return all.flatMap((d) => [dungeonPage(d), ...d.bosses.map((b) => bossPage(d, b)), ...d.items.map(itemPage)]);
 }
 
-module.exports = { pages };
+module.exports = { pages, normalize, rateOf, rateText };
