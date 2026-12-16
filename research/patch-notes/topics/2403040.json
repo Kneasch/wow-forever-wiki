@@ -1,12 +1,557 @@
 {
   "topic_id": 2403040,
-  "title": "WoW: Forever Hotfixes - December 14, 2026",
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040",
+  "title": "WoW: Forever Hotfixes - December 15, 2026",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040",
   "kind": "hotfixes",
   "beta": false,
   "author": "Kaivax",
   "created_at": "2026-11-06T02:34:10.142Z",
   "entries": [
+    {
+      "date": "2026-12-15",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Developers’ notes: We previewed the following class changes on Friday, December 11, as an effort to improve the healing of three classes who have fallen behind in group content, as well as a pass on Warriors in PvP situations where several abilities were underperforming.",
+                      "i": true
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Paladin",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Holy Shock base healing before spell power increased by 100%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Oath of Light bonus to Holy Shock increased by 74%."
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            {
+                              "text": "Developers’ notes: This makes the bonus at max level 600 (was 345).",
+                              "i": true
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Bonus to Flash of Light increased by 100%."
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            {
+                              "text": "Developers’ notes: This makes the bonus at max level 350 (was 175).",
+                              "i": true
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Oath of Light no longer has a Mana cost."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Infusion of Light no longer has charges and now decreases the cast time of Holy Light by 1 second for the full 15 seconds."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Illumination: Percentage of base mana cost refunded by this talent increased to 70% (was 50%)."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Light’s Vigil (all ranks) mana cost reduced by 20%."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Priest",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Soul Warding: The Mana discount to Power Word: Shield from this talent has been increased to 60% (was 15%)."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Penance: Base points of healing from this spell have been increased by 100%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Power Infusion: This talent now also always applies its effect to the Priest as well as the Priest s target."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Power Word: Shield: This ability now benefits from Power Infusion."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Shaman",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Riptide cooldown reduced to 8 seconds (was 12). Benefit from spell power increased to 20% per tick (was 10%)."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Riptide now has an initial tick on application."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Riptide’s bonus to Chain Heal is increased to 50% (was 25%)."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Purification now also reduces the cast time of Healing Wave and Chain Heal by 0.1/0.2/0.3/0.4/0.5 seconds."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Tidal Focus now reduces the mana cost of healing spells by 2/4/6/8/10% (was 1/2/3/4/5%)."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Mana Tide Totem (all ranks) now grants 25% increased Mana."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Warrior",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Arms",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Spearing Strike now generates 15 Rage (was a cost of 15 Rage)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Spearing Strike now has a 15 second cooldown (was 20 seconds)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Spearing Strike now also deals its increased damage against targets that have an active Physical damage Absorb (e.g. Ice Barrier, Mana Shield, Power Word: Shield, and Templar’s Bulwark)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Mortal Strike now deals 150% Weapon damage (Was 100%)."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Fury",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Enrage now gives you a 30% chance to deal 2/4/6/8/10% increased Physical damage after being the victim of any damaging attack and a 100% chance to deal 5/10/15/20/25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 seconds."
+                          ],
+                          "items": [
+                            {
+                              "runs": [
+                                {
+                                  "text": "Developers’ notes: Enrage from being critically struck is only overwritten by the weaker Enrage if the remaining duration is less than 3 seconds. This is to prevent a situation where a Warrior gets a 25% increase and then immediately overwrites it with a 10% increase.",
+                                  "i": true
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Protection",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Iron Will changed to a 3-point talent granting 5/10/15% duration reduction to Fear and Stun effects (was a 5-point talent granting 3/6/9/12/15% duration reduction)."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dungeons and Raids",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Shaper’s Terrace",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Snowtalon, Cinder, Bolt, and Vitrix in the Shaper’s Terrace dungeon now drop Tarnished Undermine Reals when defeated."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "The Barrow Deeps",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "All non-encounter enemies’ health reduced by 15%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Increased the minimum range of the Deathvenom Crawler’s Poison Charge spell to 8 yards."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Chillhowl",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Stalagmite Upheaval’s single target damage reduced by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Stalagmite Upheaval’s AOE target damage reduced by 10%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Khalith the Dreadspinner",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Ruinous Blight initial damage inflicted reduced by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Ruinous Blight periodic damage inflicted reduced by 15%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fixed an issue that caused Coiled Gallows to behave strangely if the player broke out of Paralyzing Venom and then quickly moved very far away from Khalith before Coiled Gallows was cast."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Elder Tangleclaw",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Flame Nova damage reduced by 9%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fixed an issue that could cause Elder Tangleclaw to unintentionally reset during the encounter."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Well of Sorrow",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Power Overwhelming periodic damage reduced by 10%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Del’lynar Songwood",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fixed an issue that would prevent Del’lynar from ending his encounter as intended."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Hyjal Summit",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "All non-encounter enemies health reduced by 15%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Fixed an issue that would sometimes cause Jereman to despawn after an end wing boss is defeated."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Bandalar",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Thorns Aura damage reduced by 15%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Kathris the Haunted",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Fragmented Soul health reduced by 20%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Ancient of Decay",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Mycosis periodic damage reduced by 33%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Gharalis",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Boiling Scream periodic damage reduced by 20%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Anara Chillwind",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Lunar Mark now affects 4 targets (was 5)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Lunar Mark damage reduced by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Lunar Bombardment damage reduced by 15%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "The Wild King",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Wild Spirits health reduced by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Dreamfall periodic damage reduced by 15%."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Enemies",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Silverpine Forest - Enemies in Beren’s Peril now respawn more slowly."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed a bug that prevented Rock Sentinel Slicer, Matron’s Call, and Spirit of Eskhandar’s 4-piece bonuses from activating."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "The Hyjal Summit raid quest “The Wild King Must Die” now has a quest reward for completion. Players who already completed this quest may speak with the Lost and Found vendor Rix Xizzix in Booty Bay to collect the reward."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "post": 1,
