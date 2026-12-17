@@ -1,12 +1,1285 @@
 {
   "topic_id": 2403040,
-  "title": "WoW: Forever Hotfixes - December 15, 2026",
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040",
+  "title": "WoW: Forever Hotfixes - December 16, 2026",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040",
   "kind": "hotfixes",
   "beta": false,
   "author": "Kaivax",
   "created_at": "2026-11-06T02:34:10.142Z",
   "entries": [
+    {
+      "date": "2026-12-16",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Warrior",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed an issue with the Fury Warrior Enrage talent not granting the correct damage increase from the Warrior being hit with a critical strike."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dungeons and Raids",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "The Barrow Deeps",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "All non-encounter enemies’ health reduced by 15% and melee damage reduced by 10%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Crystal Revenants are now immune to crowd control."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Crystal Revenants’ spell impacts should now be scaled much smaller."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Blackmaw Totemics’ Fire Nova damage reduced by 45%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Legashi Satyrs now deal less damage while subjugated."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Hungering Felhounds are no longer able to be Subjugated or Feared."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Chillhowl",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Health reduced by 14%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Melee damage reduced by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Stalagmite Upheaval’s single target damage reduced by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Stalagmite Upheaval’s area target damage reduced by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Blizzard’s damage reduced by 20%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Khalith",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Health of Khalith the Dreadspinner reduced by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Movement speed of Khalith the Dreadspinner reduced."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Health of Broodweaver Arrax reduced by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Ruinous Blight initial damage reduced by 15%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Melee damage of Broodweaver Arrax reduced by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Periodic damage of Ruinous Blight reduced by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Dreadful Pierce damage reduced by 30%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Amethrax",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Redued the health of Amethrax by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced Amethrax’s melee damage by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Jagged Wounds duration lasts 15 seconds (was 20)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Unstable Amethyst Periodic Damage reduced by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Crystal Breaker damage reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Geode Pulse damage reduced by 25%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Elder Tangleclaw",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Reduced the health of the totems by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the health of Crushing Waters by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced Elder Tangleclaw’s health by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced Elder Tangleclaw’s melee damage by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Chain Lightning by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Crushing Waters by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the Raging Rumblers’ melee damage by 20%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Well of Sorrow",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Increased the Well of Sorrow enrage timer by 60 seconds."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the health of Corrupted Tears by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage inflicted by Merciless Flood by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage inflicted by Power Overwhelming by 25%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Ravus and Darlissa",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Reduced the health of both Ravus and Darlissa by 40%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the melee damage of both Ravus and Darlissa by 40%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Ravish by 35%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Passion Nova by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Out With a Bang by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the health buff of charmed players by 25%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Del’lynar Songwood",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Reduced the damage of Ruinic Tempest by 33%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Runic Tempest now waits an additional 1.5 seconds before it beings to pulse damage."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the impact damage of Arcane Orb by 33%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Increased the amount of time before Del’lynar begins his Inexorable Advance after choosing a wall to teleport to."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the health of Del’lynar Songwood by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced Del’lynar’s melee mod by 20%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Sonya Darkhallow",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Sonya Darkhallow health reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Sonya Darkhallow melee damage reduced by 15%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Avatar of Vengeance health reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Avatar of Vengeance melee damage reduced by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fan of Knives recast time increased by 5 seconds."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fan of Knives initial damage reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fan of Knives periodic damage reduced by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fan of Knives radius reduced."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Deepening Shadows damage reduced by 50%."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Hyjal Summit",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "All non-encounter enemies’ health reduced by 15% and melee damage reduced by 10%."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Bandalar",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Reduced the melee damage of Bandalar of 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Bandalar’s Thorns Aura by 40%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Heaven’s Wrath by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Wild Slash by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the melee damage of the summoned Treants by 20%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Time-Lost Battalion",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Vaelorian Health reduced by 40%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Vaelorian Melee damage reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Basaltus Health reduced by 40%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Basaltus Melee damage reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Astraea Health reduced by 40%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Astraea Melee damage reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Prismatic Aegis Absorb reduced by 40%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Chaotic Attack damage reduced by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Chaotic Attack Splash damage radius reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fel Kindling Targets reduced to 5 (was 6)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Prismatic Aegis damage reduced by 15%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Phasic Rend damage reduced by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Boulder Toss damage reduced by 60%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Druid of the Claw melee damage reduced by 50%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Druid of the Claw health reduced by 20%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Old Gloomlurker",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Reduced the melee damage of Old Gloomurker by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Gruesome Wail by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Mournful Blow by 40%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the health of Mist-Forgotten Horrors by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Increased the periodic of Writhing Agony to 3 seconds (was 2)."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Kathris",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Health reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Haunt recast time increased by 15 seconds."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Tortured Mind damage reduced by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Tortured Mind now hits 5 targets (was 7)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Shriek recast time increased by 5 seconds."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Shrouding Bolt recast time increased by 5 seconds."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Shrouding Bolt now lasts 15 seconds (was 25)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Fragmented Soul health reduced by 80%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Elder Minderel",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Encounter creatures will now teleport to the player when they get stuck."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Ala’ro’s health reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Elder Minderel’s health reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Elder Minderel’s melee damage reduced by 12%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Prismatic Afflictions recast time increased by 15 seconds."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Moonfire’s periodic damage reduced by 35%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Moonfire’s initial damage reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Enfeeble’s damage reduced by 35%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Wither now affects 4 targets (was 5)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Bloom now affects 4 targets (was 5)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Cyclones recast time increased by 20 seconds."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Huntress Glaives damage reduced per jump, and now jumps to 2 targets (was 4)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Huntress Sylandris and Aelandra melee damage and health reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Lucent Beam periodic damage reduced by 40%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Lucent Beam initial damage increased by 15%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Lucent Beam recast time increased by 15 seconds."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Blackthorne Sentinel damage reduced by 40%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Druid of the Claw health reduced by 40%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Council of Thorns",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Boss health reduced by 15%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Treant health reduced by 50%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Force of Nature recast time increased by 10 seconds."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Hurricane recast time increased by 15 seconds."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Hurricane periodic damage reduced by 40%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Hurricane now ticks every 3 seconds."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Hurricane’s slowing effect has been reduced by 50%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Dire Cat Form now reduces damage done by 50%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Rake now ticks every 3 seconds."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Maul damage reduced by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Starsurge damage reduced by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Lady Starsong’s Astral Influence, Starsurge, and Arcane Wrath are no longer able to be avoided by breaking line of sight."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Damage of Mass Insect Swarm reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Number of targets for Mass Insect Swarm reduced to 5 (was 10)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the magnitude of Empowering Roar by 50%. It now increases damage done by 5% (from 10%)."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Ancient of Decay",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Reduced the health of the Ancient of Decay by 35%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the melee damage of Ancient of Decay by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Mycosis by 40%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Halved the rate at which Ancient of Decay summons exploding mushrooms."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Spore Explosion by 60%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Spore Explosion now has a 3 second cooldown on dealing damage, so that damage from multiple mushrooms can’t overlap."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Sylvestris Dusksong",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Reduced the health of Sylvestris Dusksong and Stormwraith by 30% each."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Ricochet by 40%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Shoot by 40%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage by Storm Leap by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Increased the duration of Ruination to 15 seconds (was 10)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the number of targets for Ruination to 5 (was 8)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Ruination is now recast every 30-35 seconds."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Gharalis",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Reduced the melee damage of Gharalis by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the periodic damage of Boiling Scream by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the initial damage of Boiling Scream by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reeking Miasma now deals damage every 2 seconds (was every 1.5 seconds)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the initial damage of Vicious Bite by 40%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the periodic damage of Vicious Bite by 50%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Kathris in this encounter by 25%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Anara Chillwind",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Anara Chillwind melee damage reduced by 15%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Anara Chillwind health reduced by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Lunar Mark now hits 3 targets (was 6)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Lunar Fire damage reduced by 13%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Lunar Venting damage reduced by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Lunar Expulsion damage reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Lunar Expulsion radius reduced by 10 yards (was 20 yards)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Starfall damage reduced by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Lunar Bombardment damage reduced by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Umbral Expulsion damage reduced by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Umbral Expulsion radius reduced by 10 yards (was 20 yards)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Umbral Mark damage reduced by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Singularity now ticks every second (was every 0.5 seconds)."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Tracker Stillwind",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Tracker Stillwind melee damage reduced by 15%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Tracker Stillwind’s health reduced by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Tracker Stillwind can no longer Thrash."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Tracker Stillwind no longer casts Biting Chill."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Serrated Barb recast time increased by 15 seconds."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Serrated Barb initial cast increased by 5 seconds."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Serrated Barb initial damage reduced by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Serrated Barb periodic damage reduced by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Serrated Barb now hits 5 targets (was 6)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Multi-Shot damage reduced by 30%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Nythus",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Reduced Nythus’ health by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced Nythus’ melee damage by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Rootbound Agony by 40%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Emerald Lightning by 40%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the health of Crushing Brambles by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Crushing Brambles by 10%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the cast time of Crushing Embrace to 25 seconds (was 20 seconds)."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Nythus the Dreambound’s Crushing Brambles can no longer be stunned."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "The Wild King",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Reduced the health of the Wild King by 60%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the melee damage of the Wild King by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Dreamfall by 60%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the initial damage of Dire Laceration by 35%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the periodic damage of Dire Laceration by 40%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the health of Silken Tombs by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of Malignancy by 20%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the health of Wild Spirits by 25%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the damage of the Wild Spirit’s “Detonate” by 50%."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Onyxia",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Reduced Onyxia’s health by 33%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the health of Onyxian Lair Guards by 30%."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Reduced the health of Onyxian Whelps by 30%."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Snowballs no longer trigger other effects, except holiday cheer."
+                  ]
+                },
+                {
+                  "runs": [
+                    "Hyjal Berries can now drop from Hyjal Bears and local Deadwood Furbolgs."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quests",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Western Plaguelands - Fixed a variety of issues with the quest “In Dreams”."
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Taelan should despawn immediately upon completion, making him available to others sooner."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Tirion should despawn approximately 1 minute after completion, alleviating the most common disruption of this sequence."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "The quest can now also be turned into Tirion in Eastern Plaguelands, should he be unavailable in Western Plaguelands."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Tirion’s map-marker now reliably appears where he ends the event."
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Developers’ notes: This is an iconic questline that has historically had issues. We have not changed the event, its story, or its difficulty. Rather, these updates are to ensure it works consistently.",
+                          "i": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "post": 1,
@@ -6996,7 +8269,7 @@
     },
     {
       "date": "2026-11-09",
-      "post": 1,
+      "post": 5,
       "intro": [],
       "sections": [
         {
@@ -7570,7 +8843,7 @@
     },
     {
       "date": "2026-11-06",
-      "post": 1,
+      "post": 4,
       "intro": [],
       "sections": [
         {
