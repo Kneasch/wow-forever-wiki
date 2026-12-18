@@ -6,7 +6,7 @@ const fs = require('fs');
 const path = require('path');
 const { ROOT, json, dungeonFiles } = require('./research');
 const { MAPS } = require('../lib/maps');
-const { plural, pageHref } = require('../lib/wiki');
+const { plural } = require('../lib/wiki');
 const talents = require('./talents');
 const patchNotes = require('./patch-notes');
 
@@ -104,10 +104,12 @@ function pages() {
     { value: String(maps.length), label: 'maps' },
   ];
 
+  const classIndex = json('classes/index.json').classes;
+
   // Portal tiles under the banner. `href` for anchors on this page, `to` for wiki pages.
   const portals = [
     { label: 'Dungeons', href: '#Dungeons', icon: iconSrc('inv_banner_01'), note: `${dungeons.length} instances` },
-    { label: 'Bosses', href: '#Dungeons', icon: iconSrc('spell_shadow_evileye'), note: `${bossNames.size} bosses` },
+    { label: 'Classes', to: 'Classes', icon: iconSrc('classicon_warrior'), note: `${classIndex.length} classes & talents` },
     { label: 'Professions', to: 'Professions', icon: iconSrc('trade_blacksmithing'), note: `${allProfs.length} professions` },
     { label: 'Zones', to: 'Zones', icon: iconSrc('ability_mount_whitedirewolf'), note: `${maps.length} maps` },
     { label: 'Mining', to: 'Mining', icon: iconSrc('trade_mining'), note: 'Veins & smelting' },
@@ -121,7 +123,6 @@ function pages() {
   const nodeZones = new Set(writtenProfs.flatMap((p) => json(`professions/${p.file}`).nodes || []).map((n) => n.zone_id));
   const questRegions = json('quests/index.json').regions.flatMap((r) => r.zones);
   const questZones = { done: questRegions.filter((z) => z.file).length, total: questRegions.length };
-  const classIndex = json('classes/index.json').classes;
   const areaMaps = maps.filter((z) => z.kind !== 'continent');
   const progress = [
     { label: 'Dungeon loot', done: research.filter((d) => d.bosses.length && (d.items || []).length).length, total: research.length },
@@ -139,8 +140,8 @@ function pages() {
     races: ridingSrc.races.map((x) => ({ race: x.race, family: x.family, zone: x.zone, linked: maps.some((z) => z.name === x.zone) })),
   };
 
-  // Talent calculator: a link per class, straight to that class's trees
-  const talentClasses = classIndex.map((c) => ({ name: c.name, icon: iconSrc(c.icon), href: `${pageHref(talents.TITLE)}?class=${c.name.toLowerCase()}` }));
+  // Classes: a link per class to its page, which has the class's own talent calculator; classes without a page are greyed
+  const talentClasses = classIndex.map((c) => ({ name: c.name, icon: iconSrc(c.icon), written: !!c.file }));
 
   return [
     {

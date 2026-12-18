@@ -72,7 +72,7 @@
                   <span class="mp-meta">{{ p.done }}/{{ p.total }}</span>
                 </li>
               </ul>
-              <p>Written professions: <template v-for="(n, i) in writtenProfs" :key="n"><template v-if="i">, </template><WikiLink :to="n" /></template>. Classes, quests, reputation and raids are still to come.</p>
+              <p>Written professions: <template v-for="(n, i) in writtenProfs" :key="n"><template v-if="i">, </template><WikiLink :to="n" /></template>. Reputation and raids are still to come.</p>
             </div>
           </section>
         </div>
@@ -91,14 +91,17 @@
             </div>
           </section>
 
-          <section class="mp-box" aria-labelledby="Talent_calculator">
-            <h2 id="Talent_calculator" class="mp-box-head">Talent calculator</h2>
+          <section class="mp-box" aria-labelledby="Classes">
+            <h2 id="Classes" class="mp-box-head">Classes &amp; talents</h2>
             <div class="mp-box-body">
-              <p>Plan your talents with the Forever talent trees: pick a class and your level, spend your points and share the build.</p>
+              <p>Every class has a page with its abilities by level, best in slot gear and its own talent calculator: pick your level, spend your points and share the build.</p>
               <ul class="mp-class-grid">
-                <li v-for="c in talentClasses" :key="c.name"><a :href="c.href"><img v-if="c.icon" :src="c.icon" alt="" width="28" height="28">{{ c.name }}</a></li>
+                <li v-for="c in talentClasses" :key="c.name" :class="{ 'mp-unwritten': !c.written }">
+                  <WikiLink v-if="c.written" :to="c.name"><img v-if="c.icon" :src="c.icon" alt="" width="28" height="28">{{ c.name }}</WikiLink>
+                  <span v-else :title="`${c.name}: not written yet`"><img v-if="c.icon" :src="c.icon" alt="" width="28" height="28">{{ c.name }}</span>
+                </li>
               </ul>
-              <p class="mp-more"><WikiLink :to="talentTitle">Open the talent calculator…</WikiLink></p>
+              <p class="mp-more"><WikiLink to="Classes">All classes…</WikiLink> · <WikiLink :to="talentTitle">Talent calculator…</WikiLink></p>
             </div>
           </section>
 

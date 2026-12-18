@@ -1,10 +1,12 @@
-// Talent calculator (/w/Talent_calculator), in the browser. The page has every class's trees as static HTML
-// (src/pages/TalentCalculator.vue); this script shows the chosen class and keeps the points.
+// Talent calculator (/w/Talent_calculator and each class page), in the browser. The page has the trees as static HTML
+// (src/components/TalentCalc.vue); this script shows the chosen class and keeps the points.
 //   - class drop-down (with class icons) and level select; one point at the first talent level and one per level after
 //   - click a talent to add a point; right-click, Shift-click, Backspace/Delete or "Remove points" mode to take one off
 //   - row N of a tree needs 5 x (N - 1) points in that tree; a talent with a prerequisite needs it at full rank
 //   - the build is kept in the URL: ?class=mage&level=60#<tree>-<tree>-<tree>, each tree its talents' ranks as digits
 //     in reading order, trailing zeros dropped (e.g. #2305-0-05)
+//   - on a class page (data-tc-single: one class, no drop-down) the build is kept in ?talents=2305-0-05&talent-level=40
+//     instead, so the page's own #section links and the gear picker's ?spec=&level= are left alone
 (function () {
   var root = document.querySelector('[data-talent-calc]');
   if (!root) return;
@@ -15,6 +17,8 @@
   var MAX_LEVEL = Number(levelSelect.options[0].value);
   var tooltip = root.querySelector('[data-tc-tooltip]');
   var removeMode = root.querySelector('[data-tc-remove-mode]');
+  var single = root.hasAttribute('data-tc-single');
+  var BUILD = /^[0-9-]+$/;
 
   // Classes from the page: { id, name, icon, el, trees: [{ name, el, talents: [{ el, row, max, requires, ... }] }] }
   var classes = [].map.call(root.querySelectorAll('.tc-class'), function (el) {
@@ -117,16 +121,24 @@
   }
   function writeUrl() {
     var build = buildString(current);
+    if (single) {
+      var u = new URL(location.href);
+      if (build) u.searchParams.set('talents', build); else u.searchParams.delete('talents');
+      if (level !== MAX_LEVEL) u.searchParams.set('talent-level', level); else u.searchParams.delete('talent-level');
+      try { history.replaceState(null, '', u.pathname + u.search + u.hash); } catch (e) {}
+      return;
+    }
     var url = location.pathname + '?class=' + current.id + (level !== MAX_LEVEL ? '&level=' + level : '') + (build ? '#' + build : '');
     try { history.replaceState(null, '', url); } catch (e) {}
   }
   function readUrl() {
     var params = new URLSearchParams(location.search);
-    var c = byId[(params.get('class') || '').toLowerCase()];
+    var build = single ? params.get('talents') || '' : location.hash.replace(/^#/, '');
+    var c = !single && byId[(params.get('class') || '').toLowerCase()];
     if (c) current = c;
-    var l = Number(params.get('level'));
+    var l = Number(params.get(single ? 'talent-level' : 'level'));
     if (l >= MIN_LEVEL && l <= MAX_LEVEL) level = Math.floor(l);
-    loadBuild(current, location.hash.replace(/^#/, ''));
+    loadBuild(current, BUILD.test(build) ? build : '');
   }
 
   // ---------- Drawing ----------
@@ -154,6 +166,7 @@
   }
 
   function renderClassButton() {
+    if (!listEl) return;
     root.querySelector('[data-tc-class-icon]').src = current.icon;
     root.querySelector('[data-tc-class-name]').textContent = current.name;
     [].forEach.call(listEl.children, function (li) {
@@ -280,7 +293,7 @@
   var selectEl = root.querySelector('[data-tc-class]');
   var button = root.querySelector('[data-tc-class-button]');
   var listEl = root.querySelector('[data-tc-class-list]');
-  var options = [].slice.call(listEl.children);
+  var options = listEl ? [].slice.call(listEl.children) : [];
   var active = 0;
 
   function setActive(i) {
@@ -310,41 +323,44 @@
     }
     closeList(true);
   }
-  button.addEventListener('click', function () { if (listEl.hidden) openList(); else closeList(false); });
-  button.addEventListener('keydown', function (e) {
-    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); openList(); }
-  });
-  listEl.addEventListener('click', function (e) {
-    var li = e.target.closest('[role="option"]');
-    if (li) choose(li.getAttribute('data-value'));
-  });
-  listEl.addEventListener('mousemove', function (e) {
-    var li = e.target.closest('[role="option"]');
-    if (li && options.indexOf(li) !== active) setActive(options.indexOf(li));
-  });
-  listEl.addEventListener('keydown', function (e) {
-    if (e.key === 'ArrowDown') setActive(active + 1);
-    else if (e.key === 'ArrowUp') setActive(active - 1);
-    else if (e.key === 'Home') setActive(0);
-    else if (e.key === 'End') setActive(options.length - 1);
-    else if (e.key === 'Enter' || e.key === ' ') choose(options[active].getAttribute('data-value'));
-    else if (e.key === 'Escape') closeList(true);
-    else if (e.key === 'Tab') { closeList(false); return; }
-    else if (/^[a-z]$/i.test(e.key)) {
-      // Type a letter to jump to the next class starting with it
-      for (var k = 1; k <= options.length; k++) {
-        var j = (active + k) % options.length;
-        if (options[j].textContent.trim().charAt(0).toLowerCase() === e.key.toLowerCase()) { setActive(j); break; }
-      }
-    } else return;
-    e.preventDefault();
-  });
-  document.addEventListener('click', function (e) {
-    if (!listEl.hidden && !selectEl.contains(e.target)) closeList(false);
-  });
+  if (listEl) {
+    button.addEventListener('click', function () { if (listEl.hidden) openList(); else closeList(false); });
+    button.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); openList(); }
+    });
+    listEl.addEventListener('click', function (e) {
+      var li = e.target.closest('[role="option"]');
+      if (li) choose(li.getAttribute('data-value'));
+    });
+    listEl.addEventListener('mousemove', function (e) {
+      var li = e.target.closest('[role="option"]');
+      if (li && options.indexOf(li) !== active) setActive(options.indexOf(li));
+    });
+    listEl.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown') setActive(active + 1);
+      else if (e.key === 'ArrowUp') setActive(active - 1);
+      else if (e.key === 'Home') setActive(0);
+      else if (e.key === 'End') setActive(options.length - 1);
+      else if (e.key === 'Enter' || e.key === ' ') choose(options[active].getAttribute('data-value'));
+      else if (e.key === 'Escape') closeList(true);
+      else if (e.key === 'Tab') { closeList(false); return; }
+      else if (/^[a-z]$/i.test(e.key)) {
+        // Type a letter to jump to the next class starting with it
+        for (var k = 1; k <= options.length; k++) {
+          var j = (active + k) % options.length;
+          if (options[j].textContent.trim().charAt(0).toLowerCase() === e.key.toLowerCase()) { setActive(j); break; }
+        }
+      } else return;
+      e.preventDefault();
+    });
+    document.addEventListener('click', function (e) {
+      if (!listEl.hidden && !selectEl.contains(e.target)) closeList(false);
+    });
+  }
 
   readUrl();
   trim();
   render();
-  window.addEventListener('hashchange', function () { readUrl(); trim(); render(); });
+  // On the calculator page the build is the URL's #hash; a class page's hash is a section link
+  if (!single) window.addEventListener('hashchange', function () { readUrl(); trim(); render(); });
 })();

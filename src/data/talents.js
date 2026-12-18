@@ -2,6 +2,7 @@
 // Every class's three trees are rendered into the page as static HTML, one class shown at a time; the page script
 // site/assets/talents.js does the rest in the browser: choosing a class and level, spending and refunding points,
 // the tooltips and the shareable URL (?class=mage&level=60#build).
+// Each class page (src/data/classes.js) shows the same calculator for its own class only, from calcFor().
 const fs = require('fs');
 const path = require('path');
 const { ROOT, json } = require('./research');
@@ -47,16 +48,28 @@ function classTrees(entry) {
   };
 }
 
+// The levels in the calculator's Level select, highest first
+function levels() {
+  const out = [];
+  for (let l = MAX_LEVEL; l >= MIN_LEVEL; l--) out.push(l);
+  return out;
+}
+
+// The calculator for one class, as props for src/components/TalentCalc.vue (null when the class has no talent data).
+// Class pages show it with `single`.
+function calcFor(entry) {
+  const trees = classTrees(entry);
+  return trees && { classes: [trees], levels: levels(), minLevel: MIN_LEVEL };
+}
+
 function pages() {
   const classes = json('classes/index.json').classes.map(classTrees).filter(Boolean);
-  const levels = [];
-  for (let l = MAX_LEVEL; l >= MIN_LEVEL; l--) levels.push(l);
   return [{
     title: TITLE,
     component: require('../pages/TalentCalculator.vue'),
-    props: { title: TITLE, tab: 'Tool', classes, levels, minLevel: MIN_LEVEL },
+    props: { title: TITLE, tab: 'Tool', classes, levels: levels(), minLevel: MIN_LEVEL },
     scripts: ['/assets/talents.js'],
   }];
 }
 
-module.exports = { pages, TITLE };
+module.exports = { pages, TITLE, calcFor, MIN_LEVEL, MAX_LEVEL };
