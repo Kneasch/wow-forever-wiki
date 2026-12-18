@@ -1,7 +1,7 @@
 # WoW Forever Wiki
 
 A static wiki generated from JSON research data with Vue. Every page is rendered to plain HTML at build time; readers get
-only two small scripts: the theme toggle and search (`site/assets/search.js`), plus the Talent calculator's own script on that page and the gear picker (`site/assets/gear.js`) on class pages. The generated pages are not committed: GitHub Actions builds them.
+only two small scripts: the theme toggle and search (`site/assets/search.js`), plus the talent calculator (`site/assets/talents.js`) on the Talent calculator and class pages and the gear picker (`site/assets/gear.js`) on class pages. The generated pages are not committed: GitHub Actions builds them.
 
 ```
 research/               the wiki's data: dungeon research, professions, camping, zone maps, patch notes (JSON)
@@ -101,7 +101,10 @@ Wowhead Forever tooltip API; the rules, notes and sources in the file are hand-w
 ## Classes
 
 Class pages (the Classes hub and a page per class) are generated from `research/classes/` by `src/data/classes.js`. Each
-class page lists every ability at the level it is first learned and marks the ones that come from talents.
+class page is laid out like the main page (`src/pages/ClassPage.vue`): a banner with the class's numbers, a row of tiles
+that jump to each section, then boxed sections (`src/components/ClassBox.vue`): an overview, the class's own talent
+calculator, every ability at the level it is first learned (marking the ones that come from talents), the talent
+abilities, best in slot gear, changes in Forever, patch changes and research notes.
 `scripts/fetch-classes.js` refreshes the spell data from the Wowhead Forever tooltip API. All nine classes are done.
 See [research/classes/README.md](research/classes/README.md).
 
@@ -122,6 +125,10 @@ are in `research/talents/<class>.json`, saved from wowforevertalent.com by
 `NODE_USE_ENV_PROXY=1 node scripts/fetch-talents.js`. `src/data/talents.js` renders every class's trees into the page as
 static HTML, and `site/assets/talents.js` makes them work in the browser. A page source can add its own script to a
 page with `scripts: ['/assets/<file>.js']`.
+
+The calculator is `src/components/TalentCalc.vue`, and each class page shows it too, for that class only (`single`: no
+class drop-down). There the build is kept in `?talents=<ranks>&talent-level=40`, so the page's `#section` links and the
+gear picker's `?spec=&level=` still work.
 
 ## Zone maps
 

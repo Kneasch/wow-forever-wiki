@@ -785,7 +785,7 @@ a.q-rare, a.q-epic, a.q-uncommon, a.q-legendary { font-weight: 600; }
 
 /* Main page box (src/pages/Home.vue) */
 .mp-class-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 7rem), 1fr)); gap: 0.25rem 0.5rem; list-style: none; margin: 0.4rem 0 0; padding: 0; font-size: 0.85rem; }
-.mp-class-grid a { display: flex; align-items: center; gap: 0.4rem; }
+.mp-class-grid a, .mp-class-grid span { display: flex; align-items: center; gap: 0.4rem; }
 .mp-class-grid img { width: 28px; height: 28px; border: 1px solid #777; border-radius: 2px; }
 
 /* ---------- Best in slot gear (src/components/GearPicker.vue, site/assets/gear.js) ----------
@@ -799,3 +799,23 @@ a.q-rare, a.q-epic, a.q-uncommon, a.q-legendary { font-weight: 600; }
 .gear-panel h3 { margin-top: 0.5rem; }
 .gear-table td:nth-child(5) { font-size: 0.85rem; }
 .gear-table td:last-child { font-size: 0.85rem; min-width: 16rem; }
+
+/* ---------- Class pages (src/pages/ClassPage.vue), laid out like the main page ---------- */
+#content .cp-title {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  margin: 0; padding: 0; border: 0; font: 400 1.9rem/1.2 var(--font-head);
+}
+.cp-title img { border: 1px solid #777; border-radius: 4px; }
+.cp-wide { margin-bottom: 0.75rem; }
+.classpage .mp-columns { margin-bottom: 0.75rem; }
+.classpage .mp-box-body > .tc { margin-top: 0.5rem; }
+.classpage .mp-box-body .wikitable { margin-bottom: 0.25rem; }
+.classpage .mp-box-body ul { margin: 0.3rem 0; padding-left: 1.3rem; }
+.classpage .mp-box-body ul.mp-class-grid { padding-left: 0; }
+#content .mp-box .tc-tree-name { flex: 1; margin: 0; padding: 0; border: 0; font: 700 1.05rem var(--font-head); color: #ffd100; }
+.mp-class-grid .cp-current { display: flex; align-items: center; gap: 0.4rem; }
+.tc-class-static { display: flex; align-items: center; gap: 0.45rem; height: 2.1rem; font-weight: 600; }
+.tc-class-static img { border: 1px solid #555; border-radius: 3px; }
+@media (max-width: 760px) {
+  #content .cp-title { font-size: 1.45rem; }
+}
