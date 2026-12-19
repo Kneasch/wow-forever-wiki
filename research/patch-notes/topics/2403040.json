@@ -1,12 +1,215 @@
 {
   "topic_id": 2403040,
-  "title": "WoW: Forever Hotfixes - December 17, 2026",
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040",
+  "title": "WoW: Forever Hotfixes - December 18, 2026",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040",
   "kind": "hotfixes",
   "beta": false,
   "author": "Kaivax",
   "created_at": "2026-11-06T02:34:10.142Z",
   "entries": [
+    {
+      "date": "2026-12-18",
+      "post": 1,
+      "intro": [],
+      "sections": [
+        {
+          "title": "Camping",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Camping buffs are no longer lost when a player receives a similar buff."
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Developers’ notes: Now, the Camping buff shifts to provide 0 value while the non-Camping buff is active, but the Camping buff remains in place and resumes its effect once the non-Camping buff expires or is cancelled. For example, if a Paladin buffs a player with Blessing of Wisdom and the player has an active Mana Well buff, the Mana Well buff will be set to 0mp5 until the Blessing of Wisdom is removed. This applies to any rank of Blessing of Wisdom even if it is weaker than the currently active Mana Well buff.",
+                          "i": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Classes",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Warrior",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Fixed a bug where Iron Will was failing to grant reduction to fears and stuns."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dungeons and Raids",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    {
+                      "text": "Blackmaw Hold",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "The quest Item required for the quest “The Reliquary of Tyr” can now be looted by multiple players in the same party."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Gadgetzan",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Player spells should no longer behave erratically while in Gadgetzan."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "Mauraudon",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Shadowshard Fragments now drop for all members of a group."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "text": "The Barrow Deeps",
+                      "b": true
+                    }
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Sonya Darkhallow",
+                          "b": true
+                        }
+                      ],
+                      "items": [
+                        {
+                          "runs": [
+                            "Players should no longer become stuck in combat while inside the Seat of the Raven."
+                          ]
+                        },
+                        {
+                          "runs": [
+                            "Cache of the Wardens should no longer be locked upon spawning and should correctly be lootable by all participants of the encounter."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Holidays",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "The goblins of Powderfuse Port have fixed their Winter Wonderform, begrudgingly allowing people to transform into winter helpers once again."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Items",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Fixed a bug preventing some creature-specific Attack Power set bonuses from correctly affecting Ranged Attack Power."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Mounts",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "runs": [
+                    "Added an option to various NPCs to allow paladins and warlocks who are missing their apprentice riding skill after completing their level 40 class quest to be given the training for free."
+                  ],
+                  "items": [
+                    {
+                      "runs": [
+                        "Danitha Morr in Bandarion Keep (Forsaken Paladins)"
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Lord Grayson Shadowbreaker in the Stormwind Cathedral (Alliance Paladins)"
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Zevrost at the Cleft of Shadow in Orgrimmar (Horde Warlocks)"
+                      ]
+                    },
+                    {
+                      "runs": [
+                        "Ursula Deline at the Slaughtered Lamb in Stormwind (Alliance Warlocks)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "post": 1,
@@ -7758,7 +7961,7 @@
     },
     {
       "date": "2026-11-11",
-      "post": 1,
+      "post": 8,
       "intro": [
         [
           "We’ve temporarily removed Auction House changes from yesterday’s update, as they will go live with scheduled weekly maintenance on November 17. They will appear again in the hotfixes update thereafter."
@@ -8044,7 +8247,7 @@
     },
     {
       "date": "2026-11-10",
-      "post": 1,
+      "post": 6,
       "intro": [],
       "sections": [
         {
